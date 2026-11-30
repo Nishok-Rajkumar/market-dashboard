@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T14:47:48+00:00",
+  "generated_at": "2026-11-30T17:45:13+00:00",
   "sources": {
     "Economic Times": {
       "ok": true,
@@ -32,13 +32,235 @@
   },
   "items": [
     {
-      "source": "Google News",
-      "title": "Nifty Bulls Hedge Bets as India Rate Hike, AI Trade Revival Risks Loom - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTllEODh1cklEQ3BSeFdvdi1GQVJFcWJ5bFgzVHZhajFZSy1zQjJweHk2TnVqa0hMNDJpWVdPcmxyaG9OMTNGejJFbWxwODA1LU1KaGQyb1MxYllYSHhNWkdrYjJUenE2dVFSaWVFeGtkY1E0MWRZODhvOGcwMWwxMXlNbExDd3QwV1FyYkhuWExISnQzZW96N1J4WlgtcmVKQTRuZ0JzT0xrZURibldkY2Y1azlfM0x2eTlEMjRDWU8?oc=5",
-      "published": "2026-11-30T14:37:52+00:00",
-      "summary": "Nifty Bulls Hedge Bets as India Rate Hike, AI Trade Revival Risks Loom Bloomberg.com",
+      "source": "Business Standard",
+      "title": "Markets roar back in November; Nifty reclaims 26K after 11 months",
+      "link": "https://www.business-standard.com/markets/news/markets-roar-back-in-november-nifty-reclaims-26k-after-11-months-126113001298_1.html",
+      "published": "2026-11-30T17:30:57+00:00",
+      "summary": "Record foreign investor buying meets a stronger rupee and a $20/barrel drop in crude prices",
       "tags": [
-        "RBI & rates",
+        "Index"
+      ]
+    },
+    {
+      "source": "Google News",
+      "title": "Sensex soars 1,682 pts, Nifty ends at 11-month high powered by record foreign fund inflows - MillenniumPost",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYllTamZiZXVHQkFVeTU4ajRtYVUxTmFRbnBKelRDVEx6ekwzakpoVWtNeUhYb2ExbDhMblFGSUQ3ZllQeVRPdklaS3dXQ0dPZkloSHkzVlpfRk9PNkhuOGs1VThWVFJCbFNDckVoOWV1bHhIWTI2OWMwZVFJWGFWaWluNUpqcTFzWlpmODgzNGdQd19rY1FvNWd4Z0JaNFYxUUtNTnRyR0EwbnhwS0dWdUZSZWY0ZWhQMkJveG9MR3dnZ0VhUHZZZ2ItR19zcXfSAdQBQVVfeXFMT2VfeEpqQ2duc01zWENVbWttU2ZtYkNSZ0U1Rm9GcXVBWGZKQy05VS1TbkZFSGtGZWVvN1BqTGcxOE00eEJqYnlPaDBjRjlCaEt4X01DLXkzT1gwdWdDNVRrR3VDY1phenNVR0VRZXBNR1NKazNVVFdGZG8yVVBnTGVFUEYzZ0pJemdzWXphVDNWNkg2M0hHbWZTeUtyVXZEWEt4Y3Z6SW9GSGs3cUNGRFVMaTVjS25vaHJGSzkwZVZUczVUSjNPUFhPYVBSM1JIa2FacG4?oc=5",
+      "published": "2026-11-30T17:14:50+00:00",
+      "summary": "Sensex soars 1,682 pts, Nifty ends at 11-month high powered by record foreign fund inflows MillenniumPost",
+      "tags": [
+        "Index"
+      ]
+    },
+    {
+      "source": "Google News",
+      "title": "Slovenian stock market extends losses in week ended Nov 27 - SeeNews",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZDAtQmlNc0JjTWNQbWhfUVhkY291YjNBR0NHOHZLcmlnX19sYm9mRFJZUDRLMzA5WUtCdkR4YVRIOTlMNmNtTklhSmZQSXY0cGlySk9tOFdSNzA2TXNiOXJnZjdYcm5XRHlKcXhBTVltSzBiTHRFTHpHZlBTUTlmQm5NU3VoS244S0FSZFIyTzIySHdWQ0E?oc=5",
+      "published": "2026-11-30T16:57:14+00:00",
+      "summary": "Slovenian stock market extends losses in week ended Nov 27 SeeNews",
+      "tags": [
+        "Other"
+      ]
+    },
+    {
+      "source": "Economic Times",
+      "title": "British American Tobacco exits ITC Hotels, offloads 6.3% stake for Rs 2,340 crore",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/british-american-tobacco-exits-itc-hotels-offloads-6-3-stake-for-rs-2340-crore/articleshow/136302560.cms",
+      "published": "2026-11-30T16:48:14+00:00",
+      "summary": "British American Tobacco completely exited its stake in ITC Hotels by selling 13.07 crore shares. The shares were sold for Rs 2,340 crore through an accelerated book-building process. Franklin Templeton Mutual Fund emerged as the largest buyer in this transaction and acquired sha",
+      "tags": [
+        "Other"
+      ]
+    },
+    {
+      "source": "Google News",
+      "title": "Sensex and Nifty settle at 11-Month highs, climbing over 2% - News On AIR",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNkdQYzdqS09fLVpMdWUzajR5MkpWQzhwTS1FQWpOVHp2T2UtcXRnVWJfOVAwbExud0Q4Qmo2S29JNklMU3dHdzhMb0RQcElLQ25UWDdDM2xHd25Ub0dHRzdwRnhfeTY3RXdCUWN2MnpEaHlZblFtOHZRRTlXMXZxTzVrVXFyS0FuRGhv?oc=5",
+      "published": "2026-11-30T16:18:45+00:00",
+      "summary": "Sensex and Nifty settle at 11-Month highs, climbing over 2% News On AIR",
+      "tags": [
+        "Index"
+      ]
+    },
+    {
+      "source": "Google News",
+      "title": "23 Hour Stock Market? What To Know As U.S. Stock Exchanges Shift To 23/5 Trading December 6th - Forbes",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSnY5MFMwQ0locTJfZ2NFN1pjZ0dPWVZkbVMteWdsUUFTNFo1bUpqSVZCeDZqREpxdTVQM1F3bnRIcUZFVzhnMjFZYW1uSTRmeWdQNEYyR0I3dHF4al85d2FTempWaFBaaEVaSXRkWVpMOG9wcURSWGFnTHN1enNfY2FWaV8tNGRNODA0UElqX256ZUNNdEZNWUhRRWY0QWMtY3E5eU1vYlBobDhjeG1LUW02TF9KU1BvZHJnbE9lakh1RUNQWEJ5eXR5Yk9VV0lwUTlsSDZtdWtOOXFT?oc=5",
+      "published": "2026-11-30T16:17:04+00:00",
+      "summary": "23 Hour Stock Market? What To Know As U.S. Stock Exchanges Shift To 23/5 Trading December 6th Forbes",
+      "tags": [
+        "Other"
+      ]
+    },
+    {
+      "source": "Google News",
+      "title": "Xi Jinping frustrated as India's stock market continues to outperform China's, Nifty 50 outpaces... - Moneycontrol.com",
+      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPU0ZKY1lLVHVOMUhBVTlDWHg0VFBSWjJXZ3VGa3Z5WHZuZDJTb1RMWVBPOFkzYmUxT3BTdGZENTA2S204VWZBSi1jbldsMk1vYkVUS25OQlR4cmozZ3dqR3RyNGNjTWRodHNod3FGSkl5b0pmYjFIMGljb01wSGxVcERLYTZMcmZ2UDZWRmVicmFSdUt2YmotZkhGMk5oZUdZdnVzNG40VzdtM3ViWHNzblo5UEo0c3FLbkdVOEl4ek9MbXE1OWtxM3FidDlhRFlZT09qZ3pXenRENnMtbUFZQUpJU3pXSks0YUQzS3JYM1lZVi1yNm1FbE9UcHRCLUlLTWMwOWJZdUJhdkFPNndiNlpTVmhqeXlu0gGeAkFVX3lxTFBhQVR1cE5UTjNsSE16TWJfNGNIQmVRY0E4ZnVHekRBcmxtRThCZmpGNnNSclpJUXlMV1hRcENfeENIVXBHTGFxaFFYcGgxR3RXMVpWTEJPTGN3azJSZ0pnNTNxaENBUmVtQ2p5dmlabDFGT0tId2p3VGRGb0wxWDJDZ2V4a0taV2FiMERvTHZzSmFRWi1FcVNCN0lONWZqSWc5TE04Y1dPMm8wSUxfQXpDZlB5OWJ1cXpuOHk3dGxrdHc2dEV1ZXZ2eGRjRTRERFFlOHd0QWFTN0ZwNzNENUhfMkRYb2xySEpTVllMY1VrLW9ySG8xS2xFOVA5VERTdUxaN3k3RzRnWkM1Q1Nqb0poMEMySGhidUxLU0RsUlE?oc=5",
+      "published": "2026-11-30T16:11:31+00:00",
+      "summary": "Xi Jinping frustrated as India's stock market continues to outperform China's, Nifty 50 outpaces... Moneycontrol.com",
+      "tags": [
+        "Global",
+        "Index"
+      ]
+    },
+    {
+      "source": "Google News",
+      "title": "US Stock Market Today: Nasdaq Jumps 1%, Dow Rises - HDFC Sky",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbTJzZWZNSUQ0aTVnUzRFejdpZFU0MmNiY3FXSEhIN1RSZVJmZk5VVUx3VVlPaE54OXJfX3VxRWZ2Z2RxY1JIMkFIVGgyMVBGNFNDUTk5R21nd2xkRjVsdFJVbFZnd09qUnlma2xqTmxRT2xfLUpwN3l3a0wxTTBfRDRxR2xpTWszRktiZzBPblktNzZYbkhPNFNqRkNMdw?oc=5",
+      "published": "2026-11-30T15:53:56+00:00",
+      "summary": "US Stock Market Today: Nasdaq Jumps 1%, Dow Rises HDFC Sky",
+      "tags": [
+        "Global",
+        "Banks"
+      ]
+    },
+    {
+      "source": "Google News",
+      "title": "Nifty Launches AI Agent Hub and Account-Free Client Portals for Its Project Management Platform - markets.businessinsider.com",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPT3RDa0Q1ZWh4STR5bTVzYnJiQi1Sb1VQMEhtS0RzRFZ5OEZ0SXNDTlRqay1WRTJZWkM4RElIYnB1Q202ZDA5WjJGdGdWa1pXdVZHeXltSG1naU5icGktZGFBS0h4VTVRZGFpOWhSbFRKVjJhUEtpOFBJdmFjNGtaQUVvYVhOdWltTS1TZS1rOURoM1hfTFlCWU5JZ1hsZTdGRU5JYnNvZm1lTFVLTkJWTENNSDB1aGNDMnVUQnlFX0JfbHg2dTdsbW5zcklub3JlX3BNVGFkQWVXeTBEcTZwVVBsSllvdUJSVEE?oc=5",
+      "published": "2026-11-30T15:52:10+00:00",
+      "summary": "Nifty Launches AI Agent Hub and Account-Free Client Portals for Its Project Management Platform markets.businessinsider.com",
+      "tags": [
+        "Index"
+      ]
+    },
+    {
+      "source": "Google News",
+      "title": "Markets Roar Back: Sensex Tops 85,000 on Strong GDP Data, Foreign Buying - The Indian Awaaz",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMG9mZkNpcWV0cElEU2pBcTZHZE9yZVBZbnp2Q0JaRF9idmhiT2diSGlSUEZ3endmc2M4VE92UjhBSDloTVhrUkd4OXZWXzZ0Z05qZnBjbDk5QzF6Rl9qNlBWSVAyX1NTQndwVU02M2xQUDRyTldaaHdzZXdLbW93ZWgxUmNTQjZDUTNWcXFPRHR6MGJfSVhRV2dFb3BsZw?oc=5",
+      "published": "2026-11-30T15:51:56+00:00",
+      "summary": "Markets Roar Back: Sensex Tops 85,000 on Strong GDP Data, Foreign Buying The Indian Awaaz",
+      "tags": [
+        "Index"
+      ]
+    },
+    {
+      "source": "Livemint",
+      "title": "Groww shares in focus on Tues: Up 42% in 2026| Broker firm overtakes Zerodha in NSE F&O trader count | Should you buy?",
+      "link": "https://www.livemint.com/market/stock-market-news/groww-shares-in-focus-up-42-in-2026-broker-firm-overtakes-zerodha-in-nse-f-o-trader-count-target-stop-loss-11796052134093.html",
+      "published": "2026-11-30T15:44:51+00:00",
+      "summary": "Groww shares in focus: Groww share price opened at ₹224.20 apiece and closed at ₹224.44 in Monday's trading session. The stock touched an intraday high of ₹226.17 on November 30.",
+      "tags": [
+        "Other"
+      ]
+    },
+    {
+      "source": "Economic Times",
+      "title": "India leads global IPO market with 46 listings, raises USD 4.9 billion in October: SEBI",
+      "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/india-leads-global-ipo-market-with-46-listings-raises-usd-4-9-billion-in-october-sebi/articleshow/136301151.cms",
+      "published": "2026-11-30T15:41:05+00:00",
+      "summary": "India emerged as the world's largest initial public offering (IPO) market in October, recording 46 listings and raising approximately USD 4.9 billion, as the country's primary capital market activity remained strong despite a moderation in overall fundraising, according to the Se",
+      "tags": [
+        "Global",
+        "IPO"
+      ]
+    },
+    {
+      "source": "Google News",
+      "title": "Failure of narrative: Xi frustrated after Indian stock market outshone China - India Today",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPV0FqMEZzd3NBUWk0TEFIaHUxUzRrT1MwZUVnelRZNktTTU9UQmNBQ3MwRHdRdUtkRUEwOWYtRkg1QUxwc0hOOGR3N0ZWSjVhSlV0dU1MSTFTLTg2YVdQZ0Z0aWIxSHRZR081NmZpZk5JTkEzYWxJR0R3RnRqaXQ1MFZ5SjNpMUxwaU1RNzY4U1VEVjA4SWFaV2Y5LWRlVXd3VUR1RkJDQTBoSWxWVkQ0SndMc0IxcThRZjRaS2JlOGp5WWNnVi1UQS10TWtGdXdnN0HSAdcBQVVfeXFMT19HMzlUQjUxenZqRm9pZXBQZGNod2N6SldWdE9TX21TR0RvdHhtOVBLdHJHenoyeWpNRkZrYmVucVA1YUFCOXBMcUNHc0htYmRTXy13UUdvQWREdHpWcF9Fd3RZSGhFX1ZldV9odEp3WGQ1dE4yeWtaN21lX2ZxNjBfQ3pQUzQ0WlBiVTZtcGF5WnZfOW4zV0EwZ2RMbVFvSTJQLTRvb2JiRXdtcm9RTWQtWGdNeGRLblFqU2dIS1pyY19qOHpsbzNqU0dYMGdqamtWYWk2bFk?oc=5",
+      "published": "2026-11-30T15:38:32+00:00",
+      "summary": "Failure of narrative: Xi frustrated after Indian stock market outshone China India Today",
+      "tags": [
+        "Global"
+      ]
+    },
+    {
+      "source": "BusinessLine",
+      "title": "Tata Steel board seen reviewing valuation, funding concerns in APL Apollo deal",
+      "link": "https://www.thehindubusinessline.com/companies/tata-steel-board-seen-reviewing-valuation-funding-concerns-in-apl-apollo-deal/article71762113.ece",
+      "published": "2026-11-30T15:27:13+00:00",
+      "summary": "The board review comes amid growing investor scrutiny of the proposed transaction",
+      "tags": [
+        "Other"
+      ]
+    },
+    {
+      "source": "Google News",
+      "title": "US stock market today: Nasdaq, Dow Jones extend rally after strong weekly gains - CNBC TV18 - LinkedIn",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUGNEdkQtZ1FjVWJtYkhFb2JaLUtBRVlsSTh5Ty05b3VaVG9LQ2J6V1RoelptQ3drVzdfdl9WcUVjZGs4YVFtLXRCYzBGMTIzVVlNUy1pVG1tdmp2azR0MWdSMzV1YUNtSlhDR25fMl9lOVl6QndIeF9rR3NaQU1zQXZFaEtWaHdYVV9vRV95VkljZ0RQMkc4ZjMxckEycnlHNmFZTUxZWkg4NEVFR0dlWEFmZw?oc=5",
+      "published": "2026-11-30T15:20:22+00:00",
+      "summary": "US stock market today: Nasdaq, Dow Jones extend rally after strong weekly gains - CNBC TV18 LinkedIn",
+      "tags": [
+        "Global"
+      ]
+    },
+    {
+      "source": "Economic Times",
+      "title": "Ultratopcolux sells Urban Company shares worth Rs 122 crore",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/ultratopcolux-sells-urban-company-shares-worth-rs-122-crore/articleshow/136300576.cms",
+      "published": "2026-11-30T15:16:51+00:00",
+      "summary": "In a significant block deal, Ultratopcolux SCSp divested 67,56,574 shares of Urban Company for Rs 122 crore. Each share sold for approximately Rs 181.10, totaling Rs 122.36 crore. Noteworthy investors like Bandhan Mutual Fund, Invesco Mutual Fund, and Discovery Capital Management",
+      "tags": [
+        "Other"
+      ]
+    },
+    {
+      "source": "Livemint",
+      "title": "₹30 to  ₹280: Multibagger stock turns  ₹1.20 lakh into  ₹11.20 lakh in 9 years; do you own this textile share?",
+      "link": "https://www.livemint.com/market/stock-market-news/30-to-280-multibagger-stock-turns-1-20-lakh-into-11-20-lakh-in-9-years-do-you-own-this-textile-share-11796049788158.html",
+      "published": "2026-11-30T15:15:51+00:00",
+      "summary": "Multibagger stock: Manomay Tex India shares have delivered positive returns across most investment horizons, gaining 37.52% on a year-to-date (YTD) basis.",
+      "tags": [
+        "Other"
+      ]
+    },
+    {
+      "source": "Livemint",
+      "title": "Nifty reclaims 26,000 as foreign buying fuels November rally",
+      "link": "https://www.livemint.com/market/nifty-reclaims-26-000-as-foreign-buying-fuels-november-rally-11796046369145.html",
+      "published": "2026-11-30T15:14:43+00:00",
+      "summary": "The Nifty has gained 13.4% in November, its best monthly performance since April 2020, supported by nearly $16 billion in foreign inflows during the month.",
+      "tags": [
+        "Index"
+      ]
+    },
+    {
+      "source": "Economic Times",
+      "title": "Market Trading Guide: Eternal, Airtel among 5 stock recommendations to buy for Tuesday",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-eternal-airtel-among-5-stock-recommendations-to-buy-for-tuesday/slideshow/136300558.cms",
+      "published": "2026-11-30T15:09:17+00:00",
+      "summary": "Indian equities rebounded on strong global cues, foreign inflows and a stronger rupee. Technical analysts recommend five stocks for Tuesday: ICICI Prudential Life, Eternal, Oberoi Realty, Grasim and Bharti Airtel, with specified entry levels, stop losses and upside targets.",
+      "tags": [
+        "Other"
+      ]
+    },
+    {
+      "source": "BusinessLine",
+      "title": "El Nino may persist till May 2027, but above normal Dec rain in north-west may narrow rabi sowing deficit",
+      "link": "https://www.thehindubusinessline.com/economy/agri-business/el-nino-may-persist-till-may-2027-but-above-normal-dec-rain-in-north-west-may-narrow-rabi-sowing-deficit/article71761907.ece",
+      "published": "2026-11-30T15:06:42+00:00",
+      "summary": "IMD says rainfall over the country as a whole during December is most likely to be normal",
+      "tags": [
+        "Other"
+      ]
+    },
+    {
+      "source": "BusinessLine",
+      "title": "Maharashtra power discom eyes ₹10,000-crore IPO after turnaround",
+      "link": "https://www.thehindubusinessline.com/markets/maharashtra-power-discom-eyes-10000-crore-ipo-after-turnaround/article71761259.ece",
+      "published": "2026-11-30T14:56:53+00:00",
+      "summary": "The IPO process is expected to be completed before March, subject to regulatory and other procedural requirements",
+      "tags": [
+        "IPO"
+      ]
+    },
+    {
+      "source": "BusinessLine",
+      "title": "FUEL lists second issue on NSE Social Stock Exchange to fund scholarships for rural women",
+      "link": "https://www.thehindubusinessline.com/markets/fuel-lists-second-issue-on-nse-social-stock-exchange-to-fund-scholarships-for-rural-women/article71761710.ece",
+      "published": "2026-11-30T14:56:48+00:00",
+      "summary": "Issue aims to support 25 young women from drought-affected regions of Maharashtra; Allcargo commits ₹15 crore to logistics school",
+      "tags": [
+        "Other"
+      ]
+    },
+    {
+      "source": "Google News",
+      "title": "Indian markets turn positive for 2026 as Nifty crosses 26,000 on back of historic foreign investment surge - Swarajya",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQU21JbmNaMUkyWmc4dDBqMFhBLW5sRnRpdDJZQ3dld3YzV3JPYnhyRFl2WWhzbUREcXZSYWhnV1RWcTdwOEV6bm1tdTRmeEZJQVNZOWUtaTdGV0xHeWtNd2l2VXhvQkNMd2Q5MUJDSkFGZV9QTExiWXFFUHRxNUExUmlEc0V2WU4tSVNPVGZzV281N2hfX244ZkNtMC0zVXRhbFVOUUpSb1Z4Qm9zOGdDcWQ2a1I3b0pESll2aFlvcnlFVmlTOEFfdHlzMm1nUGw5dzZwNVBOZ9IB5wFBVV95cUxOZ3JaRkp2UXhrdUNsR2ZCZk14RkU5TFhNX1N4d3doQW1OSWlWTFAtR2R0OHg1MlpyM1g5RDl1UXc4NTBaU2F1bmJPT3VJaHVCWVNjbjBzZ1BHQ0Fud0lnRXZTRDh5cjI2SzVmVjZIUzA5a3cyeVJQZnluNENoRTh5SFdUM3cwUUpiVUlwMjlEZ3o5VEtoZjFEdHM4a0VGeFlrbzZpX2RMMmVRS0lUdmxjbTlSRHlzNGM2QVhOMEZSZnctcWs3R2xnakFueVJLVkhST3oySFV3VV9ObXhqdDhONHlTeEFsTlk?oc=5",
+      "published": "2026-11-30T14:42:22+00:00",
+      "summary": "Indian markets turn positive for 2026 as Nifty crosses 26,000 on back of historic foreign investment surge Swarajya",
+      "tags": [
         "Index"
       ]
     },
@@ -160,7 +382,7 @@
       "source": "Business Standard",
       "title": "Gold loan NBFC shares fall as early signs of stress emerge in portfolios",
       "link": "https://www.business-standard.com/markets/news/gold-loan-nbfc-shares-fall-as-early-signs-of-stress-emerge-in-portfolios-126113001076_1.html",
-      "published": "2026-11-30T13:22:36+00:00",
+      "published": "2026-11-30T13:22:13+00:00",
       "summary": "Shares of gold loan NBFCs fell amid reports of heightened RBI scrutiny and rising early-stage delinquencies in small-ticket loans, even as overall asset quality remains healthy",
       "tags": [
         "Crude & commodities",
@@ -179,12 +401,12 @@
     },
     {
       "source": "Economic Times",
-      "title": "US stocks open higher as AI recovery continues after choppy run: Stock Market Live Updates",
+      "title": "Nasdaq jumps 1% as tech stocks help Wall Street pare November losses: Stock Market Live Updates",
       "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-rate-hike-meta-tesla-nvidia-micron-amd-anthropic-treasury-yield-news-30th-november-2026/liveblog/136297733.cms",
       "published": "2026-11-30T13:15:57+00:00",
       "summary": "",
       "tags": [
-        "Other"
+        "Global"
       ]
     },
     {
@@ -249,11 +471,11 @@
       ]
     },
     {
-      "source": "Business Standard",
-      "title": "Institutional dissent at Nifty 50 firms falls sharply in April-September",
-      "link": "https://www.business-standard.com/markets/news/institutional-dissent-at-nifty-50-firms-falls-sharply-in-april-september-126113001012_1.html",
-      "published": "2026-11-30T12:45:48+00:00",
-      "summary": "Only 5 per cent of shareholder resolutions at Nifty 50 companies drew significant institutional opposition in April-September FY27, compared with 9 per cent a year earlier",
+      "source": "Google News",
+      "title": "Institutional dissent at Nifty 50 firms falls sharply in April-September - Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNzJSanZpWW13OW5mWWFfazVTNmd4NjhXQ2sxSGpUZFctcVM2aVNEaU9QeDNFeHRFWEJ3NlJnWGVqTGNhMnV0Z3BjeENCNUM4azQ1LTY5YzR6bUJCd3hrZEF4YjlBMGxWVE1lZlJ1cE9ETTBFcmNLN3lTTl9rMVV1YW92U1VQblM1S3FJWmtpS1dvZi1lb3hoeG9FWFVvSVM4WmtfVkNic3hSSVpaaG9oYzF6bjhaZk9iSlc5eEVHMlpNMjZXNlRGZ3gzTnpYYUZGRFZrT0dR0gHbAUFVX3lxTFB0aDNTMkcyMjNVRXVpUTNpd19LODZ1Mm9WMzB2Rmt1TFUzUGl6VmNsLVZEVmxTVkc1MDk3TEszOUstTGE0bFlEc1pfa2Y5OE9oLUZVdHFVY2gwbnZrQjhjNW5LYlRRZnhiUnh1dlNWT0o0SFQ3Rmh0czZIaVFGcHNSZnNNRlRZNDYtRTE1dldGWjF4MmtJaGhZYlFuN0szdEc0cTg3SC1vdW9KNjNyQ0xIV3lacVpJMk43bVkyb3lpWmVjd0tsSmcxMmIyNjNaY2Q4WG1hX2N4TldDUQ?oc=5",
+      "published": "2026-11-30T12:45:55+00:00",
+      "summary": "Institutional dissent at Nifty 50 firms falls sharply in April-September Business Standard",
       "tags": [
         "FII/DII flows",
         "Index"
@@ -440,7 +662,7 @@
     {
       "source": "Google News",
       "title": "CAS takes Nifty past 26,150 for the first time in 11 months: What lies ahead for markets? Check key levels - Moneycontrol.com",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOLUxIZmhJdXM0Y0Y5X2ZsQktkdXZmdExxMlhoRHlmdzBWVjcxOFNLODg0WVJTZDNUcWhPNEpfQzA3Tjg4WTNvcTBCZ0tUd2hxQ052VXJVcnBVQXZjd0d0SXNiYm9CVkdaeXJoWFRBMmlFVS00U3B1YUI1MkdyNV9DT19Sa0JkZ21ETWxfSjkwcGM4aWptdkRQODVSaDJoQk9aVWZsT1FIc044ZE5zdHVSYjM4dFhIQjFHZWlzcjVidnJrcHFaOGJCU3IyWkpvVFRoazV6aGszUDhuOVJ6eDZnZlNBQ09Na3pZdjJDbG5MOXZ5UVpFOEhMSDJhbm4zUQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOLUxIZmhJdXM0Y0Y5X2ZsQktkdXZmdExxMlhoRHlmdzBWVjcxOFNLODg0WVJTZDNUcWhPNEpfQzA3Tjg4WTNvcTBCZ0tUd2hxQ052VXJVcnBVQXZjd0d0SXNiYm9CVkdaeXJoWFRBMmlFVS00U3B1YUI1MkdyNV9DT19Sa0JkZ21ETWxfSjkwcGM4aWptdkRQODVSaDJoQk9aVWZsT1FIc044ZE5zdHVSYjM4dFhIQjFHZWlzcjVidnJrcHFaOGJCU3IyWkpvVFRoazV6aGszUDhuOVJ6eDZnZlNBQ09Na3pZdjJDbG5MOXZ5UVpFOEhMSDJhbm4zUdIBgwJBVV95cUxOWHVBOExqcV8xMi1keWx6WmhaM1dDZDV0QVBfVy1XZDFQS0pyay1ZSmRkd2VnWDhudndTTVdKS05oX1lySklBU0liR1FfUzFOakVxczJlcWJkTEE5N0VXV2h5dWFIcHJYZWQ3X1BsTURKNVhlbDI5em1QdVVzT25ScHBTX2VhUVJwWVMtSWZ4ZmJjdzVLbVVrQ2NMdnlVb01LTkV2YUxZTGNWR3lmRXpISU0tTlRVMzJfTkZrSWlaWXRzMTdBMXdQSVVya2lteUpwalBuODhyYS1CLWc1dHRHV3JydFhjMGtGVEpqTHZlb0lBejJIMHdjU1R0TVRudW14Y29R?oc=5",
       "published": "2026-11-30T11:44:30+00:00",
       "summary": "CAS takes Nifty past 26,150 for the first time in 11 months: What lies ahead for markets? Check key levels Moneycontrol.com",
       "tags": [
@@ -482,21 +704,20 @@
     },
     {
       "source": "Google News",
-      "title": "Technical View: Nifty 50 bulls stage a strong comeback after consolidation, eye all-time high following 13.4% November rally; Bank Nifty targets 65,200 - Moneycontrol.com",
-      "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQZ0pndzYwd1Y0d0NVX09mQ2w1X0NJS3dSNkJuclZFUjVPM2hTb21BMzhuczBHSEYxVEsxSTdjNHZwemZORnZmcVhtRXN4Snl3cTNoOUpvMkRtdkVCYVViRXd4cTdwcnZpUDdMUHVodk44QlVab2pqbktza1l1NEZ4dUxpVFVlNjNwMjlnUHp1ZUI4NlVWOEk0dEllcTJfTU92eUhYQVN3N2EwWUxXQnowT19BTkRsTWNxR2cyWHNsV2JHNFhmYkJuN2JUNG0wY3BNUWVDVEs4Y3owdEFWTld1Z3hoY1FVMWVzTU15VEpzX0pGT3dUUVRvRU9pREo2UlA1dDk5YWxGcmFxcnZuUzVsSjhOVEVSZUNrNVd2eG9SSW1yM2RTUm5GZG9xN1NWb0FyZDlQYlljOA?oc=5",
+      "title": "Technical View: Nifty 50 bulls stage a strong comeback after consolidation, eye all-time high following... - Moneycontrol.com",
+      "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQZ0pndzYwd1Y0d0NVX09mQ2w1X0NJS3dSNkJuclZFUjVPM2hTb21BMzhuczBHSEYxVEsxSTdjNHZwemZORnZmcVhtRXN4Snl3cTNoOUpvMkRtdkVCYVViRXd4cTdwcnZpUDdMUHVodk44QlVab2pqbktza1l1NEZ4dUxpVFVlNjNwMjlnUHp1ZUI4NlVWOEk0dEllcTJfTU92eUhYQVN3N2EwWUxXQnowT19BTkRsTWNxR2cyWHNsV2JHNFhmYkJuN2JUNG0wY3BNUWVDVEs4Y3owdEFWTld1Z3hoY1FVMWVzTU15VEpzX0pGT3dUUVRvRU9pREo2UlA1dDk5YWxGcmFxcnZuUzVsSjhOVEVSZUNrNVd2eG9SSW1yM2RTUm5GZG9xN1NWb0FyZDlQYlljONIBvAJBVV95cUxQU283OUdpQ0NZWlE1cjR4ekNyZXVTbVZYcjJiTi00c1cwZkxLV24wS0lnb1NTdHhnbHpRSmp4a2hBWEVxV2NqbGQ2MEdjZVBCZ1o4d0hoZHJHc29EeldhaC1mMVc3UmVWbHVacS15cjEyVW1VbDFZaUg3NFZYdkhBaFhpNExfMVZSOVBubFZMZF9rdVFCLUN0dUxDNjViUHBkNXk1YlBQam5KYjJxb3VxQ2ZaTEU2ME10aHBCcFF6dk93cm5tRGtKc1lFYmthUGFiVVFQVzVuR1RmZUNnWVcyalg1RzlJd18wOEdoVGNnOHBsN1NBcUNCT1RkM19jdG00T2NsS2k2dTJMVWR6UFFVem9wZzlleWhCZGhYQ3EwUTNOSGU0V3V5bW1Ca3J0cGl2elFOQU0tYjVVeW5s?oc=5",
       "published": "2026-11-30T11:26:44+00:00",
-      "summary": "Technical View: Nifty 50 bulls stage a strong comeback after consolidation, eye all-time high following 13.4% November rally; Bank Nifty targets 65,200 Moneycontrol.com",
+      "summary": "Technical View: Nifty 50 bulls stage a strong comeback after consolidation, eye all-time high following... Moneycontrol.com",
       "tags": [
-        "Banks",
         "Index"
       ]
     },
     {
       "source": "Business Standard",
-      "title": "Tata Sons board backs listing; Noel opposes resolution in marathon meeting",
+      "title": "Tata Sons listing gets board approval despite Noel Tata's dissent",
       "link": "https://www.business-standard.com/companies/news/tata-sons-board-approves-proposal-to-list-holding-company-report-126113000818_1.html",
-      "published": "2026-11-30T11:17:33+00:00",
-      "summary": "Tata Sons' board is learnt to have approved the listing proposal in line with the RBI mandate, while Noel Tata also opposed an EGM to approve Chandrasekaran's reappointment",
+      "published": "2026-11-30T11:17:57+00:00",
+      "summary": "Plan to restructure Tata Sons rejected, modalities for providing liquidity to SP Group to be finalised soon",
       "tags": [
         "IPO"
       ]
@@ -507,16 +728,6 @@
       "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-30-november-2026/article71757997.ece",
       "published": "2026-11-30T11:06:40+00:00",
       "summary": "Sensex, Nifty, Share Prices Highlights: Sensex soars 1,681 pts, Nifty jumps 543 pts to close at 26,150 as IT, banks, metals lead broad-based rally",
-      "tags": [
-        "Index"
-      ]
-    },
-    {
-      "source": "Google News",
-      "title": "Nifty 50 climbs nearly 3,000 points in November rebound - Multibagg AI",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRmY5X19BUy0tWFIwOXc2R2RYTmFhLVhKcGFBczFoZTZjSXZ1bjJ1YkJyZmc5WFJsRnVzOVdKNDNzbFJHU0N0dHctMTM4QzBJUkNjRGh4cWtOQjdfaVJhYmY0X1praXlOZ0JyT09CNERvdFdmS00zV0dGc2g0V09VR0hlRnlLcl83cDBUbDhHTUh5UWlyTk9fcHl0NFNkYmhJWmlpdi1GV0JmRXZ6SlE?oc=5",
-      "published": "2026-11-30T11:05:36+00:00",
-      "summary": "Nifty 50 climbs nearly 3,000 points in November rebound Multibagg AI",
       "tags": [
         "Index"
       ]
@@ -547,16 +758,6 @@
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObnlyb0ZiYnQzLWdiblFfeHc3ZS1wdFNkLTRlS2JCdVU1NFIzTmZtYnA5aWJtTmF0cVhVV3BTMFBNQklnX1BtdGF0Z0hPc2RWQXYxRUpQanYyUXJCOFlwWklmdW5vWjBHQjRIUlJsMVFRSjgxcjdTeGV0d1BEMm9Cb21VVTFDNUZIUGdOa3ZhZkF1WlFfOWxNMjZwOFlKMzBxUU1GSm5qRE1yU3JkTzNXZDlOY2o0VzNlRUpDc3d2N05FUDFuZTdxVkxRMA?oc=5",
       "published": "2026-11-30T10:58:48+00:00",
       "summary": "Sensex jumps 1,682 points, Nifty surges to 26,150 on record foreign fund inflows Deccan Herald",
-      "tags": [
-        "Index"
-      ]
-    },
-    {
-      "source": "Google News",
-      "title": "Sensex Today Rallies 1,682 Points | Nifty Above 26,100 | 4 Reasons Why Indian Share Markets Are Rising - Equitymaster",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPZUo0NEl0VWxHM0tEYzh6THBpX25KV2Z5RDJHT0hEYlZLdkFoYnV0bVJpcldvdXFBYnpjeGxtNHh3OG5Damw4ZVdqRXB6TDNKUzlIbWkxczFYMHpfODZlUGp0UHBvZDE0ZmFuaThya1YzN0RLd2xQejZQbUlrZldIektKaG5LeHNiMFUtLWdTUmtSSXRKaW5DOWRwRldNeF9Od0Q0SmdTOFBHcjg2RFFTbmJuWW5DRHlZaG84TUJTenVkZjdLVlVTVW5uX3ZJSVV2d0hDb1NJMGVXcnNkSmtVVUZ2Ym1QLUtHMmZQMUdVYnc?oc=5",
-      "published": "2026-11-30T10:55:06+00:00",
-      "summary": "Sensex Today Rallies 1,682 Points | Nifty Above 26,100 | 4 Reasons Why Indian Share Markets Are Rising Equitymaster",
       "tags": [
         "Index"
       ]
@@ -708,27 +909,6 @@
     },
     {
       "source": "Google News",
-      "title": "Market wrap, Nov 30: NIFTY50 crosses 26,100, SENSEX jumps 1,681 pts; ICICI Bank top gainer - Upstox",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZHlBOXdiR2s4VEdndFVMQnZaZVRpRnUyR2g0ekhMNktWRTcxdkI0QTlRRkJZTXBPT2ZPNlJhQkFYT3lZa0l5VHMtbHZTazNITjJ0dVVVOG5COWVST0VyYXZnQnJaTlVvNlN0OXVjLTBIRm9xT1BNWlFIaHY5YW5YTUZ2eVZYZlFNVUFvWDl2YkVxeVVqX3R1eHgtY2d6aEJ2eGx4VnNtMExyam9KUF80cTJDWU0wT1hWZ25hQ1hzLXdPNnlrQ3ByZXpRWC1ycU9QNHNmLVBKdDVNZ3dMc2Rz?oc=5",
-      "published": "2026-11-30T10:19:08+00:00",
-      "summary": "Market wrap, Nov 30: NIFTY50 crosses 26,100, SENSEX jumps 1,681 pts; ICICI Bank top gainer Upstox",
-      "tags": [
-        "Banks",
-        "Index"
-      ]
-    },
-    {
-      "source": "Google News",
-      "title": "Stock Market Highlights, Sensex Today: Sensex Closes 1,600 Points Higher, Tata Shares Advance - NDTV",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcUhOb29hTWNZTmROVE51cmcyajdfR2pQMDllS3pHRGU3TU9vSTNJLXZiN1hTTFpUbXdYYU5pWm1LbzVON0ZqQk9pRjFUa3hhOXJoZU1ZSE5faTBGZUVuSUlwazgzaXhPdlpoTkpKZ1FRM3h1c3JxdVFrYzg5YWdSU1V4LU1kN3kzOE90YWwxVXRBanQ0UWhqdUd6RDNGZjByaG13eERjQTN1QnByWVRkNEZzNkhqcHU3UE5TNjBtbkFIbENFLUZOd2VxSzgyTGtn0gHYAUFVX3lxTE9fLUNqYjM1U09NQUMzN2FCNElUY1B6RTVxU002bzJUSUt1anJfbGljWmpJYTdjU2RPQXRqNVY0dXVydGU0c3J4ZjFvWkEwbkZEdmlkVkdNdHFYeXpRMDRRdmNyQTlkaTU3ekRabjZfSS1VQkdmVW1QMDBfV21va0lZUjVGU1NpWnMxSG1qRzk2S0NFdW1DMGZ3Zkp3dlNXVHh2UWJLRkpRcS0yLWRrWDIzNmZrU09HT2FLb3IyZEVrSHVRS2VqM3dQY0htS29uMkU5c1pROXdYSw?oc=5",
-      "published": "2026-11-30T10:18:36+00:00",
-      "summary": "Stock Market Highlights, Sensex Today: Sensex Closes 1,600 Points Higher, Tata Shares Advance NDTV Stock Market Today Highlights, Nov 30: Sensex rallies 1,200 pts, Nifty up 1.3% led by IT stocks, Banks BusinessLine Stock Market Today Highlights: BSE Sensex jumps over 1600 points;",
-      "tags": [
-        "Index"
-      ]
-    },
-    {
-      "source": "Google News",
       "title": "Sensex, Nifty surge 12% in November, best monthly gain in 21 years: 5 reasons behind market rally - CNBC TV18 - LinkedIn",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc1FUWFFKd3pQSm9HMjNqQy00Rl9Uam1NQ1dlU00wMEhzQzA4U0R1ZVZMcFBIbmlWNTVOVTZVVzVDOUlrLUQwa19EQ2VKV1VhQklWUEY1N3k2VE15aFdmWHp4NFVkSmk2YXBwOFJlSVhBZkhINlYxU0lYS1Z6V0ZRSHNmdDM5M0pFOThjQnQ4dm5aaW96M25wQkZxNERGQnlVVEoyZFN2SFZlSEFSUnVEYUFqVQ?oc=5",
       "published": "2026-11-30T10:12:08+00:00",
@@ -779,35 +959,12 @@
     },
     {
       "source": "Google News",
-      "title": "Why Has the US Stock Market Gotten so Volatile? - Morningstar",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMDNma1ZNZE1BS2gzTlVsVVN4QVZITURrNmtUZDVLbEg2X3RLdElRUjlfVzdwVmd3bDFJbUwyRWVBUER5WVhwMl9FdzlWek9xUVp4UmFEZ3JSWHBCdzVHdTVnWl9jTDhDcExFWE5SZTRFbU5KMUpSd3N6b3pPZ1MwenlkN0ZSUzZmTDJDdjhiV3U?oc=5",
-      "published": "2026-11-30T09:38:57+00:00",
-      "summary": "Why Has the US Stock Market Gotten so Volatile? Morningstar",
-      "tags": [
-        "Other"
-      ]
-    },
-    {
-      "source": "Google News",
       "title": "Indian Stocks Open Higher as Nifty, Sensex Gain Amid Rising Oil Prices - Investing.com India",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQN2lzd05GMmppd3hIc2NMRXlVMTgxZnAzVTRqWmR3WUhWNlo1TTlDVEVDRUhac3VwdWItSUgxSVRtNVpPalB0WUVtellyNDlwZUlQY1VzWnppTWE1czdHNFUwR0FfSXRobW5RS3RoWlhONUxCX09hVU9SSWU4cXJOT3liRVM1U2swX25VemNra0pMZzJiaERwRm5NVG91N0VJcnRmY2hSWlNxXzhmcHppRWdTaFowTmJtWEV4NnQtNFdRT1U?oc=5",
       "published": "2026-11-30T09:35:02+00:00",
       "summary": "Indian Stocks Open Higher as Nifty, Sensex Gain Amid Rising Oil Prices Investing.com India",
       "tags": [
         "Crude & commodities",
-        "Index"
-      ]
-    },
-    {
-      "source": "Google News",
-      "title": "SBI, Kotak Mahindra Bank: NIFTY Bank, PSU Bank jump 2% on PSB profit update; what investors should know - Upstox",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPNkpVVGE1UGVyV2k1YTNvdGNsSzZlNFkyY3J4NENRd0ZYSVkxS1BFTWljdFFnMTY1RjVPYXRtaWJRRUp1ZVBEUERSMU1hejQ1WmZHWmhXU0RfQU5NRkFzWXNpOHpFRG1CTTdiaGk3UWZDdmlZNjVtenJnM3VDMllER0E5aGRqbWFzUHlYeUxscHQ2TDkxS2VIUVhXb2JjcktLSmlETFRNV1RpYUo0WXZMUGpvVTRRV19SRHo5WTE3eEJtMWFsaC1BbGU1R01walV1al9hVldwSnNRdS1yRHlpaERFMUFwdFJBcFNKUzhB?oc=5",
-      "published": "2026-11-30T09:32:41+00:00",
-      "summary": "SBI, Kotak Mahindra Bank: NIFTY Bank, PSU Bank jump 2% on PSB profit update; what investors should know Upstox",
-      "tags": [
-        "Results",
-        "Banks",
-        "Auto",
         "Index"
       ]
     },
@@ -1035,16 +1192,6 @@
       ]
     },
     {
-      "source": "Google News",
-      "title": "Stock market today: BSE Sensex jumps over 1,300 points, Nifty50 tops 25,950; key reasons behind rally - The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNQS1lcHd2cTdTb2JMbzQ4ajVqVGJTMmFUU19pczNEcUs3TmxXOF8tOTBscE81X1M5dDJYbHpJbmVGRXlkY2IwRW5SZ1hDVkdCbG5mcnl4N0tSMnpNckdqaHFpTzM1eFBzNXVsdUFQOTlpU041NUpBMG02WTcyVGk3OFdFZlZGM002c1Q2TDEySXBlTS1xYlB0ZDFURlh6NTREWFJFa0J6ZVFXcmNIU1F1bEZSZTdmWFZrMUphVTg1MkRPQlZ6MER3T21zc2pqWXREcEVVMDdnem12WG5vMTQyMDk2NEtFem5Zc0JuZHB4MEZVWlBUTzNVRjJ0OGtad3pveEpIbWpyWEVtRy1mUllB0gGUAkFVX3lxTE10TEkwRUdLcXZaRmVIMjNBWmJvMk5XM0o1UHYzeXBXV0xaV3lvT1lDVFBpd3NmYmQ0Z1E3Z3pvVDNENTRFT0t3d21yYXhmdVUzMjVkWERqODZPekNaME82Zl9mN3lKcmNSQVEtdGY4aTZIWU82UmUzTU5wbGdTT1gxVWZUMEtRUVRSUi15QkMyWG1SVks4Qy1XMzc0SDBmM0djQ1FTZmFKNC11TEdhWURqTVJfSy16a2Q1N2gzT0tVdmo2MUJPRVp5U0pGN1ZSeTFKdV9jSEdqeWZsNWF0aGZhY29Kamo2LXJ0QUNPNWdtUWQtVUdrejF5SkY1N0JtclU1Uk9oMDk2ZV9saklUZXA5ZjhSag?oc=5",
-      "published": "2026-11-30T08:26:00+00:00",
-      "summary": "Stock market today: BSE Sensex jumps over 1,300 points, Nifty50 tops 25,950; key reasons behind rally The Times of India",
-      "tags": [
-        "Index"
-      ]
-    },
-    {
       "source": "Economic Times",
       "title": "Wall Street moves to 23-hour trading from December 6. All you need to know",
       "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/wall-street-moves-to-23-hour-trading-from-december-6-all-you-need-to-know/slideshow/136288094.cms",
@@ -1062,16 +1209,6 @@
       "summary": "European stock market open: Dip buyers keep the good times rolling, look to end November on a high investingLive",
       "tags": [
         "Other"
-      ]
-    },
-    {
-      "source": "Google News",
-      "title": "NIFTY50 trades above above 25,900, SENSEX gains 1.5% in noon deals; BEML, Raymond, Lupin among buzzing stocks - Upstox",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPU004ZW91eXRjanZ5bmVXNEEwcnVaVlBTb2g5NEM3MDNESG44TEtSaFJuRWFvNmtTYUM2OGthbm5GUXJYMUt6bnVaY3ZtTXZMZ21sbFd3cXI0a0V3Q2JyY19Ucnd4X2Z2dXUxYkFwM0tCVElEejROcXVreElLTzNCYVdnRW14dS1wOHIwQVA2OWx3aFdTbE1BSVFtcWZmanY5LWlQSy14OEFMdnNMOUY5a2k2a21NYjBHbmUzMGI2Q0lSaEtfc2o4RWN5WDJPeTdnM0VQZGRUMjl6RmI3TWFEX1o0VnpZQQ?oc=5",
-      "published": "2026-11-30T08:14:03+00:00",
-      "summary": "NIFTY50 trades above above 25,900, SENSEX gains 1.5% in noon deals; BEML, Raymond, Lupin among buzzing stocks Upstox",
-      "tags": [
-        "Index"
       ]
     },
     {
@@ -1404,6 +1541,16 @@
       ]
     },
     {
+      "source": "Google News",
+      "title": "Share Market News: Sensex Soars 1,000 Points: 5 Reasons Behind Stock Market Rally Today - NDTV",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSHladld4RVpOd09iQjYxSFFELUlOZWZQSC1wRWhLZkxpQ0ppZldTaUNJOXgwQm9LcDBEV0xoTk9nLXJZTmh4ZDhCRk00TlRycHNWTkRyQm5PNDR3OHllVFVNcGl3ZzdGOGkyUml1a0NEZ0ZQQU9lLWdDRmpLd2duWjdwajZaTi14dXpJbmNGd2gtemtpYWlhb3RNREtlQzRtUURpYlhOZmI1SE5EV1Rfc0h1alJ2SjdmVGRrSVFMRdIBxwFBVV95cUxQLTJzNFpFNjMyVGFsSTlPWk5xNXNkZEp2TUdvR01PQXhGS1lBbjRvNUhGRTN5QXBQMG5MNWVkMVhJc1lrdU9WZGhEYWRnbnRiRk9FdlZtRzRncDdHSHZfOERjWVliTkFrTlptZzJXTkdfR3B5UklOZ0lzbHpFWVFlUjNxbEljX2VYaHprd0ZRM3d4TE92MFBXV0ZQd0FLZXQyazRiWFRmT0tiT3FyZlZNWGIyeldrOEdVRUFjblJfbXEtUUN1eVhZ?oc=5",
+      "published": "2026-11-30T06:21:12+00:00",
+      "summary": "Share Market News: Sensex Soars 1,000 Points: 5 Reasons Behind Stock Market Rally Today NDTV Stock Market Today Highlights: BSE Sensex jumps over 1600 points; Nifty50 tops 25,950 The Times of India Stock Market Today Highlights, Nov 30: Sensex rallies 1,200 pts, Nifty up 1.3% led",
+      "tags": [
+        "Index"
+      ]
+    },
+    {
       "source": "Business Standard",
       "title": "Gold, ICICI Bank, India exposure: Chris Wood's market playbook",
       "link": "https://www.business-standard.com/markets/news/gold-icici-bank-india-exposure-chris-wood-s-market-playbook-126113000334_1.html",
@@ -1474,16 +1621,6 @@
       "summary": "Smaller mutual fund houses are outperforming larger peers in India, with stock selection and bets on manufacturing, capital goods, healthcare and other less widely owned companies driving strong returns in 2026.",
       "tags": [
         "Other"
-      ]
-    },
-    {
-      "source": "Google News",
-      "title": "Stock Market Today: How Did Sensex Jump Nearly 700 Points And Nifty Open Near 25,800? 5 Key Factors Driving The Rally - Jagran Josh",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQLU5aUjExdlRKRzQ3cTBZV0dwdnI0MTh1OGtFbGNOTzg3SVkySHhfX3JXZU5BRU1rb1hWN24wUWRKSjFyZXdBMGhEUXVlZUU0ekNpNmVKMU1RNFVuYnJ5V0dWNk9la2NzM3BTM0tpdVZENFRrbndNekxDYjI0Tk1zOVQ4MjlzSUtTSENoX2s3TlRtcU11ck9MRU45aVlVU1l2dEEzSmI1Snh0RlBCa3VBYzNCSW8tMDVES0ZYT2JRd3FuM1BNSzJadHBSbTA0MVd4R29Pb2Y1azBNMU5ZbVBnaHFNazdJcFNaX1dGVmQ3RXdiaFd5SS01TFotT0M3bHdMeXfSAYgCQVVfeXFMTXNtWUV0bUQyMXJWTUVYRUs3a1kwbUpMWGdnOUc3WFBVcDF1bWwxbzR4TnltNklucEVTVklQTFBkcWZ2YTJUWFFoU3VHYVZzTVBKNE5PWGV2MEY4M3BmenkxQjc2UXh2RnJSNTJhVmMzMGgwZFBlSFpSOVBuUGlmY0tuVkdEbEtST0M2U1NFWHVMMDBpNTVSODR4Z18xeWVjNE5adUdDTWM1TElhTFNvdWw1c1h5Z2ZlbUpOdmY5NXgyZjA0WTBseHJoVlBiMXdjZ2lRSURwaFJKREtiNVhtWUdHSDdwd0Y0a3FNd2s4QVpUeVJkMExBNDFCXy1HbGhqbzVxSUNjaXQw?oc=5",
-      "published": "2026-11-30T05:51:16+00:00",
-      "summary": "Stock Market Today: How Did Sensex Jump Nearly 700 Points And Nifty Open Near 25,800? 5 Key Factors Driving The Rally Jagran Josh",
-      "tags": [
-        "Index"
       ]
     },
     {
@@ -1942,147 +2079,6 @@
       "title": "Tata Consumer Share Price Highlights: Tata Consumer Stock Price History",
       "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/tata-consumer-share-price-today-live-updates-30-nov-2026/liveblog/136281947.cms",
       "published": "2026-11-30T04:35:31+00:00",
-      "summary": "",
-      "tags": [
-        "Other"
-      ]
-    },
-    {
-      "source": "Economic Times",
-      "title": "ONGC Share Price Highlights: ONGC Stock Price History",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/ongc-stock-price-livestock-price-today-live-updates-30-nov-2026/liveblog/136281946.cms",
-      "published": "2026-11-30T04:35:30+00:00",
-      "summary": "",
-      "tags": [
-        "Other"
-      ]
-    },
-    {
-      "source": "Economic Times",
-      "title": "UltraTech Cem Share Price Highlights: UltraTech Cem. Stock Price History",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/ultratech-cem-share-price-today-live-30-nov-2026/liveblog/136281944.cms",
-      "published": "2026-11-30T04:35:30+00:00",
-      "summary": "",
-      "tags": [
-        "Other"
-      ]
-    },
-    {
-      "source": "Economic Times",
-      "title": "Adani Ports SEZ Share Price Highlights: Adani Ports SEZ Stock Price History",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/adani-ports-sez-share-price-live-30-nov-2026/liveblog/136281933.cms",
-      "published": "2026-11-30T04:35:24+00:00",
-      "summary": "",
-      "tags": [
-        "Other"
-      ]
-    },
-    {
-      "source": "Economic Times",
-      "title": "UPL Share Price Highlights: UPL Stock Price History",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/upl-share-price-today-live-30-nov-2026/liveblog/136281928.cms",
-      "published": "2026-11-30T04:35:18+00:00",
-      "summary": "",
-      "tags": [
-        "Other"
-      ]
-    },
-    {
-      "source": "Economic Times",
-      "title": "Eicher Motors Share Price Highlights: Eicher Motors Stock Price History",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/eicher-motors-stock-price-live-updates-30-nov-2026/liveblog/136281927.cms",
-      "published": "2026-11-30T04:35:18+00:00",
-      "summary": "",
-      "tags": [
-        "Other"
-      ]
-    },
-    {
-      "source": "Economic Times",
-      "title": "JSW Steel Share Price Highlights: JSW Steel Stock Price History",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/jsw-steel-stock-price-livestock-price-today-live-updates-30-nov-2026/liveblog/136281926.cms",
-      "published": "2026-11-30T04:35:18+00:00",
-      "summary": "",
-      "tags": [
-        "Other"
-      ]
-    },
-    {
-      "source": "Economic Times",
-      "title": "SBI Share Price Highlights: SBI Stock Price History",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/sbi-stock-price-today-live-30-nov-2026/liveblog/136281925.cms",
-      "published": "2026-11-30T04:35:18+00:00",
-      "summary": "",
-      "tags": [
-        "Banks"
-      ]
-    },
-    {
-      "source": "Economic Times",
-      "title": "Asian Paints Share Price Highlights: Asian Paints Stock Price History",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/asian-paints-share-price-live-30-nov-2026/liveblog/136281916.cms",
-      "published": "2026-11-30T04:35:10+00:00",
-      "summary": "",
-      "tags": [
-        "Other"
-      ]
-    },
-    {
-      "source": "Economic Times",
-      "title": "SBI Life Share Price Highlights: SBI Life Stock Price History",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/sbi-life-stock-price-live-updates-30-nov-2026/liveblog/136281914.cms",
-      "published": "2026-11-30T04:35:06+00:00",
-      "summary": "",
-      "tags": [
-        "Banks"
-      ]
-    },
-    {
-      "source": "Economic Times",
-      "title": "Tech Mahindra Share Price Highlights: Tech Mahindra Stock Price History",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/tech-mahindra-stock-price-today-live-30-nov-2026/liveblog/136281913.cms",
-      "published": "2026-11-30T04:35:05+00:00",
-      "summary": "",
-      "tags": [
-        "IT",
-        "Auto"
-      ]
-    },
-    {
-      "source": "Economic Times",
-      "title": "NTPC Share Price Highlights: NTPC Stock Price History",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/ntpc-share-price-today-live-30-nov-2026/liveblog/136281912.cms",
-      "published": "2026-11-30T04:35:05+00:00",
-      "summary": "",
-      "tags": [
-        "Other"
-      ]
-    },
-    {
-      "source": "Economic Times",
-      "title": "ICICI Bank Share Price Highlights: ICICI Bank Stock Price History",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/icici-bank-share-price-today-live-30-nov-2026/liveblog/136281911.cms",
-      "published": "2026-11-30T04:35:05+00:00",
-      "summary": "",
-      "tags": [
-        "Banks"
-      ]
-    },
-    {
-      "source": "Economic Times",
-      "title": "LTIMindtree Share Price Highlights: LTIMindtree Stock Price History",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/ltimindtree-stock-price-livestock-price-today-live-updates-30-nov-2026/liveblog/136281900.cms",
-      "published": "2026-11-30T04:34:58+00:00",
-      "summary": "",
-      "tags": [
-        "Other"
-      ]
-    },
-    {
-      "source": "ET Stocks",
-      "title": "Apollo Hospital Share Price Highlights: Apollo Hospital Stock Price History",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/apollo-hospital-share-price-today-live-30-nov-2026/liveblog/136281898.cms",
-      "published": "2026-11-30T04:34:53+00:00",
       "summary": "",
       "tags": [
         "Other"
