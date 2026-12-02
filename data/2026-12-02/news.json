@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T18:00:57+00:00",
+  "generated_at": "2026-12-02T18:15:40+00:00",
   "sources": {
     "Economic Times": {
       "ok": true,
@@ -31,6 +31,16 @@
     }
   },
   "items": [
+    {
+      "source": "Google News",
+      "title": "Opinion | Americans are jumping to the wrong conclusion about the stock market - The Washington Post",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNWJiSUhHdjFFRnp0cEt0VjhzWFEwMkVvLTQ2aUdCTjFVUEYxQ1owWnZ6UllfZWFUX2R5OGZmRUN1cm9IVEV2Unk0TFpqZEtHVjdUY0FDTUFHTWFYYk1JQkFXbW1qLWdTOTdNSDBONWNKTGZCamFFbkpwa014eGdQZ2NLMEZ6cUJUN3RXMzcyZ3F0ZE0?oc=5",
+      "published": "2026-12-02T18:08:44+00:00",
+      "summary": "Opinion | Americans are jumping to the wrong conclusion about the stock market The Washington Post",
+      "tags": [
+        "Other"
+      ]
+    },
     {
       "source": "Livemint",
       "title": "Upcoming IPO: TMC Transformers’  ₹550 cr public issue; opening date, price band, other key financials for investors",
@@ -79,16 +89,6 @@
       "summary": "SPDR Portfolio MSCI Global Stock Market ETF declares semi-annual distribution of $0.6410 TradingView",
       "tags": [
         "Global"
-      ]
-    },
-    {
-      "source": "Google News",
-      "title": "Opinion | Americans are jumping to the wrong conclusion about the stock market - The Washington Post",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNWJiSUhHdjFFRnp0cEt0VjhzWFEwMkVvLTQ2aUdCTjFVUEYxQ1owWnZ6UllfZWFUX2R5OGZmRUN1cm9IVEV2Unk0TFpqZEtHVjdUY0FDTUFHTWFYYk1JQkFXbW1qLWdTOTdNSDBONWNKTGZCamFFbkpwa014eGdQZ2NLMEZ6cUJUN3RXMzcyZ3F0ZE0?oc=5",
-      "published": "2026-12-02T17:02:28+00:00",
-      "summary": "Opinion | Americans are jumping to the wrong conclusion about the stock market The Washington Post",
-      "tags": [
-        "Other"
       ]
     },
     {
