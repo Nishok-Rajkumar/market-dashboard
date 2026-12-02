@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T14:48:02+00:00",
+  "generated_at": "2026-12-02T17:45:14+00:00",
   "sources": {
     "Economic Times": {
       "ok": true,
@@ -32,13 +32,230 @@
   },
   "items": [
     {
-      "source": "Business Standard",
-      "title": "Bigger bond market does not mean deeper market, says RBI's Rohit Jain",
-      "link": "https://www.business-standard.com/markets/news/bigger-bond-market-does-not-mean-deeper-market-says-rbi-s-rohit-jain-126120201176_1.html",
-      "published": "2026-12-02T14:26:43+00:00",
-      "summary": "RBI Deputy Governor Rohit Jain calls for broader investor participation, stronger market-making and better liquidity across government securities, corporate bonds and repo markets",
+      "source": "Google News",
+      "title": "US Stocks Mixed as Chipmakers Halt Blistering Run: Markets Wrap - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYk9nVkhPY25TZERJT1hiT3JwbENQbUVyS3JfMVVmTXIwdS0yekthVnZ2NGtSS3FFNFdBVm9vQ3MxU3o3VkxNTW9NLTlDeUFCN2MxS2h4aVE3RHJfMGRjY1hldDFJeEVsOTZ1ZjhfSjNOdmVydWJ3TXpNenAyWmRheTZUb1lyaFBqR0hqNmU3X1RsRXZq?oc=5",
+      "published": "2026-12-02T17:16:33+00:00",
+      "summary": "US Stocks Mixed as Chipmakers Halt Blistering Run: Markets Wrap Bloomberg.com",
       "tags": [
-        "RBI & rates"
+        "Other"
+      ]
+    },
+    {
+      "source": "Google News",
+      "title": "Opinion | Americans are jumping to the wrong conclusion about the stock market - The Washington Post",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNWJiSUhHdjFFRnp0cEt0VjhzWFEwMkVvLTQ2aUdCTjFVUEYxQ1owWnZ6UllfZWFUX2R5OGZmRUN1cm9IVEV2Unk0TFpqZEtHVjdUY0FDTUFHTWFYYk1JQkFXbW1qLWdTOTdNSDBONWNKTGZCamFFbkpwa014eGdQZ2NLMEZ6cUJUN3RXMzcyZ3F0ZE0?oc=5",
+      "published": "2026-12-02T17:02:28+00:00",
+      "summary": "Opinion | Americans are jumping to the wrong conclusion about the stock market The Washington Post",
+      "tags": [
+        "Other"
+      ]
+    },
+    {
+      "source": "Business Standard",
+      "title": "Benchmarks slide nearly 1% amid rising oil prices; Sensex declines 850 pts",
+      "link": "https://www.business-standard.com/markets/news/benchmarks-slide-nearly-1-amid-rising-oil-prices-sensex-declines-850-pts-126120201326_1.html",
+      "published": "2026-12-02T16:58:41+00:00",
+      "summary": "Sensex falls 1.01% and Nifty 50 drops 0.86% as IT, banking and heavyweight stocks lead broad-based selling ahead of the RBI policy decision.",
+      "tags": [
+        "Crude & commodities",
+        "Index"
+      ]
+    },
+    {
+      "source": "BusinessLine",
+      "title": "SEBI cautions investors against unregulated products, including foreign securities",
+      "link": "https://www.thehindubusinessline.com/markets/sebi-cautions-investors-against-unregulated-products-including-foreign-securities/article71770178.ece",
+      "published": "2026-12-02T16:41:44+00:00",
+      "summary": "SEBI says investors participating in such investments would not have access to investor protection benefits under its jurisdiction or that of recognised stock exchanges in the event of disputes",
+      "tags": [
+        "Other"
+      ]
+    },
+    {
+      "source": "BusinessLine",
+      "title": "India’s rice procurement drops 10%, but Punjab supplies 23% more to government",
+      "link": "https://www.thehindubusinessline.com/economy/agri-business/indias-rice-procurement-drops-10-but-punjab-supplies-23-more-to-centre/article71768076.ece",
+      "published": "2026-12-02T16:24:15+00:00",
+      "summary": "Agriculture Ministry data show lower purchases across several major rice-producing States, with procurement particularly weak in southern India.",
+      "tags": [
+        "Other"
+      ]
+    },
+    {
+      "source": "BusinessLine",
+      "title": "MTF book declines 1.45% in October as mid- and small-cap correction triggers deleveraging",
+      "link": "https://www.thehindubusinessline.com/markets/mtf-book-declines-145-in-october-as-mid-and-small-cap-correction-triggers-deleveraging/article71769151.ece",
+      "published": "2026-12-02T16:23:28+00:00",
+      "summary": "Industry MTF book falls to ₹1.54 lakh crore despite 37 per cent annual growth, while derivatives activity recovers and cash-market turnover remains weak",
+      "tags": [
+        "Other"
+      ]
+    },
+    {
+      "source": "BusinessLine",
+      "title": "India’s LPG consumption declines for second consecutive month in November",
+      "link": "https://www.thehindubusinessline.com/markets/commodities/indias-lpg-consumption-declines-for-second-consecutive-month-in-november/article71768089.ece",
+      "published": "2026-12-02T16:22:18+00:00",
+      "summary": "LPG usage by the world’s second largest consumer declined by more than 2% m-o-m and over 13% y-o-y to 2.47 million tonnes (mt) last month",
+      "tags": [
+        "Other"
+      ]
+    },
+    {
+      "source": "BusinessLine",
+      "title": "Buy on rumours, sell on news: Profit-booking, weak rupee, and costly crude drag markets",
+      "link": "https://www.thehindubusinessline.com/markets/buy-on-rumours-sell-on-news-profit-booking-weak-rupee-and-costly-crude-drag-markets/article71769485.ece",
+      "published": "2026-12-02T16:20:58+00:00",
+      "summary": "The rupee weakened by 40 paise to close at ₹92.9 against the US dollar",
+      "tags": [
+        "Results",
+        "Crude & commodities",
+        "Rupee"
+      ]
+    },
+    {
+      "source": "Business Standard",
+      "title": "BSE gets Sebi's approval to launch derivatives on MSCI India index",
+      "link": "https://www.business-standard.com/markets/news/bse-gets-sebi-s-approval-to-launch-derivatives-on-msci-india-index-126120201363_1.html",
+      "published": "2026-12-02T16:14:53+00:00",
+      "summary": "The exchange plans to introduce cash-settled monthly futures and options contracts on the index, which comprises 165 stocks and represents about 85 per cent of India's equity universe.",
+      "tags": [
+        "Other"
+      ]
+    },
+    {
+      "source": "BusinessLine",
+      "title": "Makaibari farm takes Darjeeling tea heritage to a global fashion platform",
+      "link": "https://www.thehindubusinessline.com/economy/agri-business/makaibari-takes-darjeeling-tea-heritage-to-a-global-fashion-platform/article71768595.ece",
+      "published": "2026-12-02T16:14:43+00:00",
+      "summary": "The 165-year-old tea estate will showcase its heritage and introduce its Zero Proof range at Business of Fashion VOICES 2026 in the UK",
+      "tags": [
+        "Global"
+      ]
+    },
+    {
+      "source": "Economic Times",
+      "title": "Vietnam EV maker reports over $1 bn Q3 loss despite rising sales",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/vietnam-ev-maker-reports-over-1-bn-q3-loss-despite-rising-sales/articleshow/136382910.cms",
+      "published": "2026-12-02T16:08:00+00:00",
+      "summary": "Nasdaq-listed Vietnamese electric vehicle maker VinFast lost more than $1 billion in the third quarter despite soaring sales, it said on Wednesday, following a prolonged trend. The figures come after VinFast reported net losses of more than $1 billion for each of the last three q",
+      "tags": [
+        "Results",
+        "Auto"
+      ]
+    },
+    {
+      "source": "Economic Times",
+      "title": "FIU imposes over Rs 8-crore penalty on US crypto exchange Kraken",
+      "link": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/fiu-imposes-over-rs-8-crore-penalty-on-us-crypto-exchange-kraken/articleshow/136382848.cms",
+      "published": "2026-12-02T16:01:07+00:00",
+      "summary": "In a significant move, the Financial Intelligence Unit has levied a hefty penalty exceeding Rs 8.64 crore on Kraken due to serious breaches of India’s anti-money laundering laws. The company reportedly failed to meet essential reporting requirements while servicing Indian clients",
+      "tags": [
+        "Other"
+      ]
+    },
+    {
+      "source": "Economic Times",
+      "title": "Govt clears urban infrastructure projects worth Rs 6,100 crore across six states",
+      "link": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/govt-clears-urban-infrastructure-projects-worth-rs-6100-crore-across-six-states/articleshow/136382715.cms",
+      "published": "2026-12-02T15:58:09+00:00",
+      "summary": "On Wednesday, the government approved urban infrastructure projects exceeding Rs 6,100 crore across six states, including Tamil Nadu and Andhra Pradesh. These projects encompass various urban initiatives, such as redevelopment of economically weaker section settlements and stormw",
+      "tags": [
+        "Other"
+      ]
+    },
+    {
+      "source": "Google News",
+      "title": "Stock Market Correction: Here's the Simple Investing Plan I'm Following Right Now - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSnNsODFBVWU1OUhFQmxqWFFqamVLeWdBaUpWTGNHdU05S0kxLV9HdXhyeVhsb3Vod09sQVJvOTVPMmlLbnpBVXNzWXVFYXowMXl4RUZyVmpfVEttTG1kaGNkTnk0UjFud0lwRjk0NFgxeWNYWkF6MHhDREptRFQ3SXA2VDY0Q21QQlBFbzg0NktiZGlwSjYtMmdXQzBSWkZsNnJB?oc=5",
+      "published": "2026-12-02T15:50:01+00:00",
+      "summary": "Stock Market Correction: Here's the Simple Investing Plan I'm Following Right Now Yahoo Finance",
+      "tags": [
+        "Other"
+      ]
+    },
+    {
+      "source": "Google News",
+      "title": "The Stock Market’s Fitting Tribute to Warren Buffett - Barron's",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY0dVbDdfaEJpVU9GWGR4eVhHbGtKdFZwMEpVOThlY2pCYWRzNlFoRGNFdmg1Q1NPYXNwb0VkUzFheGViZTI1UHhLVUhEQzlabWVmUTZUQUJUT01kcHBWNDNXMFF5b2FPQi10RHhIYUxFUkJoLTdaaXVFMS1oMlZERA?oc=5",
+      "published": "2026-12-02T15:50:00+00:00",
+      "summary": "The Stock Market’s Fitting Tribute to Warren Buffett Barron's",
+      "tags": [
+        "Other"
+      ]
+    },
+    {
+      "source": "Google News",
+      "title": "Bitcoin Swings Around $60,000 as AI Trade Falters - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOXzFDbGk0cHBQQU1Dam5UZV8yYUNiQ0QxX2dPZGtLQks0TlJMUndiX3QwcjdtSEVUWmZNbXlaVkdrZV95a3Z5aUhSM2tKR2Mwem9HQ1NMNk5CRWdEYjkzcHdZdGM3R2ZtMURmdXVSeTJXd0VPc0o5a2drY1E0NEQ1Nml0NzB0SlFHSUZtSUd1aEFEVDNiQlI0WTVTd1RnT2x4?oc=5",
+      "published": "2026-12-02T15:47:35+00:00",
+      "summary": "Bitcoin Swings Around $60,000 as AI Trade Falters Bloomberg.com",
+      "tags": [
+        "Other"
+      ]
+    },
+    {
+      "source": "Economic Times",
+      "title": "Market Trading Guide: Trent among 3 stocks to buy on Thursday for healthy returns",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-trent-among-3-stocks-to-buy-on-thursday-for-healthy-returns/slideshow/136382493.cms",
+      "published": "2026-12-02T15:42:08+00:00",
+      "summary": "Indian markets declined amid profit booking, rising crude prices, rupee weakness and global uncertainty. Amid volatility, market expert Sachin Gupta recommends three stocks—Ipca Laboratories, Trent and V-Mart—with technical breakouts indicating potential upside.",
+      "tags": [
+        "Other"
+      ]
+    },
+    {
+      "source": "BusinessLine",
+      "title": "SoftBank cashes out ₹1,882 cr of Meesho, sells 1.58% stake",
+      "link": "https://www.thehindubusinessline.com/markets/softbank-cashes-out-1882-cr-of-meesho-sells-158-stake/article71770138.ece",
+      "published": "2026-12-02T15:39:25+00:00",
+      "summary": "SoftBank’s holding in Meesho decreases to 5.26% from 6.84%",
+      "tags": [
+        "Other"
+      ]
+    },
+    {
+      "source": "BusinessLine",
+      "title": "Maharashtra State Electricity Distribution Company files for ‌₹10,000-crore IPO",
+      "link": "https://www.thehindubusinessline.com/markets/maharashtra-state-electricity-distribution-company-files-for-10000-crore-ipo/article71769839.ece",
+      "published": "2026-12-02T15:31:56+00:00",
+      "summary": "The company plans ​a fresh issue of shares worth up ⁠to ₹10,000 crore, with existing shareholders not selling any stakes",
+      "tags": [
+        "IPO"
+      ]
+    },
+    {
+      "source": "Livemint",
+      "title": "Gold price prediction: How US Fed FOMC meeting outcome will impact precious metal rates? Right time to buy now?",
+      "link": "https://www.livemint.com/market/stock-market-news/gold-price-prediction-how-us-fed-fomc-meeting-outcome-will-impact-precious-metal-rates-right-time-to-buy-now-11796222058625.html",
+      "published": "2026-12-02T15:06:25+00:00",
+      "summary": "Gold price prediction: The US Federal Reserve's interest rate decision is expected to be the biggest near-term trigger for gold prices. Higher interest rates generally weigh on gold because the precious metal does not offer interest income.",
+      "tags": [
+        "Global",
+        "Crude & commodities"
+      ]
+    },
+    {
+      "source": "Business Standard",
+      "title": "Sebi flags risks of unregulated foreign securities after account breaches",
+      "link": "https://www.business-standard.com/markets/news/sebi-flags-risks-of-unregulated-foreign-securities-after-account-breaches-126120201234_1.html",
+      "published": "2026-12-02T15:00:57+00:00",
+      "summary": "The regulator said investors holding overseas securities may not have access to its grievance redressal mechanisms or investor protection benefits in case of disputes",
+      "tags": [
+        "Other"
+      ]
+    },
+    {
+      "source": "Google News",
+      "title": "Dec 02: Sensex, Nifty Extend Losses for Second Day as RBI Rate Concerns, Crude Surge - The Indian Awaaz",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVl8wQU5idXlpMC1jR040WjQtWWZQLXhtUC1lU3BEU3BBRDVsaTBEeDhEeDI2SXVTaU9aYXlaZ2FibHNPQUFXY1J6VjFJZ0g3YTZ5bmhNZTk0VWxrQ01qYWp3TmRtR09rRE0tMnFvX3ItdV93RXlJM2Rfc1VHbTJvTXhTMnlzQThUemRydWtMb3ZjZWtvSk1uQ05fMFBuM2U2Z1M3WkRPMW84VmVoM0E?oc=5",
+      "published": "2026-12-02T14:48:29+00:00",
+      "summary": "Dec 02: Sensex, Nifty Extend Losses for Second Day as RBI Rate Concerns, Crude Surge The Indian Awaaz",
+      "tags": [
+        "RBI & rates",
+        "Crude & commodities",
+        "Index"
       ]
     },
     {
@@ -73,16 +290,6 @@
       ]
     },
     {
-      "source": "Google News",
-      "title": "Opinion | The stock market isn’t a casino. It’s a piggy bank. - The Washington Post",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNWJiSUhHdjFFRnp0cEt0VjhzWFEwMkVvLTQ2aUdCTjFVUEYxQ1owWnZ6UllfZWFUX2R5OGZmRUN1cm9IVEV2Unk0TFpqZEtHVjdUY0FDTUFHTWFYYk1JQkFXbW1qLWdTOTdNSDBONWNKTGZCamFFbkpwa014eGdQZ2NLMEZ6cUJUN3RXMzcyZ3F0ZE0?oc=5",
-      "published": "2026-12-02T14:02:28+00:00",
-      "summary": "Opinion | The stock market isn’t a casino. It’s a piggy bank. The Washington Post",
-      "tags": [
-        "Banks"
-      ]
-    },
-    {
       "source": "BusinessLine",
       "title": "Broker’s Call: InterGlobe Aviation (Sell)",
       "link": "https://www.thehindubusinessline.com/markets/brokers-call-interglobe-aviation-sell/article71768708.ece",
@@ -113,16 +320,6 @@
       ]
     },
     {
-      "source": "BusinessLine",
-      "title": "MTF book declines 1.45% in October as mid- and small-cap correction triggers deleveraging",
-      "link": "https://www.thehindubusinessline.com/markets/mtf-book-declines-145-in-october-as-mid-and-small-cap-correction-triggers-deleveraging/article71769151.ece",
-      "published": "2026-12-02T13:46:03+00:00",
-      "summary": "Industry MTF book falls to ₹1.54 lakh crore despite 37 per cent annual growth, while derivatives activity recovers and cash-market turnover remains weak",
-      "tags": [
-        "Other"
-      ]
-    },
-    {
       "source": "Economic Times",
       "title": "Realty firms must focus on building affordable housing projects: Union Min Tokhan Sahu",
       "link": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/realty-firms-must-focus-on-building-affordable-housing-projects-union-min-tokhan-sahu/articleshow/136377843.cms",
@@ -138,16 +335,6 @@
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-clarifies-norms-for-dual-directorships-on-amc-and-sponsor-group-company-boards/articleshow/136377744.cms",
       "published": "2026-12-02T13:41:56+00:00",
       "summary": "The Securities and Exchange Board of India (SEBI) has clarified that independent directors on the boards of asset management companies (AMCs) can also serve as independent directors on the boards of their mutual fund sponsors' group companies, subject to compliance with existing ",
-      "tags": [
-        "Other"
-      ]
-    },
-    {
-      "source": "Google News",
-      "title": "‘The casino has gotten very attractive to people’: Warren Buffett has died at a pivotal moment for the stock market - MarketWatch",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOX1pMdHlrRDdhemo1Z3hwYlV3Qko4dDlISUR4eHhFZWk2VlM3WC16WU9NUkxYQTQ0VTd3RHlzWFRTY1pGR1YyM3AyNUlwWF9Eck13dUEzNUFPUzVpTHVLeXhQbVFRQ1Q3N3BxNWhqaXFLYWdyLUN1VjFKV1pncWZtMkVBbzV1c1R4RUd3eUdIMXJHelQtVWZEN1J1bnVmWTF5bzl6QzVkTjZGWXZEQ0tPblFsWFF4TWp6U0JuSW5HUnN2ZF9IMktYRDMwal9kQ0drWmtuT1NWZXhWMDdrcE5iMk5sZ3N4dGIyQ3VsWWZMSlI?oc=5",
-      "published": "2026-12-02T13:40:00+00:00",
-      "summary": "‘The casino has gotten very attractive to people’: Warren Buffett has died at a pivotal moment for the stock market MarketWatch",
       "tags": [
         "Other"
       ]
@@ -174,23 +361,13 @@
     },
     {
       "source": "Economic Times",
-      "title": "US Stock Market Live Updates: Nasdaq futures fall as AI rebound loses steam; oil prices rise",
+      "title": "Nasdaq falls as AI recovery pauses; healthcare supports broader market:  Stock Market Live Updates",
       "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-ai-stocks-amd-nvidia-anthropic-marvell-micron-warren-buffett-berkshire-hathaway-brent-crude-inflation-fed-rate-hike-treasury-yield-news-2nd-december-2026/liveblog/136377553.cms",
       "published": "2026-12-02T13:31:48+00:00",
       "summary": "",
       "tags": [
         "Global",
-        "Crude & commodities"
-      ]
-    },
-    {
-      "source": "Google News",
-      "title": "Jim Cramer's top 10 things to watch in the stock market Wednesday - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWkRzOW9OaWpMbmRza2RuRXB2WjRaQm56cHUxb1FQM3FSZkcyeW5WT0FuNHg5THFzRzhjQUFITlphRG0zSjRhTEJPcGVsVzFtdjBNd2RfQmhJWXB6NHNuaGNVam9WcDBSa1FiZzFtbEJGREx1cDkwMjlnVUNER0I4VzRRcUZDbTllcWtfN1ZZVDkwSHFaMDB6N2pZYjd0YTB0aGZZUmhad1diQzFITlZGVTcxekFCZw?oc=5",
-      "published": "2026-12-02T13:30:34+00:00",
-      "summary": "Jim Cramer's top 10 things to watch in the stock market Wednesday CNBC",
-      "tags": [
-        "Other"
+        "Pharma"
       ]
     },
     {
@@ -226,21 +403,11 @@
       ]
     },
     {
-      "source": "BusinessLine",
-      "title": "Makaibari takes Darjeeling tea heritage to a global fashion platform",
-      "link": "https://www.thehindubusinessline.com/economy/agri-business/makaibari-takes-darjeeling-tea-heritage-to-a-global-fashion-platform/article71768595.ece",
-      "published": "2026-12-02T12:47:06+00:00",
-      "summary": "The 165-year-old tea estate will showcase its heritage and introduce its ZeroProof range at Business of Fashion VOICES 2026 in the UK",
-      "tags": [
-        "Global"
-      ]
-    },
-    {
       "source": "Google News",
-      "title": "The Stock Market’s Fitting Tribute to Warren Buffett - Barron's",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY0dVbDdfaEJpVU9GWGR4eVhHbGtKdFZwMEpVOThlY2pCYWRzNlFoRGNFdmg1Q1NPYXNwb0VkUzFheGViZTI1UHhLVUhEQzlabWVmUTZUQUJUT01kcHBWNDNXMFF5b2FPQi10RHhIYUxFUkJoLTdaaXVFMS1oMlZERA?oc=5",
-      "published": "2026-12-02T12:47:00+00:00",
-      "summary": "The Stock Market’s Fitting Tribute to Warren Buffett Barron's",
+      "title": "Closing Auction Session (CAS): Meaning, Timings, Process - Groww",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xTG5CaFVZbVN2ZlVXM1lCclBEaVRGNks1RC0yWFNPVFk0dFF5eFNYck5ITXNHMTdXekgweHNFVjVYTW1xbTVVZDdsa0FfT1Rwa2RFeUhIUFY?oc=5",
+      "published": "2026-12-02T12:56:22+00:00",
+      "summary": "Closing Auction Session (CAS): Meaning, Timings, Process Groww",
       "tags": [
         "Other"
       ]
@@ -263,16 +430,6 @@
       "summary": "Sensex, Nifty Extend Losses for Second Straight Session; Investors Lose Rs. 5.94 Lakh Crore Hindusthan Samachar English",
       "tags": [
         "Index"
-      ]
-    },
-    {
-      "source": "BusinessLine",
-      "title": "India’s rice procurement drops 10%, but Punjab supplies 23% more to government",
-      "link": "https://www.thehindubusinessline.com/economy/agri-business/indias-rice-procurement-drops-10-but-punjab-supplies-23-more-to-centre/article71768076.ece",
-      "published": "2026-12-02T12:31:14+00:00",
-      "summary": "Agriculture Ministry data show lower purchases across several major rice-producing States, with procurement particularly weak in southern India.",
-      "tags": [
-        "Other"
       ]
     },
     {
@@ -303,6 +460,18 @@
       "summary": "Warren Buffett’s investment journey reveals costly mistakes in IBM, Kraft Heinz and Berkshire Hathaway, alongside a major American Express success. His experiences highlight the risks of misjudging competitive advantages and the rewards of contrarian investing.",
       "tags": [
         "Other"
+      ]
+    },
+    {
+      "source": "Google News",
+      "title": "Markets tumble ahead of RBI policy; crude surge and rupee weakness add to pressure - The Hindu",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxObU5Vb0ZldllURGVyOF9sVWhPZlphN1pqMVN0b2NNeXVtdzA4dUF0bU9CVW1JVlU1UERCWGVQdFh3S19qd3NkOUgxSENESk5JOVZid2lveDBXSkdRQ3ZKMXYtRVFLWFV4eEtvczA5VWZqVFhOMEZKTVV6bFlaczVWdW9UcTRLQkFSQ2FiSWptMjlUUTNtakJjT0JiMkJTWVBPOTBDYkRfNmNubDdQOEFHUERjWG44TDh1WmtYb05FQzJjcVZpNDJkby1sVUF3MEhyeV9XaUpTQXVkT1R0QmI1V0xqUW5GamhkQmJZVmN1WERqMzVz0gH7AUFVX3lxTE9OclFuU2h1SXNxTmFLdG1ob3psY1dhTXRSdF96QjRrS2ppNFU4ZXlWVHBabDIwNWhVS2pvdzJrLUhreEx6MHhoNGpVMXB6dWFVLTZyeUVyTHpiTWNjZ2o0aHZ1M01nUjEyVy1yMUR4dWVDV3lLODZmbEF4M0p1TjYtOXdxeHRrVGlDQ1J3eWF2djRrMDVTekY2WGF5V0FUcFRhQXBqeUpwd0JiQ09yZmxKOUZpVWlzN2E0ajBRZHdXRm5pRU9mbUtsbHktcUk1MHNldlRwYUlXU25aMFc5QkhpR0oxRUY3UUppeUZ0enpFTG4tSDZzblNEN3B3?oc=5",
+      "published": "2026-12-02T12:06:30+00:00",
+      "summary": "Markets tumble ahead of RBI policy; crude surge and rupee weakness add to pressure The Hindu",
+      "tags": [
+        "RBI & rates",
+        "Crude & commodities",
+        "Rupee"
       ]
     },
     {
@@ -411,26 +580,6 @@
       "summary": "Indian Stock Market ends lower; Sensex falls 852 points, Nifty slips below 25,700 Punjab Newsline",
       "tags": [
         "Index"
-      ]
-    },
-    {
-      "source": "Google News",
-      "title": "Top gainers and losers, Dec 2: TCS drops 4%, IndiGo, BSE fall 3%, Trent surges 4%; check list - Upstox",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOajFtZkNfU3NGQXJ1LXpBU01yOHotZVVObnJWM0JnWUVhRjZmbDk3d0l3ZC1pX1ZVTVNnTjYzNVlBVzdfR2FvQkJ0T01aWmtkUnhKbFRRcjFwZ2M3a2FGN0lTUmdyWFFQd1h4d3lLSkh6RzQ5UHBRWFNTWWZwSjJPTW9LQzF2LWZVVlRHYlNNSmlfeWVzM3p1bWtRRkVkckU1ckkwd3I5Zms4b0RvRVFIZU5RQnZFN2VfWTlpOWtISXN2dUx6N2tpdjRjRVJZQlZUWkpobU1heWlfU2NX?oc=5",
-      "published": "2026-12-02T11:05:22+00:00",
-      "summary": "Top gainers and losers, Dec 2: TCS drops 4%, IndiGo, BSE fall 3%, Trent surges 4%; check list Upstox",
-      "tags": [
-        "IT"
-      ]
-    },
-    {
-      "source": "Google News",
-      "title": "India's power expansion puts 19 state utilities on the stock market radar- Moneycontrol.com - LinkedIn",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZ3lYTDVaWGtrSEJqeHp0ZVB6enl0SkdxX1hBQmp6NWgyWEhqWEN2Y2lSb0VabVpybkNaWWtJUW1FSHpZWElFZzNiSVVyRkhJaGNpanBERUlVQkFmUVl6TnhwTHdfc2t5b0ZpQTBuVUxyTEZvMEhBYnkwcWxFa0NOVjJZRDBPWWU0MUlUVk5iY2o3R1hMOElZZlFCbjFINmJfSDBERHlFeEo0M2EzZWVabExsbng1SGlMUHgzQ2xCMk1WUQ?oc=5",
-      "published": "2026-12-02T11:03:35+00:00",
-      "summary": "India's power expansion puts 19 state utilities on the stock market radar- Moneycontrol.com LinkedIn",
-      "tags": [
-        "Other"
       ]
     },
     {
@@ -582,37 +731,6 @@
     },
     {
       "source": "Google News",
-      "title": "Closing Bell: Sensex, Nifty Extend Losses for 2nd Day; IT, FMCG and Realty Stocks Fall - Dalal Street Investment Journal",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWjZUVVNlMkpUZzNuS1Brd2JRdG5Td3BCMEVXaWJPTGQzc0RQLVJmWnc1WUstMXl6MHYwYWF2bXhnMi02SW5ta3dEMXpZXzc1Qmd2a1gxd1ZPMUgxQk8tUDlKYW9JaWlYcnpORlY0djhaVXdyd3FINUcwTWNjbkFrVGFvZDRWdWZqSXYyYnZWQ2hXdl91UEoyNXFwQ3VRRXU5Ym5wMWhjQXRHQVVYVVVjOFpBQTM0OGdGM3Q1MWxqYXR1djZmdERjRUprdw?oc=5",
-      "published": "2026-12-02T10:30:58+00:00",
-      "summary": "Closing Bell: Sensex, Nifty Extend Losses for 2nd Day; IT, FMCG and Realty Stocks Fall Dalal Street Investment Journal",
-      "tags": [
-        "Index"
-      ]
-    },
-    {
-      "source": "Google News",
-      "title": "Sensex Today Tanks 852 Points | Nifty Below 26,700 | 5 Reasons Why Indian Share Markets Are Falling - Equitymaster",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPaFhlRTQzV09fQ2lNazhzN2I1N1I0cHlub1ZVWlBEblRpWHlrUmFSSTJ2RjlvZEhvamFRbTdBMUZ1VVl6NE95VGxabklBV2NPNjVva1dna29xMHJINU9rS1F2dmdvX3pUU0o1S0dqUFlVMk1qMWxndWFaOU5HWXNXTXFsMmJkaUIwS1padGExSkxTekFSWmgzNEp5M0wwMGdHY1UzWWk1eFlta19VTU5TSldQcHhJa1RXRENRaDNNUkkweW82cXNvZnhNLVRmRVR1ZDU4YjB3UHlvTk9hcTVMMEdfV2RvUTRVY29VNXR3?oc=5",
-      "published": "2026-12-02T10:26:59+00:00",
-      "summary": "Sensex Today Tanks 852 Points | Nifty Below 26,700 | 5 Reasons Why Indian Share Markets Are Falling Equitymaster",
-      "tags": [
-        "Index"
-      ]
-    },
-    {
-      "source": "Google News",
-      "title": "Sensex closes 852 points lower as India braces for an RBI rate hike on Friday - MLQ.ai",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSnoyUGQ2VFpLN3d3bkZMelBVak5rd2hRLWJGb1JtNnZDb1lFeVZlR1FOMFVoYTRLMUxyR3V6NHZMd2hIdFNQeXBYQTRicjZYN2ZuamZpSm5WNzlRU3gxR1VYZzN0Z215enR6aHh1THBUb0F6OEhJd2VyQk9iWXJ2WkZNdWNQR3BPOXBhVnptRDBJRTI5S1I5M2g2a21OQQ?oc=5",
-      "published": "2026-12-02T10:25:00+00:00",
-      "summary": "Sensex closes 852 points lower as India braces for an RBI rate hike on Friday MLQ.ai",
-      "tags": [
-        "RBI & rates",
-        "Index"
-      ]
-    },
-    {
-      "source": "Google News",
       "title": "Stock Market Highlights, Sensex Today: Sensex Closes 852 Points Lower As AI Trade Rebounds - NDTV",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNkN6YktGVVFSVmE0XzdlWTMxVTVRREtVMVhkNGNWM1M1aWJPTTF4VFZ5TGFqUDZhQWRDOGwxTzJuZmFiRUxnNHJUc2hJWVFFcmdGMEFycFJ3NktCM3VkZjFiTEg4aGV6bFRKSU9mNDViUkQwVjJiQmp3SktqMkVBWXl6clcyUFYwOERWMVVrS3BxOWhYNlVVTFY0SFpFT2xtSzhWNWZoM18wUXZfdjBRVk5pMGFOYWZWOHVudHdCY0doY3pUNDFBRURn0gHSAUFVX3lxTE0xYkpjU0t3cVJ6V05aYm5iTzZ0LThlUk5rV1EzUFNiMGJKWlVmWVd5SUpPcFNjSTRlb291alowNlF4eDJtVmMxdHlUWkVzN1lxTkNnR1B1S1F3OHVOSldKYlpId01JbWhOWFNHZDJJZENCc2JKeFFMUWM5V2ZZTXd3TTN1ZWhLUTNHa05yOUM0VVBHdEFiS2JnczY4aVc4aWw4UkR6WE1oelVyWDhQWXNydnVLYnhwRUNsdVQxM1hXUEJleThDV04ybms0aXhrN3FJUQ?oc=5",
       "published": "2026-12-02T10:23:00+00:00",
@@ -646,7 +764,7 @@
     {
       "source": "Google News",
       "title": "Taking Stock: Bears tighten grip for second day; Sensex plunges 852 pts, Nifty below 25,700 - Moneycontrol.com",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNOERKMGVITWhlbk9Ua2FON2hJWmZhYjkzZHprcG9PX19yUFNPWnNTYnF5dGdpUnZmaXBIQzY0S3FvaV8zNWRZZ08wRDYteWRiQmxWNEkwWGZuXzIyYU5uYXJDbkZ3ekk2Z2o5d05MZGV6blhQSWNWcVBuVUdsN1U4aE91MUFVV2F0cU5JRjRveWp1bHJlTGhEVUhSMk1VQ1B6UzhkTnRMRWdyN1M4RWpNVTB4cHRhRVJlRDA1Zi1icFZFWVRWRDJHT3htZEdNWG9uOWNmUjU4YlhhVmd4MWlPNllPUFRqZ0pmU0ducmlB0gHuAUFVX3lxTE04REowZUhNaGVuT1RrYU43aElaZmFiOTNkemtwb09fX3JQU09ac1NicXl0Z2lSdmZpcEhDNjRLcW9pXzM1ZFlnTzBENi15ZGJCbFY0STBYZm5fMjJhTm5hckNuRnd6STZnajl3TkxkZXpuWFBJY1ZxUG5VR2w3VThoT3UxQVVXYXRxTklGNG95anVscmVMaERVSFIyTVVDUHpTOGROdExFZ3I3UzhFak1VMHhwdGFFUmVEMDVmLWJwVkVZVFZEMkdPeG1kR01Yb245Y2ZSNThiWGFWZ3gxaU82WU9QVGpnSmZTR25yaUE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNOWhVVktWa2d3ZUNUQk5aUHAtRHZXcGRNdjl2WTg4V05LUDRYSTQ5c1h2aGFBZ2hlY2ZyTzVJbWNuNmhqdHdjdl9jNVJ3RWlJNVlCdzVfRUhRMzdZUUVOdWdhelVEMXB3el9EZXF4dlhKTk9iMHBBVEhQNHp1cmhKcElxZVp5cGREOGIxZENSamFTM3N4SlFKN1FDLVhIVl9tQW1ONENYZlpfcXE5QmNhTXlIcE9OQjkyVUQ3X0RZMlpBbHdacjlfOXRYLS1lQW1KdjBWTEpaRmowT1h2bkRzWjNfM1JDdkxk0gHuAUFVX3lxTE04REowZUhNaGVuT1RrYU43aElaZmFiOTNkemtwb09fX3JQU09ac1NicXl0Z2lSdmZpcEhDNjRLcW9pXzM1ZFlnTzBENi15ZGJCbFY0STBYZm5fMjJhTm5hckNuRnd6STZnajl3TkxkZXpuWFBJY1ZxUG5VR2w3VThoT3UxQVVXYXRxTklGNG95anVscmVMaERVSFIyTVVDUHpTOGROdExFZ3I3UzhFak1VMHhwdGFFUmVEMDVmLWJwVkVZVFZEMkdPeG1kR01Yb245Y2ZSNThiWGFWZ3gxaU82WU9QVGpnSmZTR25yaUE?oc=5",
       "published": "2026-12-02T10:17:52+00:00",
       "summary": "Taking Stock: Bears tighten grip for second day; Sensex plunges 852 pts, Nifty below 25,700 Moneycontrol.com",
       "tags": [
@@ -661,6 +779,17 @@
       "summary": "Stock Market News for Dec 2, 2026 Yahoo Finance",
       "tags": [
         "Other"
+      ]
+    },
+    {
+      "source": "Google News",
+      "title": "Sensex down 850 points, Nifty below 25700 - ChiniMandi",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE02LU9COVRJTkJfZGZwZXJ0Zk9PMEo0eDhWRDhYWUlCMHc0U3N6aVhiV3hlV0xNd0UwRTVIU2psNGt1eTNSb042dnlGNmtqZEwzTWVhVlBEZWg1Z3VlWURPQ0d1RjhZMVNfeWtSN3EwaWZmd091UU5n?oc=5",
+      "published": "2026-12-02T10:13:35+00:00",
+      "summary": "Sensex down 850 points, Nifty below 25700 ChiniMandi",
+      "tags": [
+        "Global",
+        "Index"
       ]
     },
     {
@@ -706,16 +835,6 @@
       ]
     },
     {
-      "source": "Google News",
-      "title": "If a Stock Market Crash Is Coming, Warren Buffett Recommends Investors Take These Steps to Generate Terrific Long-Term Returns - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRFlQUEFyanp0ZGtzajRQbmZoNktRUThpOHJfcVB5LThHenBVRWhBVmFhXzRBaWxobUp1R2hVeFY5Rmd6eGwxZjlHWWkwZWNzVEktUjFtdDJCOWtQaXZFVWZNTFlld05SUTMzaEFZZDdxY210OEtKZGpvSk5PcW0wRC1GcU1zZldqS19GVmpCT3RMSm1IR2o3Qkx1eUlFZw?oc=5",
-      "published": "2026-12-02T10:05:02+00:00",
-      "summary": "If a Stock Market Crash Is Coming, Warren Buffett Recommends Investors Take These Steps to Generate Terrific Long-Term Returns Yahoo Finance",
-      "tags": [
-        "Other"
-      ]
-    },
-    {
       "source": "Economic Times",
       "title": "Warren Buffett’s top 10 quotes about life, investing and everything under the sun",
       "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/warren-buffetts-top-10-quotes-about-life-investing-and-everything-under-the-sun/slideshow/136369335.cms",
@@ -756,16 +875,6 @@
         "Banks",
         "IT",
         "Auto",
-        "Index"
-      ]
-    },
-    {
-      "source": "Google News",
-      "title": "Nifty 50 outperformed most SIF categories in November: What should investors check before investing? - Moneycontrol.com",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxONVNMeFpuUHBBem1GY3pZQjJ1eFlIVlpyUkFmbFU5NncyUjRUWS1Md1hidFpVcDRMdUF6QlNOTzFsak1YRkt2R1NJYmNvSnk3RHZCOXBvcTlqdFpnVGhoNjN5X2JDOHZ5aEF6S0NmUEwtWEs4bnhRc3RiNi1LTTNwM2h0MVRtRFRnTm5JQ3RIelVpTjc3dTlLMzhiSDVkUFg5UWRVSkxfWllRR3hBTU9QVWhXM0dKMHBaMlduRTJKUTJydUUwQUZPVGNWd0RldGFIWk9HRDZ1U3RQV3dUYkk2WG0xOU4wck9UdVpYVmhfZ004TkJTSTFRekpfa0YwaXMydkE?oc=5",
-      "published": "2026-12-02T09:25:22+00:00",
-      "summary": "Nifty 50 outperformed most SIF categories in November: What should investors check before investing? Moneycontrol.com",
-      "tags": [
         "Index"
       ]
     },
@@ -853,6 +962,27 @@
       "summary": "India's debt markets require significant upgrades to liquidity and transaction absorption mechanisms for better performance. With approximately 60 percent of trades happening in the seven-to-ten-year segment, diversifying offerings is vital. Strengthening repo and derivatives mar",
       "tags": [
         "RBI & rates"
+      ]
+    },
+    {
+      "source": "Google News",
+      "title": "Sensex Falls 1,025 Points, Nifty 50 Declines 279 Points as Oil Prices Surge - Dalal Street Investment Journal",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMFZwNmNQOFljN0pZX2tuOXNIYkhuT0U1aWMyOUl0bmpCWVhrSEN3dFlvcHF4eDdXdVpiTVU3enlXVmVEdjNQY2xXcWlTNUh6NDB0N1I4WTJzb19jSW1yb2NFanRidzJWMGFwU241OEhUeUlqSXpvcXdoc2NJZ3hERlY1TEhjN1pXdGlGZk03QUx6dy11QWRyeHhUdHZpWGRIT0FpRjN6UmRERjhVVl9BNlhlOTd2SGlGWFd3Tmc2dw?oc=5",
+      "published": "2026-12-02T08:50:42+00:00",
+      "summary": "Sensex Falls 1,025 Points, Nifty 50 Declines 279 Points as Oil Prices Surge Dalal Street Investment Journal",
+      "tags": [
+        "Crude & commodities",
+        "Index"
+      ]
+    },
+    {
+      "source": "Google News",
+      "title": "India’s share of global stock market value reaches a 12-month high - PRESS Insider",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRXVHNnB1QVFsTEMwUVR3RzU2RXlMUjI0YjhtbFBPN3Q4eFVKd0xUM3lLY29IblZwd0tER0pvWkhfZ2RQTzhvLU5DM2ZiSnNoTUp2Vjltc2tPY3dSR0pJbWZMVmtlb2p6bERoUm4zY2ppb0kzT2Jfb1BmT01qakVqai1GMjk?oc=5",
+      "published": "2026-12-02T08:45:06+00:00",
+      "summary": "India’s share of global stock market value reaches a 12-month high PRESS Insider",
+      "tags": [
+        "Global"
       ]
     },
     {
@@ -1123,6 +1253,17 @@
       ]
     },
     {
+      "source": "Google News",
+      "title": "Why Stock Market is Down Today? Key Reasons Behind the Fall of Benchmarks in Today’s Trade - Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByWE04WVJrYm56SnV5ZjhHRjU5ZnE1SmNmVXpnenQ4V0FPODFLR3ZyNEJOVXdFdVVPVUs0V3pVT3ROdVhkRFNlRUVNeFVvYjEzZVhkbVBnTm1XNGRpRDhUNFhJejRoQWllQmVDWTFtQjA2WlMzLS1xTDA5ZHg5UQ?oc=5",
+      "published": "2026-12-02T07:11:07+00:00",
+      "summary": "Why Stock Market is Down Today? Key Reasons Behind the Fall of Benchmarks in Today’s Trade Kotak Neo",
+      "tags": [
+        "Global",
+        "Banks"
+      ]
+    },
+    {
       "source": "Livemint",
       "title": "Multibagger defence stock Sigma Advanced Systems jumps 430% in a year, 18% in 5 days: Should you buy after recent rally?",
       "link": "https://www.livemint.com/market/stock-market-news/multibagger-defence-stock-sigma-advanced-systems-jumps-430-in-a-year-18-in-5-days-should-you-buy-after-recent-rally-11796193896718.html",
@@ -1130,16 +1271,6 @@
       "summary": "Sigma Advanced Systems shares have risen 18% in five sessions and 430% over a year, supported by defence partnerships, ₹3,915 crore in orders and improving earnings. Expert sees potential upside above ₹1,165, but advises investors to watch for a sustained breakout amid the sharp ",
       "tags": [
         "Other"
-      ]
-    },
-    {
-      "source": "Google News",
-      "title": "Volume Gainers Today, December 2, 2026 at 12:00 PM IST - HDFC Sky",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBfM2JMTS1pNjhHWEU4VUFMVWVvbm5ldFZlOFh0SHlBRFBTQkRQQ21ybjJMaGt3OS00cWlWTmI5TUlGaXFpTzFzMXd6TjFBSFdoYTYzMEhaVjl0eExEcDVQLXB6SDI2eEpmYnRucy1jeTFNUQ?oc=5",
-      "published": "2026-12-02T07:06:20+00:00",
-      "summary": "Volume Gainers Today, December 2, 2026 at 12:00 PM IST HDFC Sky",
-      "tags": [
-        "Banks"
       ]
     },
     {
@@ -1161,16 +1292,6 @@
       "summary": "MCX gold has fallen nearly 31% from its January 2026 record, prompting concerns it could slip below ₹1 lakh per 10 grams. Analysts say that scenario is possible but not the immediate base case, citing global gold prices, the US dollar, Treasury yields, Fed policy and the rupee as",
       "tags": [
         "Crude & commodities"
-      ]
-    },
-    {
-      "source": "BusinessLine",
-      "title": "India’s LPG consumption declines for second consecutive month in November",
-      "link": "https://www.thehindubusinessline.com/markets/commodities/indias-lpg-consumption-declines-for-second-consecutive-month-in-november/article71768089.ece",
-      "published": "2026-12-02T06:49:42+00:00",
-      "summary": "LPG usage by the world’s second largest consumer declined by more than 2% m-o-m and over 13% y-o-y to 2.47 million tonnes (mt) last month",
-      "tags": [
-        "Other"
       ]
     },
     {
@@ -1338,6 +1459,16 @@
       ]
     },
     {
+      "source": "Google News",
+      "title": "Stock Market Bloodbath: Sensex Crashes 1,000 Pts, Nifty Slips Below 25,650; Check 5 Key Reasons? - APAC Media",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM2dmaW5mT0hLUS00NkY4emh6NHdvTnlxWFNyZ3hHYS10RlpGaHZsLXVGMWM1R3U0YktRbEdRRDM3SUoxcWd6dFhXTzVNbTZHZXFON3RmVURoRE9kbDVvNUJTZlBLR2RVQkgzNTFDVEVFaFZBT25KLWt6bExqRHh6UXJSaUhmTC0wbVlEUWRraTRIeTZBSmhKRTVkYUlLeEJv?oc=5",
+      "published": "2026-12-02T05:48:15+00:00",
+      "summary": "Stock Market Bloodbath: Sensex Crashes 1,000 Pts, Nifty Slips Below 25,650; Check 5 Key Reasons? APAC Media",
+      "tags": [
+        "Index"
+      ]
+    },
+    {
       "source": "Business Standard",
       "title": "MTAR Technologies share price surges 33% in one week; here's why",
       "link": "https://www.business-standard.com/markets/news/mtar-technologies-share-price-surges-33-in-1-week-here-s-why-126120200281_1.html",
@@ -1367,16 +1498,6 @@
         "RBI & rates",
         "Global",
         "Banks",
-        "Index"
-      ]
-    },
-    {
-      "source": "Google News",
-      "title": "Stock Market Bloodbath: Sensex Crashes 1,000 Pts, Nifty Slips Below 25,650; Check 5 Key Reasons? - APAC Media",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM2dmaW5mT0hLUS00NkY4emh6NHdvTnlxWFNyZ3hHYS10RlpGaHZsLXVGMWM1R3U0YktRbEdRRDM3SUoxcWd6dFhXTzVNbTZHZXFON3RmVURoRE9kbDVvNUJTZlBLR2RVQkgzNTFDVEVFaFZBT25KLWt6bExqRHh6UXJSaUhmTC0wbVlEUWRraTRIeTZBSmhKRTVkYUlLeEJv?oc=5",
-      "published": "2026-12-02T05:40:18+00:00",
-      "summary": "Stock Market Bloodbath: Sensex Crashes 1,000 Pts, Nifty Slips Below 25,650; Check 5 Key Reasons? APAC Media",
-      "tags": [
         "Index"
       ]
     },
@@ -1555,10 +1676,10 @@
     },
     {
       "source": "Google News",
-      "title": "Stock Markets Tumble: Sensex Dives 725 Pts Amid Global Risks - Rediff Money",
+      "title": "Stock Markets Tumble: Sensex Dives 725 Pts Amid Global Risks - Rediff MoneyWiz",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWVl4ajFtZ2xZekg1aHZVcXU3Y0w2ZFRwRHdpT21JNnEwTWdYRC1aTEIyNl9XTzZIdUYtWjFfVDhrdzM4UVNSLUxBNFI2TkdQOXRwS1NzYndOSE44M0g5MDhQVTZDUy1PZWMwWVZmNjdyZUU2YmVGTnJ6MVY1SUpsXzh6dERrb3g1bHQwSjRDV3RUTmxRaW9CcGlRWlBUUVpwN01ZT3BGNzFmM0FxYTcwadIBtgFBVV95cUxQVDdnNU9wZGhNVEFWbHBnQ3hBdWR4LVF6TjFYTXFkMThKRzlUNEtIb055ZjNJTXZ2azlRd29teXRWZWNRQ2tOYWpXRWoySnVTSVYzZ3Y1ZURqbHdOcGFaaU9UbG1xY2t0UEdYMjB1THpQWmFzNVBITmJpTE9PNnlKVmhIS0pIY3FHQXdmUW11UERSLW9jTnl1Y1FYcm5ScEdYTWVkRnVlNC1OdGVMdHJEM2ZNNEtVZw?oc=5",
       "published": "2026-12-02T04:47:10+00:00",
-      "summary": "Stock Markets Tumble: Sensex Dives 725 Pts Amid Global Risks Rediff Money",
+      "summary": "Stock Markets Tumble: Sensex Dives 725 Pts Amid Global Risks Rediff MoneyWiz",
       "tags": [
         "Global",
         "Index"
@@ -1585,17 +1706,6 @@
       ]
     },
     {
-      "source": "Google News",
-      "title": "Sensex slides over 1,000 points as crude and US yields weigh - The Week",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQb0ZCUHNVR2VmLUgwODhsaUpQeDVfYXllSkhnY0JERzZHYXFCYjZrS19JalJXelh3ZjZ3T1Q2eHFvM2VsSXNndTMxSXFfMWFidng2eWQ1YlVGMG9iZTJXVEYtbVNKUTdEdkRaNDFLRm4xZmh3WU84cnRGVHNXRHFhVnl6UG1jZml2WG05STh3ZS1DeGhFWFZYajZocFZRZ3RQeVJGSkpn0gGrAUFVX3lxTE5qVjBGUjZQWHg2OS1sTDAwWE9WREVqMmRvQkdZZzE0aWJpWHFxamw1amVQRE5hWm1FS1JfY2RGTE44bGFXQjhzUWNaMUxEcVFoakNIWWh1eE5vZmxtdGExWGtwZkNDZGpmcEFleTItMXZsQVVMbXNNNTRIcXAyS3RJcVc3UUhMUDQ0c3JkRm5VRjZhUjJPUmVhVTBSMTFFRTdabmxROFdRcGhkcw?oc=5",
-      "published": "2026-12-02T04:44:00+00:00",
-      "summary": "Sensex slides over 1,000 points as crude and US yields weigh The Week",
-      "tags": [
-        "Crude & commodities",
-        "Index"
-      ]
-    },
-    {
       "source": "BusinessLine",
       "title": "Buzzing stocks: Tata Steel, PhysicsWallah, Tata Consumer, Paytm, Lenskart and 8 other stocks in focus",
       "link": "https://www.thehindubusinessline.com/markets/buzzing-stocks-tata-steel-physicswallah-tata-consumer-paytm-lenskart-and-8-other-stocks-in-focus/article71767669.ece",
@@ -1603,16 +1713,6 @@
       "summary": "Block deals alert: Meesho, Paytm, Lenskart, Emcure Pharma",
       "tags": [
         "Other"
-      ]
-    },
-    {
-      "source": "Google News",
-      "title": "Sensex plunges 1,200 points intraday, Nifty below 25,650: 5 reasons - Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQclpYTV9GMkItTGg2bEY4VDZvTHZlcnV1QWxxRTBXaXZkbDlsTENSUEdyNVBSWHNEZDJxRGwzV3Byak8tdzJNOENrdi1tMU54eVQ5VXRPbUN2N094MHF2WVFTQWdiVkI5b0hGRDZabWh0YnQxazRTTmx6VFlfQTZTSndlTEJVQ0lyVzY5WXVnVlAyZkdDclVmVEp3ZXUtODd5c04wT2U4NmFuQ0FQeWE1cW5hd0VRWjJxcU9HZTJnOFZtcXh1RnZYQ0ljek_SAdIBQVVfeXFMT1hWWWhZamFWN1owdEN0VUxkMEhKOXN2WVhraEZZMU55Q1BCM01vSWN3d2NzZnBvQkEzRXBxZkUwblNRa3lIRlItUlkzTDRPLUhhUUxmWlNEdzNEVVVpTk1PM0Nwc3RuZEs0MGpjVzNuLW91dkpWUVNRSnVJbHdUTzRwMUVNQWFCZHBXN1dXSlBEd2xpNDBtaVNoWk85eVdLX3hKV0pRSVZWNW9YV3MtWmtlUFBOdjNGNlpNQ1R5RG0wY2JFY2ItM2JjUzBpSExPNGFn?oc=5",
-      "published": "2026-12-02T04:41:43+00:00",
-      "summary": "Sensex plunges 1,200 points intraday, Nifty below 25,650: 5 reasons Business Standard",
-      "tags": [
-        "Index"
       ]
     },
     {
@@ -1896,7 +1996,7 @@
       ]
     },
     {
-      "source": "Economic Times",
+      "source": "ET Stocks",
       "title": "LTIMindtree Share Price Highlights: LTIMindtree Stock Price History",
       "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/ltimindtree-share-price-live-updates-02-dec-2026/liveblog/136358784.cms",
       "published": "2026-12-02T04:36:32+00:00",
@@ -1906,7 +2006,7 @@
       ]
     },
     {
-      "source": "Economic Times",
+      "source": "ET Stocks",
       "title": "Tata Motors PV Share Price Highlights: Tata Motors PV Stock Price History",
       "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/tata-motors-pv-share-price-live-02-dec-2026/liveblog/136358783.cms",
       "published": "2026-12-02T04:36:32+00:00",
@@ -1916,7 +2016,7 @@
       ]
     },
     {
-      "source": "Economic Times",
+      "source": "ET Stocks",
       "title": "SBI Share Price Live Updates: SBI Stock Price History",
       "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/sbi-stock-price-live-updates-02-dec-2026/liveblog/136358774.cms",
       "published": "2026-12-02T04:36:19+00:00",
@@ -1926,7 +2026,7 @@
       ]
     },
     {
-      "source": "Economic Times",
+      "source": "ET Stocks",
       "title": "Wipro Share Price Highlights: Wipro Stock Price History",
       "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/wipro-stock-price-today-live-02-dec-2026/liveblog/136358773.cms",
       "published": "2026-12-02T04:36:19+00:00",
@@ -1993,100 +2093,6 @@
       "summary": "",
       "tags": [
         "Other"
-      ]
-    },
-    {
-      "source": "ET Stocks",
-      "title": "HCL Tech Share Price Highlights: HCL Tech Stock Price History",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/hcl-tech-stock-price-livestock-price-today-live-updates-02-dec-2026/liveblog/136358759.cms",
-      "published": "2026-12-02T04:36:06+00:00",
-      "summary": "",
-      "tags": [
-        "IT"
-      ]
-    },
-    {
-      "source": "ET Stocks",
-      "title": "Bajaj Auto Share Price Live Updates: Bajaj Auto Stock Price History",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/bajaj-auto-share-price-live-updates-02-dec-2026/liveblog/136358758.cms",
-      "published": "2026-12-02T04:36:06+00:00",
-      "summary": "",
-      "tags": [
-        "Auto"
-      ]
-    },
-    {
-      "source": "Google News",
-      "title": "Stock market crash today: BSE Sensex tanks over 1,200 points, Nifty50 below 25,600; top reasons for fall - The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQcnJ5RlRJUWFZQWhZOVV6NEVEdmxZSmU5UDczNk9YZ25xVkNZYlgtS1RYUkVaMjZUb3R5NVFvX01VU0JjVUtma2NXMGp5ellXOTNUcVh4ZnpVQndicm5mMXhHYjhLNUFCUkdVUjlGVGN2ZWhPQVZ6RTE0MFBodG9wb1ZGQWhKMm50b0o4b0JjclJGdzRQRVdvVWV6TkJadWxjTlNhTmFYcUFmMnpkUk03QnBsZUV2YXpZeGFvc0hUejV4VXRqVXhVbTJ4cko0VnZLNjBUbHlUanIxaF9pTDY2X1FvWi03S3VGYzZlVWJMb243WkRyb1ZBMUs0am1jbW52YVBPMHNLNU9jUktUNEtVcnRHWWNjcUVxeWJtbk1QdVFSam42QlVTQdIBrgJBVV95cUxNQ1ZHYW1OeFhJV2pvTVNiYS1vU0hKSHcxd2ZzUlVOLWRvdEh0clFsdzduQ25MTEt1aVNoSWczTG5TcW5mcVRiRU1lUUVnc0hxSDVWbTBtVG91anMyVlozRXJUVy1RUDU3SThvOEZqemF1WlBUM2lvZk9KTVNnUlI0R2ZuR1gtNlZqcnVraXdHOUJZRUVqTkdmUjc1MTU1aDUwaTNlbDVRVGlycXVyZk5NTFkzVElYOUUxdERwTVRIWGhSMFV1bTBIdkMxYWgwVmtOeFBZVkZtdzFXUGNvbW4za29xRWg0Q1NfdVhLWWNEdVJxbWE4STNfOTU2cFp4LW9CNElCdnBmQ25IbXVFV0s0ejB1cUplY0l2WjZsczZCQi1FQVl5NThhdGgycmx2UQ?oc=5",
-      "published": "2026-12-02T04:36:00+00:00",
-      "summary": "Stock market crash today: BSE Sensex tanks over 1,200 points, Nifty50 below 25,600; top reasons for fall The Times of India",
-      "tags": [
-        "Index"
-      ]
-    },
-    {
-      "source": "Google News",
-      "title": "Sensex falls over 740 points, Nifty sheds 0.76% as crude surges, RBI policy caution weighs on sentiment - ChiniMandi",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPc1NFeWI1RzhZSE9mNFduSmh1ZnpCWFJraGtGV0pJVHBITmJoNnpDY2NETnZCSTRpRU1lendTUERoY01CYnFXTzk3X2xkTzdqcjE5NW1sVDFSR0kxNXpYUGhWRnZpM2k1UC14MU8tRFFfU0NaNjhFS25uVW1Wc2ROSjlqUFotMWd6RnpBQW1SVmZNQU5UeUVBaHo3S3A1S01JNUU4RTFmLWNBbU00THhFUjY0SjhHQW5idFM1RkhNbmtfeTFMVzU4?oc=5",
-      "published": "2026-12-02T04:35:02+00:00",
-      "summary": "Sensex falls over 740 points, Nifty sheds 0.76% as crude surges, RBI policy caution weighs on sentiment ChiniMandi",
-      "tags": [
-        "RBI & rates",
-        "Crude & commodities",
-        "Index"
-      ]
-    },
-    {
-      "source": "Google News",
-      "title": "Investors Lose Rs 4 Lakh Crore In An Hour. Why Are Stock Markets Crashing Today? - NDTV",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQU19fV1k4SmJwOWdXS2NxV19acXdTSG9BUVNYVl83aWt0QUdmd1pUUkJhdGVFb1ZZTnctcTBVamJhcVA4TmNyM215SS1HRFBwaE1KTlJsU05iX0hLR1RoUWlLTFJNZXhKQnMxMTFpZGpmeG9oOUpzdDdJcUtaTGJib3BCOFBnQ2dCQXdQVG5pdEFWUUNJa1VPaFBXRERmd0Rkdi01VlVROEZNNFg2RVZCX0VRRUlnMFhlNV9UUtIBxAFBVV95cUxObnJKeHczUmhjblBQN05jdHdQQ3ZtUDl6dGN5aTlSeFhnMnJZWms1WmRiQVRMRnpPREdpUEIzMVFDUWE0V3Q1MEE0bURiZEZTdEh4OUczWlZXczY2dVNRaVlNWFo0XzJYQkZ2SlRWYmJuWHhSTWlaY2Q5Zi1JN1dpVzRRUzZjdC1HRnZxYkVhWDRYTXpZMWNDbEpTalZWWTQwamlkYkdCc2RDNDZSN1BPQ1hDQmtfTmZpZFRlYkZiNVU3Uzh0?oc=5",
-      "published": "2026-12-02T04:33:09+00:00",
-      "summary": "Investors Lose Rs 4 Lakh Crore In An Hour. Why Are Stock Markets Crashing Today? NDTV",
-      "tags": [
-        "Other"
-      ]
-    },
-    {
-      "source": "Google News",
-      "title": "Sensex falls over 700 points - Rediff.com",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ0ZpcDI4TF9qYmVxd212aVJGcm9QMzl1akxrWm9ha0k1SUdTUDFRTVhHTS12MmlqLUJlbzVHLVpNTm0yU1VnZ1V4LWNDOWZkREdweXlBelpRWGxBUUpjektlMDlRQzMzQncxSzBiNi1SUkZRdUpkRzNWc1FjQmhYNkZlSzVrX3k3NFg5c0F0MGZNbWkybjlmdS1xTVduSjNfZGlNSGZodVNzVmFHQ25ya3pB0gG0AUFVX3lxTE1TZ3Rzb195VDlkT0wwU2E1ZXJ1dmxsVmZfbjFKS09ENWZIWjQ0WlVzbkxfX29wbEVjaTk2OWpvME05ZkhfWXg5VlM2SVFINGJoVzl6enhNWUNlMmlua0xBYVpXRkJMaHJrTjZoaGFZZUdWOFVFOFVGVjJaTU1HNUxteGJEWkIxdlpwUThVMHZ6T0Q0aThTRlQwbkhfekszWlVzR0p1NTBDUEhScGM0RHpfd01TVw?oc=5",
-      "published": "2026-12-02T04:31:49+00:00",
-      "summary": "Sensex falls over 700 points Rediff.com",
-      "tags": [
-        "Index"
-      ]
-    },
-    {
-      "source": "BusinessLine",
-      "title": "Sensex sinks 1,000 points as crude, US yields rise; Warren Buffett’s legacy in focus",
-      "link": "https://www.thehindubusinessline.com/markets/sensex-sinks-1000-points-as-crude-us-yields-rise-warren-buffetts-legacy-in-focus/article71767818.ece",
-      "published": "2026-12-02T04:31:19+00:00",
-      "summary": "Rising crude oil prices and US Treasury yields trigger profit-taking; rupee weakens amid rate hike concerns",
-      "tags": [
-        "Crude & commodities",
-        "Index"
-      ]
-    },
-    {
-      "source": "Livemint",
-      "title": "Why are Sensex, Nifty 50 falling today? 3 key triggers behind D-Street sell-off |Titan, TCS among top laggards",
-      "link": "https://www.livemint.com/market/stock-market-news/why-are-sensex-nifty-50-falling-today-3-key-triggers-behind-d-street-sell-off-titan-tcs-among-top-laggards-11796184512740.html",
-      "published": "2026-12-02T04:27:52+00:00",
-      "summary": "Indian benchmark indices opened lower on Wednesday as rising crude oil prices and US Treasury yields prompted profit-booking ahead of the RBI’s policy decision. The Nifty 50 fell 0.36% and the Sensex dropped 0.48% by 9:15 am, with losses spanning banking, IT, financial services a",
-      "tags": [
-        "IT",
-        "Index"
-      ]
-    },
-    {
-      "source": "ET Stocks",
-      "title": "HAL, SAIL among 10 PSU stocks that saw biggest rise in govt holding in Q2. How many do you own?",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/news/hal-sail-among-10-psu-stocks-that-saw-biggest-rise-in-govt-holding-in-q2-how-many-do-you-own/slideshow/136358570.cms",
-      "published": "2026-12-02T04:24:28+00:00",
-      "summary": "The Government of India's (GOI) share of the total value of companies listed on the NSE declined to 8.39% as of September 30, 2026, from 8.88% as of June 30, 2026.",
-      "tags": [
-        "Results"
       ]
     }
   ]
