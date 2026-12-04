@@ -137,7 +137,7 @@ function renderActions(ca) {
 const nseBlocked = (e) => /\b403\b/.test(String(e || ""));
 const NSE_BLOCKED_MSG = "NSE no longer lets automated tools read this (since 3 Dec 2026).";
 const STEP_NAMES = { fii_dii: "NSE FII/DII figures (foreign flows now from NSDL)", upcoming_results: "results calendar", corp_actions: "corporate actions",
-  options_NIFTY: "Nifty options", options_BANKNIFTY: "Bank Nifty options", sectors: "sector rotation" };
+  options_NIFTY: "Nifty options", options_BANKNIFTY: "Bank Nifty options", sectors: "sector rotation", fpi: "foreign flows (NSDL)" };
 
 function renderStatus(status, isLatest) {
   const s = status || {};
@@ -476,6 +476,8 @@ function renderBreadth(b) {
 
 function renderSectors(s) {
   const all = s?.sectors || [];
+  // 13 of the 27 sector indices only come from NSE's live API, which blocks automated access since 3 Dec 2026.
+  $("rrg-note").textContent = all.length && all.length < 27 ? `Showing ${all.length} of 27 sectors: the rest come from NSE's live data, which no longer allows automated access (since 3 Dec 2026).` : "";
   if (!all.length) { $("quads").innerHTML = `<div class="card">${empty()}</div>`; return; }
   const meta = { LEADING: ["good", "strong and getting stronger"], IMPROVING: ["mid", "weak but turning up"],
     WEAKENING: ["mid", "strong but fading"], LAGGING: ["bad", "weak and getting weaker"] };
