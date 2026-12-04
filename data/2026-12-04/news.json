@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T14:47:47+00:00",
+  "generated_at": "2026-12-04T17:45:11+00:00",
   "sources": {
     "Economic Times": {
       "ok": true,
@@ -27,10 +27,224 @@
     },
     "Google News": {
       "ok": true,
-      "items": 102
+      "items": 100
     }
   },
   "items": [
+    {
+      "source": "Livemint",
+      "title": "AI breakthrough rattles Bitcoin: Why are fears over post-quantum cryptography triggering a sell-off?",
+      "link": "https://www.livemint.com/market/stock-market-news/ai-breakthrough-rattles-bitcoin-why-are-fears-over-post-quantum-cryptography-triggering-a-selloff-11796398396627.html",
+      "published": "2026-12-04T17:34:57+00:00",
+      "summary": "Bitcoin fell sharply amid concerns that advances in AI could eventually threaten encryption standards used by cryptocurrencies. Officials say there is no immediate widespread risk, while Bitcoin developers and other blockchain networks are exploring post-quantum security solution",
+      "tags": [
+        "Other"
+      ]
+    },
+    {
+      "source": "Livemint",
+      "title": "Flipkart ESOP liquidity: Walmart allows employees to cash out 5-8% of vested options at  ₹713.40, says report",
+      "link": "https://www.livemint.com/market/stock-market-news/flipkart-esop-liquidity-walmart-allows-employees-to-cash-out-5-8-of-vested-options-at-rs-713-40-says-report-11796400007788.html",
+      "published": "2026-12-04T17:19:04+00:00",
+      "summary": "Walmart will reportedly let eligible Flipkart employees sell 5–8% of their vested stock options at ₹713.40 per option, the same price as the previous programme. Payments are expected by January 31, 2027, subject to offer conditions.",
+      "tags": [
+        "Other"
+      ]
+    },
+    {
+      "source": "Livemint",
+      "title": "Bitcoin falls below $52,000 as crypto market value slips under $2 trillion: Quantum fears explained",
+      "link": "https://www.livemint.com/market/cryptocurrency/bitcoin-falls-below-52-000-as-crypto-market-value-slips-under-2-trillion-quantum-fears-explained-11796401958967.html",
+      "published": "2026-12-04T17:09:13+00:00",
+      "summary": "The drop has renewed focus on both near-term selling pressure and longer-term questions about encryption security.",
+      "tags": [
+        "Other"
+      ]
+    },
+    {
+      "source": "Google News",
+      "title": "Stock Market Review: Nasdaq Slashes Weekly Gains On Nvidia, OpenAI Reports; Cybersecurity Strong - Investor's Business Daily",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVGltbU81OEcyOTNNNkJPZ3l2WEZUYW95aTJYVjBvbXVkNkdNbGVEMUVUYm1TN29LeVJTenE3eUt5bHVJNjllMEFTY3RsUzFBdU5PY0VsNERsWXZfWFowUVhLUmxoaFhSUFdSRlZfYk11a0dFY2lDMEJBSjhMRFNvOUhjYkh4UTFLSHJneVQxbE93dmlXZ01LSk1jenVHOWZqUFkxY3Eyc0t0c3lQMGdWbEp0dV82c211aTBvbXgwU1ZFbEk?oc=5",
+      "published": "2026-12-04T17:03:00+00:00",
+      "summary": "Stock Market Review: Nasdaq Slashes Weekly Gains On Nvidia, OpenAI Reports; Cybersecurity Strong Investor's Business Daily",
+      "tags": [
+        "Global"
+      ]
+    },
+    {
+      "source": "Google News",
+      "title": "Stocks Fall as OpenAI Report Revives Payoff Fears: Markets Wrap - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWWNya1Q2QnhYYTBSbXZDYzgwQzA4YktTaktBSEQ2WEhsUEFMRGs0ZGcxRWhudzVvZ0NBeE1Pa1hhMnNlMzBUXzdVQUJFRXBab1E5TU1XSHVmVDdPRFFtSFdOUzhBaXotQ2lEVUJKZ1E1Mm04WkF0bnR1SC1WMURkZ3RVT0U2Q2NmYURIVjJSQU50Tm9Z?oc=5",
+      "published": "2026-12-04T16:40:35+00:00",
+      "summary": "Stocks Fall as OpenAI Report Revives Payoff Fears: Markets Wrap Bloomberg.com",
+      "tags": [
+        "Other"
+      ]
+    },
+    {
+      "source": "Google News",
+      "title": "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSEhVRVhaYy12YjNwakljZGRDNVNGNXE5ekxRRGNrRGh4TkZvUHc0Nk05X2ROZXFTUllRcEIwY3VWLWtvTk1vVjZ6UUloanVQc1lfenRYOTBSUzZVeE9SMDJva0pVa3VMS0NSQU5qaXhrTFluU1VlX1hHYUNHZHU5Z3dsTDNfS01zTmYwMVRKeFBfczN3TklFUEdIOA?oc=5",
+      "published": "2026-12-04T16:21:00+00:00",
+      "summary": "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns The Guardian",
+      "tags": [
+        "Other"
+      ]
+    },
+    {
+      "source": "BusinessLine",
+      "title": "BIS moves to ban Rhenium, Tungsten in gold jewellery amid concerns over adulteration",
+      "link": "https://www.thehindubusinessline.com/markets/gold/bis-moves-to-ban-rhenium-tungsten-in-gold-jewellery-amid-concerns-over-adulteration/article71778286.ece",
+      "published": "2026-12-04T16:19:35+00:00",
+      "summary": "Rhenium and Tungsten join list that includes Cadmium, Iridium, Ruthenium and Osmium",
+      "tags": [
+        "Crude & commodities"
+      ]
+    },
+    {
+      "source": "Google News",
+      "title": "Nifty 500 Top Gainers and Losers - Dalal Street Investment Journal",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTElPd2h4WDR4aHZrTjlaQnJ6VnJiRXJqeTdhQVZIa2RaX2VoWk9Wd2pKd1Z4ei1PTDJxcTFDcGRITGFsSFl5cWtvcmFMb01vcU5fWG1DbHBzaDZfZmhnZElXZ1YyYmhzckhfTkROVTRMbE5IekUtbmZ6SzdLUFpWeWdoNmRTUmFT?oc=5",
+      "published": "2026-12-04T16:07:59+00:00",
+      "summary": "Nifty 500 Top Gainers and Losers Dalal Street Investment Journal",
+      "tags": [
+        "Index"
+      ]
+    },
+    {
+      "source": "Economic Times",
+      "title": "Blackstone private credit fund redemption requests dip in fourth quarter",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/blackstone-private-credit-fund-redemption-requests-dip-in-fourth-quarter/articleshow/136459616.cms",
+      "published": "2026-12-04T15:59:42+00:00",
+      "summary": "In a noteworthy shift, withdrawal requests for the Blackstone Private Credit Fund saw a minor decline in the fourth quarter's tender offer, with investors looking to redeem approximately 9% of shares compared to the previous quarter's 10%. As the world's largest private credit fu",
+      "tags": [
+        "Results"
+      ]
+    },
+    {
+      "source": "Economic Times",
+      "title": "Nasdaq to pay $8 mln to settle US SEC charges over microcap IPOs",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/nasdaq-to-pay-8-mln-to-settle-us-sec-charges-over-microcap-ipos/articleshow/136459554.cms",
+      "published": "2026-12-04T15:58:06+00:00",
+      "summary": "The US Securities and Exchange Commission charged Nasdaq for not adhering to its listing rules. This charge involved over 50 microcap IPO applications that faced scrutiny for volatility risks. Nasdaq reportedly had prior knowledge of concerning trading activities related to some ",
+      "tags": [
+        "Global"
+      ]
+    },
+    {
+      "source": "Google News",
+      "title": "US stock market today: S&P 500 falls 1%, Nasdaq slides 2% as AI stock sell-off deepens - CNBC TV18",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZ09ndkJTbk1TUlY0djQtZ1lIQWxkMUt3eFIzckZrenI2VDNBc3ZuV3RldUxZbHI1RUhVQnZuX2VMWDJ4V1NHY3NtMHhldDMxTENtaEQ0cW10ZGVEU2NqdTN6TTFXRjQ3bFA5SEUxNy1fRDlUWGRQNm9iclU5VFBUOXMya1dvVTRoSTlqbzdSYnpSeFFPNjB5VVlJdFAya0tnT2daMGJxNDJqXzZsYWlNcFFza1I2V1EyV2xEUU5zM2VScF9l0gHKAUFVX3lxTE1QUkRiOGpiM3Ftc21fR0xKY2tuTzZhY05NM2J4eU92THN4dWppOWZCancwTUluSjlMQUxuZi02Y2tRVGJYellBZFQyRWl4WlA5bjdabnp4cHhxcWJidXdRWEUxTU9qRmlhdnhlRnQwM3dZTndQcDZwUzhrRldZRUFmQTVvbC1feVl5dXJMcHRXMnl5Tmp4NmJ2ZVo1MGpmaDdQN3FxM1lDZmp4aXVsd2tYUzA1UFpsYkRzNEpzZmpuVW9qNThudHY1WEE?oc=5",
+      "published": "2026-12-04T15:51:49+00:00",
+      "summary": "US stock market today: S&P 500 falls 1%, Nasdaq slides 2% as AI stock sell-off deepens CNBC TV18",
+      "tags": [
+        "Global"
+      ]
+    },
+    {
+      "source": "Livemint",
+      "title": "Pulse of the Street: Stocks shrug off RBI’s sharp 50-bps hike, post weekly gains",
+      "link": "https://www.livemint.com/market/pulse-of-the-street-dalal-street-shrugs-off-rbi-s-surprise-50-bps-hike-to-end-week-higher-11796387873960.html",
+      "published": "2026-12-04T15:47:51+00:00",
+      "summary": "The Nifty50 rose 0.2% to close at 25,698.90, while the 30-share Sensex gained 0.5% to 83,796.94, led by banking stocks. For the week, the Sensex rose 0.55% and the Nifty 0.36%, recovering some of the losses from the previous week, when a four-week rally came to an end.",
+      "tags": [
+        "RBI & rates"
+      ]
+    },
+    {
+      "source": "Livemint",
+      "title": "MCX gold recovers  ₹3,300 from day's low, silver pares losses; what changed after US jobs data ahead of US Fed meet?",
+      "link": "https://www.livemint.com/market/stock-market-news/mcx-gold-recovers-rs-3-300-from-days-low-silver-pares-losses-what-changed-after-us-jobs-data-ahead-of-us-fed-meet-11796397375310.html",
+      "published": "2026-12-04T15:28:55+00:00",
+      "summary": "MCX gold rebounded by ₹3,300 per 10 grams from its intraday low after US employment data missed expectations, pressuring the dollar. Gold and silver pared losses and were poised to post weekly gains, while markets slightly reduced expectations for future Fed rate hikes.",
+      "tags": [
+        "Global",
+        "Crude & commodities"
+      ]
+    },
+    {
+      "source": "BusinessLine",
+      "title": "IDFC First Bank’s ₹7,000-crore fundraising to be led by Warburg, ADIA",
+      "link": "https://www.thehindubusinessline.com/markets/idfc-first-banks-7000-crore-fundraising-to-be-led-by-warburg-adia/article71777876.ece",
+      "published": "2026-12-04T15:23:33+00:00",
+      "summary": "IDFC First Bank raised ₹7,500 crore in April 2025 from Warburg Pincus and ADIA",
+      "tags": [
+        "Banks"
+      ]
+    },
+    {
+      "source": "Google News",
+      "title": "Final Trade Dec 4: Sensex, Nifty snap 3-day losing streak as banking, IT stocks rebound; - The Indian Awaaz",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc3VBWGx2UldVeUttM3FHazZReENieDE4a2IyWV9ydzZUQUh5TUpueDBocnVJbk9qVnBDVFJsd1Y5RVJ5X0ZpX2lUNHp1NEpOMi1Da0p1UFJTQ3VPSXpESHB0UEp2SGlodWVUQUcxV09Zc2pldjd6blp4endzYW56Uml1R19nUGRrbmhpMXdMcFRwWGVhZ2RHMWd6NDg2bmtfZlZZMlBVaVlMYTJjekpCaVl3?oc=5",
+      "published": "2026-12-04T15:19:46+00:00",
+      "summary": "Final Trade Dec 4: Sensex, Nifty snap 3-day losing streak as banking, IT stocks rebound; The Indian Awaaz",
+      "tags": [
+        "Banks",
+        "IT",
+        "Index"
+      ]
+    },
+    {
+      "source": "BusinessLine",
+      "title": "SEBI initiates prosecution against Avadhut Sathe Trading Academy",
+      "link": "https://www.thehindubusinessline.com/markets/sebi-initiates-prosecution-against-avadhut-sathe-trading-academy/article71777184.ece",
+      "published": "2026-12-04T15:18:24+00:00",
+      "summary": "Special Court issues summons over failure to deposit ₹100 crore",
+      "tags": [
+        "Other"
+      ]
+    },
+    {
+      "source": "Google News",
+      "title": "Stock Market Leaders Tend To Have High ROE; Use The IBD 50 To Find Them - Investor's Business Daily",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT3EyMkM1X1RyZEdYWDRrSV9CajNrcGMzZ25ZRThIWHZIcWFLcTVJNXhNX0ZHRnVTc1p4TENmZE9sWURhQlRkd3hyQTZzVjY3SFA0M192WUx4ZTFGWFJjVERPcGZ4SjhhaElSNlBEZUJDTWRBcFlQQUttNVJTM1pGNHBWX0taLUJoU2VQTjBYY2xEaGU5MFI1OVM1bU9XN0FqOUt4VUpEYlM3azRPYU0yS2ZoTUw?oc=5",
+      "published": "2026-12-04T15:02:00+00:00",
+      "summary": "Stock Market Leaders Tend To Have High ROE; Use The IBD 50 To Find Them Investor's Business Daily",
+      "tags": [
+        "Other"
+      ]
+    },
+    {
+      "source": "BusinessLine",
+      "title": "SEBI plans AI sandbox, shared AI model to prepare securities market for emerging risks",
+      "link": "https://www.thehindubusinessline.com/markets/sebi-plans-ai-sandbox-shared-ai-model-to-prepare-securities-market-for-emerging-risks/article71777166.ece",
+      "published": "2026-12-04T14:58:59+00:00",
+      "summary": "Regulator will assess exchanges, clearing corporations and depositories through an IT Resilience Index from next year and work towards a phased shift to quantum-safe technology",
+      "tags": [
+        "Other"
+      ]
+    },
+    {
+      "source": "Economic Times",
+      "title": "Nasdaq to pay $8million to settle US SEC charges over microcap IPO applications",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/nasdaq-to-pay-8million-to-settle-us-sec-charges-over-microcap-ipo-applications/articleshow/136458201.cms",
+      "published": "2026-12-04T14:56:19+00:00",
+      "summary": "The Securities and Exchange Commission has charged The Nasdaq Stock Market for not following its listing rules. Nasdaq allegedly mishandled over 50 applications for initial public offerings from companies with high risk of volatility. Some of these companies then experienced vola",
+      "tags": [
+        "Global",
+        "IPO"
+      ]
+    },
+    {
+      "source": "BusinessLine",
+      "title": "More market hours, more questions: Is India ready?",
+      "link": "https://www.thehindubusinessline.com/markets/more-market-hours-more-questions-is-india-ready/article71777748.ece",
+      "published": "2026-12-04T14:48:08+00:00",
+      "summary": "US bourses will go 23*5 hours trading from December 6",
+      "tags": [
+        "Other"
+      ]
+    },
+    {
+      "source": "Google News",
+      "title": "Opinion: There are now enough ‘buy’ signals to bet on a stock market rally — but there’s one problem - MarketWatch",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX2UzLTV2aEVXenBsWExXSEpRcGJxcVhaaHBqRXdGTmR0VF9nVHRYdlU3b1g0ajF2Ri1qTTJrejlZU0tNQ0NfcVlzaEp6TmYyUG5WNFhjczJMWFdYUlk2amNWeGlTa3czN3J1MzdvWDJGRDlKdmFydVZPZkI1MXVIbEdnUExYOEl5dE13VzkyNFNSRS1NNXNXY0VUeXdFRHhTUTlkVFFLTGZ1U2tLVUljaXVGY1MwV3VZbm1rTWc3dXFRWU5KN1JDMA?oc=5",
+      "published": "2026-12-04T14:47:00+00:00",
+      "summary": "Opinion: There are now enough ‘buy’ signals to bet on a stock market rally — but there’s one problem MarketWatch",
+      "tags": [
+        "Other"
+      ]
+    },
     {
       "source": "Google News",
       "title": "After Taiwan Stock Market's 1,000-Point Plunge, 12 Electronics and Financial Heavyweights All Trade Limit-Down in After-Hours Odd-Lot Session - BigGo Finance",
@@ -43,10 +257,20 @@
     },
     {
       "source": "Google News",
-      "title": "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns - The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSEhVRVhaYy12YjNwakljZGRDNVNGNXE5ekxRRGNrRGh4TkZvUHc0Nk05X2ROZXFTUllRcEIwY3VWLWtvTk1vVjZ6UUloanVQc1lfenRYOTBSUzZVeE9SMDJva0pVa3VMS0NSQU5qaXhrTFluU1VlX1hHYUNHZHU5Z3dsTDNfS01zTmYwMVRKeFBfczN3TklFUEdIOA?oc=5",
-      "published": "2026-12-04T14:21:00+00:00",
-      "summary": "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns The Guardian",
+      "title": "Watch live: Stock market reacts amid labor market slowdown - NBC News",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMFJvSm5VTm1QSTk4dzNlbWY5R1UxWmlvd1RLbWxLdGZPaXMybXI2RnFlWHY2QWVubkJMeDJxX3BYOXV1bUNJczIwUUtjS2I5TGdyQXhoZ3h2amNiUGxZN2UxbHMzSjFxREN0OFVacHo3bnpyRkNJTFlIYzBfLWFfNXNieXVERnV4c0Jsd2pOVlJrWmVzYkVCSjhUY0YyUlRWN2c?oc=5",
+      "published": "2026-12-04T14:34:12+00:00",
+      "summary": "Watch live: Stock market reacts amid labor market slowdown NBC News",
+      "tags": [
+        "Global"
+      ]
+    },
+    {
+      "source": "Economic Times",
+      "title": "IREDA board approves Rs 2,994 cr fundraise via QIP",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/ireda-board-approves-rs-2994-cr-fundraise-via-qip/articleshow/136457526.cms",
+      "published": "2026-12-04T14:31:16+00:00",
+      "summary": "The Indian Renewable Energy Development Agency's board approved a proposal to raise Rs 2,994 crore through QIP. This decision was made during a board meeting on December 4, 2026. Shareholder approval will also be sought for changes in the Memorandum of Association. Additionally, ",
       "tags": [
         "Other"
       ]
@@ -55,8 +279,38 @@
       "source": "Google News",
       "title": "Kazakhstan’s Stock Market Capitalization Grows 22.9% Since Start of Year - The Astana Times",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQUNFalZIQ1J1QzJ4U1dWQ2xJN2VSZ3Y5T0xxTVFmcEJZRmRuZGtYVzlEWGdWNmg3TjgwWmVMUVA0UUVINnJUUlA0VHVPTUpsVHhTc2RvZmpIbmU0OHEtOUJTaDZlNzI3eXEwc3FsOGUxcUN6VlFpdnoxOUxYRXkxNXV6TG1faVF3UmdnRk5zbXRIQVg1VnlPYlEzSXVVd2lvYjc4YTd3?oc=5",
-      "published": "2026-12-04T14:15:54+00:00",
+      "published": "2026-12-04T14:30:17+00:00",
       "summary": "Kazakhstan’s Stock Market Capitalization Grows 22.9% Since Start of Year The Astana Times",
+      "tags": [
+        "Other"
+      ]
+    },
+    {
+      "source": "Economic Times",
+      "title": "Tax dept issues uniform, clear procedures for foreign investors to claim tax treaty benefits",
+      "link": "https://economictimes.indiatimes.com/markets/stocks/news/tax-dept-issues-uniform-clear-procedures-for-foreign-investors-to-claim-tax-treaty-benefits/articleshow/136457286.cms",
+      "published": "2026-12-04T14:29:07+00:00",
+      "summary": "The Income Tax Department has notified a uniform procedure for non-residents seeking tax treaty benefits. New Income Tax Rule 75 outlines the required documentation for claiming such benefits effectively. Investments made prior to April 1, 2017, still enjoy protections under thes",
+      "tags": [
+        "FII/DII flows"
+      ]
+    },
+    {
+      "source": "Google News",
+      "title": "Top 10 Stock-Market Developments to Watch Friday: Jobs, Anthropic and Ratings - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQak1LeHVUOE9FaTVJWWs3V3FWbDNFdk9tSVFEZTBta1k3My1hYURDakJiWEp0T1BxTk85ZnMxa0FJOXRUa1VxVTAwSnpBYzY5WmxPdHpQZE52U0F4dkFoSzBtaTV6bDdWSTE4SVZ1M0MtSU9xMEYtRFROcVZmaDFNOE1ZVGJnS2p4U2ZiR25aVEdIZTZjMGwzSkFsZUQ2SDNEN2NJS0htYVMzS2JzNDB0YWg1VGZzZThIWmUtVW12X21YMWp3dFUzQm1LMlVwajFyMUIyWQ?oc=5",
+      "published": "2026-12-04T14:28:58+00:00",
+      "summary": "Top 10 Stock-Market Developments to Watch Friday: Jobs, Anthropic and Ratings TradingView",
+      "tags": [
+        "Other"
+      ]
+    },
+    {
+      "source": "Google News",
+      "title": "Stock Market Today: OpenAI’s Big Whiff Rattles Tech Stocks - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPN0hlaUY2a3djWjR0X0NqRm1jWnBvU0dYbDFYYklicGtreEtTcm9nWTVETnNPUHM4SUQ3UWwyd09UX0xsVS1mRk9iYVl5WnAtUDZSSkRweDJVaEFqbkZzZVNIUHBZVEd0THkwSU45Ulh3OFpldzFnRkhuRGQyeEYtSUp6TlMzdEtJMHhydWFTMkgtUENiU0pGUmtn?oc=5",
+      "published": "2026-12-04T14:15:46+00:00",
+      "summary": "Stock Market Today: OpenAI’s Big Whiff Rattles Tech Stocks Yahoo Finance",
       "tags": [
         "Other"
       ]
@@ -157,12 +411,22 @@
     },
     {
       "source": "Economic Times",
-      "title": "Nasdaq futures fall as OpenAI report revives AI concerns: Stock Market Live Updates",
+      "title": "Nasdaq tumbles 500 pts, S&P drops 1% as Nvidia, OpenAI fuel fresh AI jitters: Stock Market Live Updates",
       "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-rate-hike-coreweave-nebius-nvidia-sentinelone-openai-spacex-anthropic-meta-tesla-treasury-yield-news-4th-december-2026/liveblog/136455914.cms",
       "published": "2026-12-04T13:26:12+00:00",
       "summary": "",
       "tags": [
         "Global"
+      ]
+    },
+    {
+      "source": "Google News",
+      "title": "Stock Market News for Dec 4, 2026 - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeXJkQ2NlNHgxbGVmTHJDUUh5azlzdldwMVJId09FNjUyalFoVjVPcDBzTnRzZTZFNTk5M2Mtcl9STENIWTljQzY1VEY1X1FvMVFoeFl2Y2QtMm4xMXdDeFR3ZktIOUNvbjhJRGhkdG1xZlR0UmZmQ0hpX1BRbEdQVlJVRllzRTZXdGxsMGNQRGZFZw?oc=5",
+      "published": "2026-12-04T13:23:00+00:00",
+      "summary": "Stock Market News for Dec 4, 2026 Yahoo Finance",
+      "tags": [
+        "Other"
       ]
     },
     {
@@ -203,6 +467,17 @@
       "summary": "JM Financial",
       "tags": [
         "Other"
+      ]
+    },
+    {
+      "source": "Google News",
+      "title": "Why is the Stock Market Up Today? BSE Sensex Soars Over 550 Points; Nifty 50 Nears 25,750 - Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSFhuSkJiQ1p6aHRjNlNGeERnd1dVTlB1S1V3YTE1aDFLdjl0VHBSVkRneGdaVzUtVjZzSzRIVVB0OXhsVlFhbDY5dW54cTdjRTk2SlhJbUhYcDZtcDFobzNXZGl1S3FUMlFzZ2RmRmZKZjNhajRrUkdIV0ViNnI0Nw?oc=5",
+      "published": "2026-12-04T13:09:30+00:00",
+      "summary": "Why is the Stock Market Up Today? BSE Sensex Soars Over 550 Points; Nifty 50 Nears 25,750 Kotak Neo",
+      "tags": [
+        "Banks",
+        "Index"
       ]
     },
     {
@@ -478,10 +753,10 @@
     },
     {
       "source": "Google News",
-      "title": "Market Wrap, 4 December 2026: Sensex and Nifty End Losing Streak and End on a High - Kotak Neo",
+      "title": "Closing Bell, 4 December 2026: Sensex and Nifty Snap Losing Streak; Close on a High - Kotak Neo",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOc1NoZnVqajRNTGl3a2RIWDBZSjZIN0UtUnJ3WFhDS195c3E1QUJFeHVpTGxQR1FHTTRxLVNYQU4tOGdLQjM0dXN4YXYzdzlCSC1VWmpqQWRmT0oxcWl5M2VZYXRpeHBJQU1CcS1xNlpyTGlQemlOQTdlNkNNU0p0WFN3aGhjV3Z2ZnRib0xBbE9WbEk1T3JrUUNaWjh5SEpYSlE?oc=5",
       "published": "2026-12-04T11:11:33+00:00",
-      "summary": "Market Wrap, 4 December 2026: Sensex and Nifty End Losing Streak and End on a High Kotak Neo",
+      "summary": "Closing Bell, 4 December 2026: Sensex and Nifty Snap Losing Streak; Close on a High Kotak Neo",
       "tags": [
         "Banks",
         "Index"
@@ -493,6 +768,19 @@
       "link": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-4th-december-2026/article71773937.ece",
       "published": "2026-12-04T11:06:14+00:00",
       "summary": "Sensex, Nifty, Share Prices Highlights: Equity benchmarks Sensex and Nifty ended their 3-day losing run on Friday as bank stocks led the rally after RBI's rate hike",
+      "tags": [
+        "RBI & rates",
+        "Banks",
+        "IT",
+        "Index"
+      ]
+    },
+    {
+      "source": "Google News",
+      "title": "Stock Market Highlights, Dec 4: Sensex ends 429 pts higher at 83,796; Nifty closes near 25,700 as RBI hikes repo rate; HCL Tech, Kotak Bank top gainers - BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbHlPQXhzVElleTdrd2NINk5wVTJIZl96NzZXVF9wNnRsbTVHaG5fYjBSdGpBUXZxMHZqbS0xbUppdy1XSXBTbU14V1NUTmtxWUtyREhLMWdvT2dydGNRaXl0WGdMVjBQaXljMkJCeWlCbE9mcnRZRXhXcU9nRlNJQzJyUXgxekM3cDRISWNqeWNzWGV3YWZZOFAtaFBuTWdteXo3Z0s0NDFWT3ZUbWtYcHJuZnVKTVBodDkxbTc3d0pYNDY0ZnFMOdIBzAFBVV95cUxORFAySkZNbjRQc3pKQjVwd2h3VW5NRzJ5VUN3S3EyVEgzbWh6dmlrQURVQ2oxenlLUFVaOTBXT01GUTBDZHZ1Zy0zTzk2cG85ME05bDh1MThaOVc5amZhOC1XN2hRdnA0NlZGejMxWmRUbkZTR3VsYlcxRXZVYU1nZlNadE1BRDAzR0VkSEJoTlBuSUVIZFh6aE5DZTVYcUoxM0hraE9PVUJQbDFyRFV5TTJjM0hFQmlFbkdUanVHYUZObDNpeXZ4X2dMbXc?oc=5",
+      "published": "2026-12-04T11:06:14+00:00",
+      "summary": "Stock Market Highlights, Dec 4: Sensex ends 429 pts higher at 83,796; Nifty closes near 25,700 as RBI hikes repo rate; HCL Tech, Kotak Bank top gainers BusinessLine",
       "tags": [
         "RBI & rates",
         "Banks",
@@ -546,23 +834,24 @@
     },
     {
       "source": "Google News",
-      "title": "Stock Market Highlights: Markets snap 3-day losing streak after RBI rate hike; Sensex gains 430 pts, Nifty clo - CNBC TV18",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOYTYtNEFhRTZocjNXeGN3OUN1Z3oyS1lYcWdsSlh1a3JTa1E4UkJTeXk1VTR0ZzlVZFhDRjhEUHBteEFyeHlBUGxBSkU1NW5sOU5tVUdCbEJ6bnJuTzlWSlVhREk0NjhnYjQ1RE5rRFNYU2xBTFdjRHFEU2hWQ3NFTlVxWDhDcVRWQ2dPdEljemVHd2NqMjZoeTJhSXVIQ2pKTC1FYzE0c0xzMVN5TWRWSEZzUjVpeGdhX0VEcVZIcmlkYTI5dXNwSGlxb3hGYlJlcm9HLXlrbHQ2Zlk0WjZ4OW5BbFJleEU4bDJvcTNrX2RWQ0ZMbll1NTRWU21fczBRUFAwc0xR0gGLAkFVX3lxTE1DNGxVYzFqanE4U1JvMF9pWm5VVXFiSW0zQm1NeHlLUkNueG9FYzlXS1paQ1JnZ2hZMlBZYjlvanJualdmSnBQVllZUVZKSFg5dzFrT085TF85Q0dkdm1PU3QwZFA5VGY3V1NxYzVwRTJieENJY3JrXzdXZmFuR3VDc09QUDJoNDVxZEhfWUhseDEycVl2dVdrZEhoVVAyZnlrZGV0UXZ4bW5XcXNEMjBKV0txSjJ3NXpIRWdNTmVJb1ZXQjhndTN3bEszc1ZaWTZGZGM5RXNtQWNtR1lFeFBmUktvVzlfMmViRk9TWXdDOF9ubVpxY0g3ZHg2cUp4Q1c5UjVoN1N2WDVZQQ?oc=5",
-      "published": "2026-12-04T10:40:12+00:00",
-      "summary": "Stock Market Highlights: Markets snap 3-day losing streak after RBI rate hike; Sensex gains 430 pts, Nifty clo CNBC TV18",
-      "tags": [
-        "RBI & rates",
-        "Index"
-      ]
-    },
-    {
-      "source": "Google News",
       "title": "Sensex Surges 429 Points as Auto and IT Lead Nifty's Modest Gain - scanx.trade",
       "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQb3Rnd1lLYzJVcTVhRWQ0eXNHYnFidk1HMk9sV0RlYUNUbWo5dm9YR1FQclZUT2VyRDhqMklBQTVnVzNweHpQMHY3Q2FFNFVsTGMwQ3REQXBETzk4Y2xQZk9Vb1pxd2R2VUEwX1FrYnhwdGpVeXRrSTBYQkVXdUlYdUZiS1l1M3Y0QkpUMnZvXzRrX0puaEtRMjFqU2Y2Y2ZEUk95OHhLcXpCYjFhTy1DWEdKMExCNmU0alhqNWJrS1dqMHNfbU5OaUdyS2ZMVVd0QjF2ZVhfc1JQN3A5Ti1qbXZJekJGcTZGMjVuY3BmdGYzR2gyX1M2N054TmUySjVw?oc=5",
       "published": "2026-12-04T10:39:50+00:00",
       "summary": "Sensex Surges 429 Points as Auto and IT Lead Nifty's Modest Gain scanx.trade",
       "tags": [
         "Auto",
+        "Index"
+      ]
+    },
+    {
+      "source": "Google News",
+      "title": "Dixon Share Price Falls Over 3% as Nifty Midcap Stocks Come Under Pressure After RBI Rate Hike - Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQUlmLXl5dl9lcG9POURmeXdWWHhDczFSNHE1WVlVU2hTazhMY3VYNFYzdDI5eWNweGN4ZjhxNWI1ZHh6b19kQ1hwd0dEM1lHNFlVWk91cUVKWFVNLVRySUtzV3dBUG5rNWRkM3FwUjVTRHptSG12WS0tOVd1WE1hTzZBS2JpcnpEenlJNEVzcmdzOE5yRjd4LTFxME9qYU96YkMtY2hLNnpuSjN4bWZrT1BGaWdqZkh2bEp6cjRDdHk2TEROVjhTbVl3SQ?oc=5",
+      "published": "2026-12-04T10:39:47+00:00",
+      "summary": "Dixon Share Price Falls Over 3% as Nifty Midcap Stocks Come Under Pressure After RBI Rate Hike Kotak Neo",
+      "tags": [
+        "RBI & rates",
+        "Banks",
         "Index"
       ]
     },
@@ -583,17 +872,6 @@
       "published": "2026-12-04T10:33:11+00:00",
       "summary": "India stocks higher at close of trade; Nifty 50 up 0.20% Investing.com",
       "tags": [
-        "Index"
-      ]
-    },
-    {
-      "source": "Google News",
-      "title": "Sensex jumps over 400 points, Nifty nears 25,700 following RBI’s rate hike | Business News - Hindustan Times",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNc2xVOGZRY2ZFQ0Z3NS1lMVBRalhDTUZ2V3luSFhDUUN2RXBDVGk1c2VmTGx1RlpWUVlReTZDTjVPb1Z5cDVCT1dMNnFPeGc0LUpuLTc2SlNxVnJ5RUMtVVJfTHpxNFJ0Q1FwUjRydmNHSzdabXlmRFJEemJubl9WVFIwamtHbTV1aDdqTVFPaFZLUkQ4QnFldjN0X0hhVW9WNElWQ2dvRmcxODUyNEhFQVFoR09UZ0FQSVQ5el8zalNhc2lTc2s1b0ExcDhMa2fSAdQBQVVfeXFMTlNLeHNQaFJSV0dobjYxdnpjcEVEa0FSeWtfWG5sbFcwejFTcURkdkd1U0IxSE5VNmpWUUloQ05KWXZhY1VqME9xQmJiUVJ0Rl94UVpTbldGWnFWbmVpdmV5bEUyZXRPQjMwckxUMjFvSGhqMkpISFVjdHUwS0JCZFpjYlBTLXNhME0tUGlYQ3dkbUFsWjZRaGdWZTNoRzVoN0xJZ0xZMDU5WWQ5WlRUcElsTk5IVmc5NHcwelV6ZnVUZnA4SVNzU1U3MnBMMmJkNlFmM20?oc=5",
-      "published": "2026-12-04T10:32:09+00:00",
-      "summary": "Sensex jumps over 400 points, Nifty nears 25,700 following RBI’s rate hike | Business News Hindustan Times",
-      "tags": [
-        "RBI & rates",
         "Index"
       ]
     },
@@ -642,17 +920,6 @@
     },
     {
       "source": "Google News",
-      "title": "Sensex, Nifty end in green as RBI rate hike lifts financials: 5 factors that drove D-Street - CNBC TV18 - LinkedIn",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY0VvYWZoeHZkQ01yczhfbWR0ZTBEUGc5NzJfLV9MalNTTVJ0bF9UZ29aUlRxdkkzUGZ5Qm1PdmlZbHYxOW5CUU5USG1oZ1VxMWZjSUlXZ0JpZjZJcjNncDFSaVRDeHJ3c1hualNmNkY1TTU2VzFaWHh4NXE5c1oxZTNOU0gtM0dEeTAwckUwR05Fekh5djFlb2dUSVNHNGhpSi1ZZ05vZk5mSlBWYkExckptX2Ewa3NL?oc=5",
-      "published": "2026-12-04T10:24:44+00:00",
-      "summary": "Sensex, Nifty end in green as RBI rate hike lifts financials: 5 factors that drove D-Street - CNBC TV18 LinkedIn",
-      "tags": [
-        "RBI & rates",
-        "Index"
-      ]
-    },
-    {
-      "source": "Google News",
       "title": "Taking Stock: Market welcomes RBI's 50 bps rate hike; Nifty rises to 25,700, Sensex jumps 430 pts - Moneycontrol.com",
       "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOWnVGc1daRWhEbHBUWnk4TEcyeVFVcUpqbnFTNnVndnFkbFZMUHV3X2tyWnFZRkhhYXVMNWEwSjJPcXFCWkJzLWQ5a2E0Z2I3eHF4N21fN1FaemVWLWNIckxnTnRRYkhXYkJ4b1QyZ3V6Y0drdXk3cDdlOHUtdHVOME84c0dwU2YyWk1mRThOWUFDM2doeHpXdEFIeWdfOXprdWJJY0s0R3B5TnpqWUdQNHMwNlhCYXZCUFk0TV9YWFlHWTROeXN3Y3phblYybTJwQ1JFbmRJZGRNTllNaDhoeXc3UGQzVFg5cjVlcURPTHLSAfYBQVVfeXFMT3U4WHhLTi02NVZ3QkQybGs4Q3Y1LVZKQzhtZ2d0SEZyUnVqMFpXOUxfQ19nTFRqY21RMURhLTZQOEZ4anc2OW1BcEFscHE3VGUzcXd5Z2J2VF9PYWNDbURRNU9nNEFxblJjUlVaUE94dGJiSmJITk8yMXpSTTk0Nk41Zi1rcFJKcl9paHdGOVRPMGhJa09PVG9nR0xUS0JKVmRRU0ZPS3YzZmJsUGszcjhPM05qVE1CVWIyYWVHYkJYRFhhWVVjaWx2N0RqWnlBY0xXQ3FHdjl2TzcxUmpROHJTWmF4Smxxb1NBSHhPcDFkaDhfbHp3?oc=5",
       "published": "2026-12-04T10:22:16+00:00",
@@ -672,6 +939,16 @@
         "Banks",
         "IT",
         "Index"
+      ]
+    },
+    {
+      "source": "Google News",
+      "title": "News by CNBC TV18 on TradingView, 2026-12-04 — cnbctv:999f089a8094b:0 - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1KOVVkdWwtVFFwODdrUzEwcDVEbEpRTE0xaS1fNV85YmNpMGpJNy1tZUVELVlGaU1ZTDZMQWNBNnZqYnE4ZmFTY2l4ZTV4ZUtkbFU4eWNZcXRxaWJZYkVNeDZxUDcwSFU?oc=5",
+      "published": "2026-12-04T10:21:48+00:00",
+      "summary": "News by CNBC TV18 on TradingView, 2026-12-04 — cnbctv:999f089a8094b:0 TradingView",
+      "tags": [
+        "Other"
       ]
     },
     {
@@ -773,16 +1050,6 @@
       ]
     },
     {
-      "source": "Google News",
-      "title": "Stock Market Today: Dow Jones, S&P 500 Futures Fall as Trump Calls for Lower Interest Rates Ahead of November's Jobs Data — VEEV, ULTA, DOCU in Focus - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPRnp4X2FNSTNFMXdQTGg1ZzlodXduWTQ5dklIU2JwQm42LVRvbVdjY19saGZMYWZrc0YzUTJDckx5UzRUTExWcWl2UzJ2dTZXS3ZVaWU3TnpsMU9fenBvdXc5QUN1YV96MnRfT2d4SC1EVHRNWENiYmpQT1p5cjdkckVVNkNZNUhOaVd2YkllTjU3dE5hX0lXc1kzMlRWMVkwQ3F3UklYS3JWbjFTWHh6d0tfVWQybGxGLU5IRnU0UE1WWGlwdWFJYUlxbFZKVkY1RWVZSmQxTkZQMDY3eFVBdDJhOHNUT3REWXo4QkhPSkp1em1xTEQ3c2dWMDJNUVBzQ1VRbnJkVXRGa0o2OEZhVnllUnE2OXo4VVhmWmpBWGVObzJzWHRyV1Rn?oc=5",
-      "published": "2026-12-04T09:41:00+00:00",
-      "summary": "Stock Market Today: Dow Jones, S&P 500 Futures Fall as Trump Calls for Lower Interest Rates Ahead of November's Jobs Data — VEEV, ULTA, DOCU in Focus TradingView",
-      "tags": [
-        "Global"
-      ]
-    },
-    {
       "source": "BusinessLine",
       "title": "Tata Sons row: RBI lays out virtues of listing, says will enforce rules as per laid-out statutes",
       "link": "https://www.thehindubusinessline.com/companies/tata-sons-row-rbi-lays-out-virtues-of-listing-says-will-enforce-rules-as-per-laid-out-statutes/article71776432.ece",
@@ -812,17 +1079,6 @@
       "summary": "Multibagger stock has been hitting upper circuit since 26th October 2026",
       "tags": [
         "Other"
-      ]
-    },
-    {
-      "source": "Google News",
-      "title": "A 50-bps RBI hike, a 430-point Sensex rally: What made stock market cheer? - The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMm9zb2YyYkRzRUFtMFdMcGxad21TdVllNTFmNFViM1RCR1g1bTJLVEVhajNzNmxrSXRwTVhvTzZoMGZLczFDVXZ1RHlxZTlpQzVyN2FsRlpJYzQyaHdFcHhlaGs2VV9mSDUzV2w1NlB4VWd2UUJIQWdwTEZ2c21hbkluOHFMbHdVOVZmRkkxeG5NaThNamI0T3VxLTdleDVWQ0hWMWxqWUphZWg3eDh3WWtwWHdIbHo2UlJLemlCMjh2YWtPVHp4cWJ5U1B0cFRib0x0dVE5c9IB3AFBVV95cUxOemxFcXhVbTV2UWJsa054cHVZWHIwY29QMk9VTVdnbFlyUHllTFZLQk00VldIbVNVZmVvYTJnay1lUG9uSm5FLVZkemJsRVJaQ1BZNFpWWm0za1RXRy1PVG5vQjBnNnY4ZzFEel84VFVUV1I1M2txN3F2eUEtUVR6bnMzakdEZ0Q3QjVlSEE4MjNmYWpRUTFpV3ZxQWtHR2tDYjFqYlI4bzc4TEpkT0tiR29jS0RDMUhaUVl4N25ETHhIaFVLbVR3bU44cW9zZzd1aTJkR3dIcG9PVzhz?oc=5",
-      "published": "2026-12-04T08:36:42+00:00",
-      "summary": "A 50-bps RBI hike, a 430-point Sensex rally: What made stock market cheer? The Economic Times",
-      "tags": [
-        "RBI & rates",
-        "Index"
       ]
     },
     {
@@ -939,6 +1195,18 @@
       ]
     },
     {
+      "source": "Google News",
+      "title": "IT Sector Stock Rally: Nifty IT Rebounds After Three Sessions of Losses as HCL Tech, Infosys and TCS Gain - Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQjY4TjhvdGRiZzRMYzJ5NVE3REIxdXpBSldnVVg1b3I4NWhlZVU1aEpLOUhMMkRXY3VUdHVYZk9XZlhucTAtUHV3Mnp1S0swVDdxU0xMcXdxN3dPZi1RSGc1OTVla05BNzR0a2QwNno4anA1NnN1Qm1CbkNkT1BYZmh2V25iMDVWTU1UTzlxWGozWFBsZ0xZRFZzUkNXVjN2OFZkNDlzX2xjeXBJRnM4aU9yRW1PMlp5QndqSjFuUC11UHRyQkRJRXJWbUdPVWVVV2dmSVlCLUVEUQ?oc=5",
+      "published": "2026-12-04T07:42:05+00:00",
+      "summary": "IT Sector Stock Rally: Nifty IT Rebounds After Three Sessions of Losses as HCL Tech, Infosys and TCS Gain Kotak Neo",
+      "tags": [
+        "Banks",
+        "IT",
+        "Index"
+      ]
+    },
+    {
       "source": "Livemint",
       "title": "RBI repo rate hike: TCS, Wipro, HCL Tech to TechM — IT stocks rise up to 4%; which one to buy? Target prices, stop-loss",
       "link": "https://www.livemint.com/market/stock-market-news/rbi-repo-rate-hike-tcs-wipro-hcl-tech-to-wipro-it-stocks-rise-up-to-4-which-one-to-buy-target-prices-stoploss-11796366666225.html",
@@ -947,18 +1215,6 @@
       "tags": [
         "RBI & rates",
         "IT"
-      ]
-    },
-    {
-      "source": "Google News",
-      "title": "Explainer: Why did Bank Nifty surge after the RBI policy? - CNBC TV18",
-      "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPc0dnUnJvZzFpSmNKRUdFSnFKeUp6RG1JaVh1V2J3S2tzNEtOci1VcVZQWElBcERLQ2pPQUVuM0N4RkhQa3VGSTlqY2pWQ0JXZjJndU5Ma2ZlakRPV292QTZzTkNHWk94aDQtcDBEcWp1enEzRGlzZENaRk1ZUGJQTGx6YWQteDJNWWhoZ3RMM3ctcjBfczNpelgxc2RCbzNUUXZER2JzOURMSDR1UDhEMGFlM2hHbnVfVk9YQndJb1JUbFJFeEpMV0R5enlMLU5TOWtsTW5GWEpWTzdkTkZZYjdVNS1UaUR1dnVqa1NDeWtURVdJTDV0S1RRYk1aTV9ua2dkajFvWktmY0U4Q0xrUmVTak9sS25PNW9GTndqdmtlVW1oWXJKZkFLUHFzRjlQMTFJMtIBugJBVV95cUxPRlNqQ25CYVY4eE9LRWhIMVpnTDhSQ1NEbmdua3F5MzZOdDNqdGdnVlF2cjFON25FTFhaZGd4VXNXMkFmc0dmcEx6d2VuQ1owcVpSb2ZZbUpDVjBScVYyRmZyUzRGNEl4UUtReERHazhFdVVMNXl2SkVtaWdYc3kxR2l2LV8wVWhFdkFMS3hHaXQ4VlZLanNHOUlQT0dyTjRfbFpRNDVsWTJWMEFkM0M3WERHVU5JMlRXOElIdDd0R3VYMlY3ZEc5WnFaT0Z0NnZLT0VFd0hUdFhxdmVYYmYzUHU2aEs1U3pJcHBqZ21reXFNYTJZa2ZKNkJTZEFRU0JGTUhycFlBUjlaNE9MamppYVpZN0JDOGlrU2dITjRPWEY5UThCcFRGaGxoRHlRWUdGMlk5S05nN3pYQQ?oc=5",
-      "published": "2026-12-04T07:29:17+00:00",
-      "summary": "Explainer: Why did Bank Nifty surge after the RBI policy? CNBC TV18",
-      "tags": [
-        "RBI & rates",
-        "Banks",
-        "Index"
       ]
     },
     {
@@ -1169,16 +1425,6 @@
       ]
     },
     {
-      "source": "Google News",
-      "title": "Stock Markets Today: Sensex, NIfty trading in green - Rediff.com",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc3haOGRUWnNGZV9RR3dpR0RmYzR2UzhZeU0wSXJxVWpFTURDQ0M1cnB4ZnYzT2RYWGNOSTc0Z2MzdklLeFhja2tYcVQ1eTRJYlVGNDFiTUNKOE84M3RHeFZoUHZ2TW9LVEMyMjZ1YWF3c0diemp0eWU2Vi1uSERGNTEwaVZaMC1BWjBGN0ExcnBBb0dXa25xVWVBMFJMVlZZdHU5UlUtbXZEakxibVd1NzVWcGTSAbcBQVVfeXFMTnA5V0hHdk5TY3VWRGFDTGlrMkIwUEZYdnM5QkUyRDNFVG56aGdQcEdUYjhrbjA5ZlUyRWRhNUFOVURlbXQ2dXVpekdZNEdObGZnX2RNeW9hLUhsZWRiYzVYRlBVOXdCZFdOTTFfdzgxNFJyeEZla1NTSk5UU0hIMzVLMUxSLUtwaGR4MnY0TjF0c1dLZWJzajBGeE5RalB3eXYzenJmX2RCMFBGdGdOQmJ1aXNaV0tn?oc=5",
-      "published": "2026-12-04T05:48:21+00:00",
-      "summary": "Stock Markets Today: Sensex, NIfty trading in green Rediff.com",
-      "tags": [
-        "Index"
-      ]
-    },
-    {
       "source": "Economic Times",
       "title": "Goldman Sachs, JPMorgan and other Wall Street banks see more upside in Jio Platforms after its bumper IPO",
       "link": "https://economictimes.indiatimes.com/markets/stocks/news/goldman-sachs-jpmorgan-and-other-wall-street-banks-see-more-upside-in-jio-platforms-after-its-bumper-ipo/articleshow/136442012.cms",
@@ -1189,18 +1435,6 @@
         "Crude & commodities",
         "Banks",
         "IPO"
-      ]
-    },
-    {
-      "source": "Google News",
-      "title": "RBI raises repo rate by 50 bps: Bank Nifty rises 1,700 points from day's low, reclaims 64,000; what... - Moneycontrol.com",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNMnV2SWJZTTltUUF5LW8wWm81eVBtbEVtZlg4NmkwRGZYS0pGZC1pTFU3b09lRTFpS09KMkNvVkw0SUpkTmZ0ejlLZHVnNDZja1o1SHhRampxbTFGSXBHTzVCbC1hMVczWlMxelZnSkpwRG1VT3VpSWRyeU8tNXJYVm5kMXYzQXYzOVVoN1lBYWRLbUpjWHdneTNEem9ESHlsR003ZFFEY21ZejlTNmpSYW5GTkRxM2cxbWtxT3RWV2pqZDd5VTF6WmM0TzhXNjRjOU1UTHBpSnZZM0ZuMWpYakthQjMtMFRvNndEcTB4SWZ5MjhWTlBMaENPYlFvLWI0aUHSAYcCQVVfeXFMTkNOLTlIM3hZY2Q1dHhjdENJSzdYSUg1X2p6UGRQaUFMOFI5RV9hOFpUZENvVnE4VWtkY2RNVlZxdlRPRXlxb3BxREZSNTBXU3pvSmtKOUZyNnRjb21oUlBKZ25YbEp3WWdsM1FTUElocWtTQ2dVNGZ2cURucWw4cmJtU1JTYWhZSDY4Rks5dmxPdXI2aEk5TVJuX09QUWtObjNJSWFGTU9JbnNvQUJaREVFeUl0VGF0eUNlZEMtb0UzOHlGSmtxem9LMnc3WFpNYmNlem1VeU9GNEFIaTVyb3M0bFVOMGk0UXM1QWRUR0xPVUxxa1pUNXpWMjRkYXdLNUp6czJFaGc?oc=5",
-      "published": "2026-12-04T05:42:18+00:00",
-      "summary": "RBI raises repo rate by 50 bps: Bank Nifty rises 1,700 points from day's low, reclaims 64,000; what... Moneycontrol.com",
-      "tags": [
-        "RBI & rates",
-        "Banks",
-        "Index"
       ]
     },
     {
@@ -1294,16 +1528,6 @@
     },
     {
       "source": "Google News",
-      "title": "Stock markets inch higher in early trade ahead of RBI monetary policy decision - Deccan Herald",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPN1JxR0M2b2RVSXZNc2hTVzU1RDlTOEo2NzRtdkUzdmZiWXJONW53Vnl3djVPS0tuTXlodTdyc054U1VpSlY2blBlQzNTa0tWV3VURUFodncwN3NjQ2h1UjZVZGtOSk5fQlU4cDhCOVBFcUZyaWxydFUzeGQ5RGxCeVdsTm9xMVhuOVRBYXQzdEh3OHctcy0wVDVLeUJhZDJiRmdNcFdnQ0VxeXEwNWtTUTJJR21jOEpzR3FSZTZ5RTdyRnUwR1BTZnN0OWY?oc=5",
-      "published": "2026-12-04T05:24:41+00:00",
-      "summary": "Stock markets inch higher in early trade ahead of RBI monetary policy decision Deccan Herald",
-      "tags": [
-        "RBI & rates"
-      ]
-    },
-    {
-      "source": "Google News",
       "title": "RBI rate hike impact: Nifty Bank jumps 1%; Realty, Auto skid up to 2% - Business Standard",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNS2NYemdwVnVZeGQxWm9sM3hYQkM3SFVPb3d6b0w4bWlzMEk5VEVYWUw4Z1JXel9ldWdlV2xqa0Rnd3U4OEp1eXhOaWQ0d1Y2NE0wdkktb0Z1cjFpbHJhX1lYQWtyWmdHOS1wT2RnNW84VFkyQzU4V1JaSEszZWRtOVpvU0ZMUFgtVnJCcGd1Z2otNGlfX2EzVlNZbHAyUDlUSEpjM21xamc3UmkxZkhWZFpQTm5LNndZWkl6U05kMFhhUXo3VHc3YzlMNNIB0AFBVV95cUxOcUJYUHcxR2hUbjkwcjlQdm4wd1NnZFdlNU9pZXJvSm9iVENqdE5pbk9uY1FDVnFEMFZraGVwZlJnck41S2wxczVZTjFtTHNOdXlWR2Ntek5HczJuME9iSDZMa3NmQWpYcV9iNnVzck1UaGdYMFczODQwazU2WGJJUXBFcHRwa0hKTDNNdEpaNXEyT3llMHNScnc3ZU40TTdPMVRsR2c0TTZmZlZBdXk5czQ0YktxVlJiZ3FzQUNvU3BSNk1tblFDQW02dldPYk1U?oc=5",
       "published": "2026-12-04T05:22:00+00:00",
@@ -1324,18 +1548,6 @@
       "tags": [
         "FII/DII flows",
         "Results"
-      ]
-    },
-    {
-      "source": "Google News",
-      "title": "Market wrap: Sensex climbs 430 points, Nifty closes near 25,700 as bank stocks rally after RBI MPC raises - The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZC1fZG90VWwwTGlyY01KOTBaTDQ1SGd3SnBHOXpLdkpublExWHVsRTl2VkZ5Y2QtVHRnTS1mRVZ3RDhMeG5qODhHSFJNSThzNk85NXJwZHNJWEU0bEpLSFpTMjBrVi16U1pNZncyRkpCWU5zVGM2bjVlWVZhd0xrVlpHdjk5dVBmME9qSXBIMGRFbXlfQ1N2TjBoT2ZJMnFybWFFbDk5SjNmU2lKd2RIdG1vYzQ0YkdmN05SWVk1bDZoOEFMdkRmQVpRcy15ZGJiY2NDNTJYWnNQRjk3SFBqUTY5X0l5MHRaWkdrZkctZ2lNMW81N0Z2TmY5LVIxMUnSAYQCQVVfeXFMTi0tdUlLYTZTOFpMN0tDT0lzWFNMY0ppd0xLUWMxcWdPb09KUzlwQllwMnBQcUwxcllQNVFHRlFnZU5iNVFaNHJXTzRJY0ZzREkyblZCQ2o3X243NVFYS0tIbUhZRndXdy1laE1KbHFGM2YyTVNnc2lRWUdrSHp1RUxuUHhrOXhNRnNodER3dmFuemRRYTlYcG9hX042LTBDUF9iUUU2ZTQ5V3NMQXVfT2lkR1RiaWlOZzlwU1A5MTZLdlRMUTlLd2NweGxUME83N0Q1TXVBdmR0OGQ5UU14REdjWlp1VU5aeVhtaWJackR6cXh0NDNSZHExSGdObjhrSl8weWI?oc=5",
-      "published": "2026-12-04T05:12:39+00:00",
-      "summary": "Market wrap: Sensex climbs 430 points, Nifty closes near 25,700 as bank stocks rally after RBI MPC raises The Economic Times",
-      "tags": [
-        "RBI & rates",
-        "Banks",
-        "Index"
       ]
     },
     {
@@ -1792,7 +2004,7 @@
       ]
     },
     {
-      "source": "Economic Times",
+      "source": "ET Stocks",
       "title": "Wipro Share Price Highlights: Wipro Stock Price History",
       "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/wipro-stock-price-livestock-price-today-live-updates-04-dec-2026/liveblog/136440365.cms",
       "published": "2026-12-04T04:31:59+00:00",
@@ -1802,7 +2014,7 @@
       ]
     },
     {
-      "source": "Economic Times",
+      "source": "ET Stocks",
       "title": "Jio Financial Services Share Price Highlights: Jio Financial Services Stock Price History",
       "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/jio-financial-services-share-price-today-live-04-dec-2026/liveblog/136440364.cms",
       "published": "2026-12-04T04:31:59+00:00",
@@ -1812,7 +2024,7 @@
       ]
     },
     {
-      "source": "Economic Times",
+      "source": "ET Stocks",
       "title": "Kotak Bank Share Price Highlights: Kotak Bank Stock Price History",
       "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/kotak-bank-stock-price-today-live-04-dec-2026/liveblog/136440363.cms",
       "published": "2026-12-04T04:31:58+00:00",
@@ -1822,7 +2034,7 @@
       ]
     },
     {
-      "source": "Economic Times",
+      "source": "ET Stocks",
       "title": "ONGC Share Price Highlights: ONGC Stock Price History",
       "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/ongc-stock-price-livestock-price-today-live-updates-04-dec-2026/liveblog/136440361.cms",
       "published": "2026-12-04T04:31:58+00:00",
@@ -1832,7 +2044,7 @@
       ]
     },
     {
-      "source": "Economic Times",
+      "source": "ET Stocks",
       "title": "UPL Share Price Highlights: UPL Stock Price History",
       "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/upl-share-price-today-live-updates-04-dec-2026/liveblog/136440359.cms",
       "published": "2026-12-04T04:31:54+00:00",
@@ -1909,228 +2121,6 @@
       "summary": "",
       "tags": [
         "Banks"
-      ]
-    },
-    {
-      "source": "ET Stocks",
-      "title": "M&M Share Price Highlights: M&M Stock Price History",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/mm-stock-price-live-updates-04-dec-2026/liveblog/136440326.cms",
-      "published": "2026-12-04T04:31:33+00:00",
-      "summary": "",
-      "tags": [
-        "Other"
-      ]
-    },
-    {
-      "source": "ET Stocks",
-      "title": "Divis Labs Share Price Highlights: Divis Labs Stock Price History",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/divis-labs-stock-price-today-live-04-dec-2026/liveblog/136440325.cms",
-      "published": "2026-12-04T04:31:33+00:00",
-      "summary": "",
-      "tags": [
-        "Other"
-      ]
-    },
-    {
-      "source": "ET Stocks",
-      "title": "NTPC Share Price Highlights: NTPC Stock Price History",
-      "link": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/ntpc-share-price-live-04-dec-2026/liveblog/136440317.cms",
-      "published": "2026-12-04T04:31:21+00:00",
-      "summary": "",
-      "tags": [
-        "Other"
-      ]
-    },
-    {
-      "source": "Google News",
-      "title": "Indian markets open marginally higher as investors await RBI policy decision amid inflation concerns - ChiniMandi",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOWRzbXFEenlQZ19HVVNPdjY2R3JYcXJpQl80UG94Wk9lZTRMWWxQdjVhakwteWJSRERyWVdMNmhVcFltbDFQc1RNcVFGWXNTMEVBQXhRTTRyWWxhYld4dlFLb1dUYzlBekV5QnFUUEZzWkg4SmNaZ2hRNnhZQUI0SmJVN1ZJUWprVFd2U044V3JycXp1aHdta0N1OWFOZDFMc0ZlVmcydnFFWEVWeENnQ3owU1BvdTgydXc1NHQtQjg2QWh1bTVn?oc=5",
-      "published": "2026-12-04T04:27:27+00:00",
-      "summary": "Indian markets open marginally higher as investors await RBI policy decision amid inflation concerns ChiniMandi",
-      "tags": [
-        "RBI & rates"
-      ]
-    },
-    {
-      "source": "Livemint",
-      "title": "Nifty IT index jumps over 2%; IT stocks HCL Tech, Tech Mahindra, TCS among top gainers | What's behind the rally?",
-      "link": "https://www.livemint.com/market/stock-market-news/nifty-it-index-jumps-over-2-it-stocks-hcl-tech-tech-mahindra-tcs-among-top-gainers-whats-behind-the-rally-11796357191040.html",
-      "published": "2026-12-04T04:26:49+00:00",
-      "summary": "HCL Technologies emerged as the top gainer on the Nifty 50 index, with its shares rising 3.18% to ₹1,422.30 apiece on the NSE. Tech Mahindra followed as the second-best performer, advancing 2.73% to ₹920.50 per share.",
-      "tags": [
-        "IT",
-        "Auto",
-        "Index"
-      ]
-    },
-    {
-      "source": "Google News",
-      "title": "Sensex, Nifty trade flat in early deals ahead of RBI MPC outcome - DD News",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZDZxTmt4NGdMZTU1WGRKN0dBNHpSNU9CUDNtb2lOcEhwbDJXWTJITmV6NGZmdXRGajJsdHBjVnhCbFVGUWZfUjZUOE1mcGlFMjMtUTcwNFpDRlI2VnoxYXhsY2ZESGZTVmxYbHVnWGdNUXJfRVJ2VXFGNzNBTmkxbHVlYlRYU3FDaUp5Y21neTZJREE?oc=5",
-      "published": "2026-12-04T04:26:21+00:00",
-      "summary": "Sensex, Nifty trade flat in early deals ahead of RBI MPC outcome DD News",
-      "tags": [
-        "RBI & rates",
-        "Index"
-      ]
-    },
-    {
-      "source": "Google News",
-      "title": "Stock Market Rises Ahead of RBI Monetary Policy Decision - Rediff MoneyWiz",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQ3hyU0R4SnVabjIwdlRhWlRkSENIa1RrWjJqa0ZqajJCdFZUMEgxUUNjMVVhSUJ3eVVUS2s4SUx0ZkRNcW1DNThRLVZvaURWSXExT2dEeXdvMW5ONVp0UFEzVWdOWFRtdXhTYW9jV2pVc2JmUmRrZlhkbXdvWHZxSFdoV3FVQjhJZVpxUFNDT2FXQnNvTlBqcWFIODRkbmVXWDdieGlSUjNJMUFr0gGyAUFVX3lxTE1JVWdpQ3NMaHJVVk9vMXd1T1V1SnFDaXpTWDFfVDdVRWxqSzV6aC0ybXVUbTBIenp0S3g1T3dGcU9LT3diM28zRGktVkdOc3MwZ2RjY2xwcHNQbmRaZy1Ca2RVTmh0cERnZERNZVE0Z0J0VmM0TWdEczJqekpPQXBFOWZZblJmSlFyT3gxZ2E4Wi12UFBac0hXcThSV09iQWRoMXlCTVEtdHo1bVZ3ZGp5VFE?oc=5",
-      "published": "2026-12-04T04:25:49+00:00",
-      "summary": "Stock Market Rises Ahead of RBI Monetary Policy Decision Rediff MoneyWiz",
-      "tags": [
-        "RBI & rates"
-      ]
-    },
-    {
-      "source": "BusinessLine",
-      "title": "Anthropic to join Nasdaq 100, paving way for passive fund buying",
-      "link": "https://www.thehindubusinessline.com/info-tech/anthropic-to-join-nasdaq-100-paving-way-for-passive-fund-buying/article71775774.ece",
-      "published": "2026-12-04T04:23:36+00:00",
-      "summary": "Anthropic’s inclusion would generate more than $12 billion in demand for its shares, according to an estimate by Min Moon, an analyst at JPMorgan Chase & Co",
-      "tags": [
-        "Global"
-      ]
-    },
-    {
-      "source": "BusinessLine",
-      "title": "InCred Holdings to launch ₹1,494-crore IPO on December 9",
-      "link": "https://www.thehindubusinessline.com/markets/incred-holdings-to-launch-1494-crore-ipo-on-december-9/article71775754.ece",
-      "published": "2026-12-04T04:18:01+00:00",
-      "summary": "The company has fixed a price band of ₹123-130 per share, valuing it at around ₹9,005 crore at the lower end and ₹9,475 crore at the upper end of the price band",
-      "tags": [
-        "IPO"
-      ]
-    },
-    {
-      "source": "Google News",
-      "title": "Stock Market Update 4 December 2026: Sensex; Nifty 50 Trade in Mixed Directions in Early Trading - Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM0o5blRzYTRRRWp2LWRCXzRxdEhWVEVoVFNIX1NocUwtUkJiWFJRT2Rwc21BV2lQb2xUWXFYSDkwUmFyWmcxb3lZcFRjZVJRN3Y3aDZldm9QTUFhc3VSUTNnOHZUUDZCMmlsSzZ6TndRNWpTWE1MaThlVkRMVldnVWxMaTFkeDFnN2hmRXo5czVEdnBjMXc?oc=5",
-      "published": "2026-12-04T04:10:22+00:00",
-      "summary": "Stock Market Update 4 December 2026: Sensex; Nifty 50 Trade in Mixed Directions in Early Trading Kotak Neo",
-      "tags": [
-        "Banks",
-        "Index"
-      ]
-    },
-    {
-      "source": "Google News",
-      "title": "Top stocks to buy today: Stock market recommendations for December 4, 2026; check list - The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNTENTQUc4b2NRNnA3ZV9ncnc4TlpVcUlFRnNsRWFhYzNIQkszUUJSSVRiZy04WE1IbVdXUzB1NDBKS2NFdWcxa1hZYlJXYmpBeWhDbHN6cFBYN0pyNFhnaXJhNk9YcVQ0cENWVlZadXktTXdOU3NYLXJTWWNlUElmME80VUJNZEZRTUFZVDRtRzhPTEtmTGpTRWVXd3h6YXV1VVl3czlCanpsbldtMU9HSlNNeWdxTUVsN0EzaFRGejhkR0RGa01pN01PV095b084VG1HRHdJaUNQdmRaMGZGOWxzSnlWQ21JV0IxUzUwRHd6T09ONUNMaGowRVl4eEhaNktGemQwUzgyYmVoU0JEek9oRmVqcmdUMUNjbFJaYnhPM3BVbmxCNDFsVjIzTWdlNmZ1WlF3YWVySUp0ZzhyUmtSMXVaaW1NSV9R0gHQAkFVX3lxTE9aWWZZQ1hReXd3ZmdPeXd1cEo2bnRXN09OdW9LZTFPN1kxMWpOUC1iRmxoSEhNQUM1QzAzVHdjR0FkdkJ2YlQzSEt1U3NHek5femtrd0JfdUM1SU1tTjZCd2ZvcXVTaDdmUDBKNDFSLXowTGItT0VQYjVENlJYMGxOUkNkZjN0ajdtejg5c1F3alNyMXpwZW55OVVzNGVGLVY1Z3p4Y3kzT1Vvcl94cE0xaUJSWTN6ZDctMU93dU5xTHZhZjd1UHdidUUyeTNvLV9LbzFDZTNZYzZTaHRHM2FrQ3dRUlVjSVJQeGtNbDgzcEJWV1F4OUR5QmVTdVZ5c1ZsMl8xc1p0YVA0Um93dXh3aVBhblBteWV3eUppRE5FNlREMUJTU09Mbld6ZWVJT3JBeXNTTnZvS19hSnlxWTRsN0dSb3NFMVl2V2VTNHpGVQ?oc=5",
-      "published": "2026-12-04T04:06:00+00:00",
-      "summary": "Top stocks to buy today: Stock market recommendations for December 4, 2026; check list The Times of India",
-      "tags": [
-        "Other"
-      ]
-    },
-    {
-      "source": "Google News",
-      "title": "Stock markets open higher ahead of RBI rate decision; Sensex gains 165 points - Telegraph India",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMEdpYUx3RklFS3Atc3NhR3BpSnF6R2FuYnhKR3FseVVrR1Q0UGFhUUtiWldfLWp4RnRGci1HdHg2TW1CZkNSeEhaWko0cUNZRUlaSGFXNmJEa3FBYVBiVDRfT3pvcGtUWUJIakdKVlAzYm9Rd0JkcmU0ai1JRGdvRmxWY1RJMkJSZjU3R2VxUTZVUzJCeDhxUHp2MWhsdlZISTl5WlZDWWVySnN2NEcwVDhhR3dXY1p2Vzc4VHdQT2xSamNVbWl30gHMAUFVX3lxTE82R05odmptR1QtSzJrOExTUG1lTFNJeGpxTXp2eU9TbmZPZFJjYWwzZnNvYnhlOHlwSjFoaGM4SVRDenBDR3E0MGNyOXg4VWc5OUw1VUJkMU5teFpuZW1TT0lPR0RNWjlibHM5MHhaR2NyZWF3SFBuOWNDbHo5V25VZkVsWWRfLWpKVTZEVWJOaFp3RllxbTBRZWlFRjYxdGhENFVNLXJnUHl5WFFHNjRZcUd5dVpxRlRlaTlST3NYNy11WGRpZGpHUWdPVg?oc=5",
-      "published": "2026-12-04T04:05:09+00:00",
-      "summary": "Stock markets open higher ahead of RBI rate decision; Sensex gains 165 points Telegraph India",
-      "tags": [
-        "RBI & rates",
-        "Index"
-      ]
-    },
-    {
-      "source": "Google News",
-      "title": "NIFTY50, SENSEX decline after opening higher on Dec 4 ahead of RBI policy outcome; HDFC Bank, UltraTech among top losers - Upstox",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPeUNYSnJlM1BwU3dsMHRVQVhReXlrMFZTVk04akV4ZTYtSllIZ0taTHFIaU9kTElCLWIxeXMzd0h0ajFFS1hxNG1IUXZWOVViQThWOFJXclN4ZlBXdElvc3FGMEZBLU9FVjJkMmFoZGZKWWRRblBxVTJ6T3hFc1lzdnlQSS12UXpnOHlCTkpQMFJpVkVzYUQyZ3AxSmJNYTBFamxsUUhHeVNPdmJzZFRxeGpGUl96YUxwcE1OcjY2ckx1M3FDa0ZqZ3UxVUI4Z3hZMnJOdzN0bnFQenF6NUpWd3hwcXJJOVVuQktfU1hycVJlSXRHZldkVUk5d3Q4UWljckRzUDl3SWNsZw?oc=5",
-      "published": "2026-12-04T03:58:46+00:00",
-      "summary": "NIFTY50, SENSEX decline after opening higher on Dec 4 ahead of RBI policy outcome; HDFC Bank, UltraTech among top losers Upstox",
-      "tags": [
-        "RBI & rates",
-        "Banks",
-        "Index"
-      ]
-    },
-    {
-      "source": "Google News",
-      "title": "Market Update: RBI Rate Hike Sparks D-Street Rally As Sensex Surges 1,100 Points From Day's Low, Nifty Near - News18",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMHBEYTVVZndQUTduQloxSUR1S1dzQTNZMzBvWkpEQmJhMnNnMFpMQUhUVTFHR2R1UU5XREVBM1IwbjRHWlNucmkyNm8wd3RCSTBxWkFacXpTeVNDcG51algtbUF0RUhsSW1ZWTRaN0NUaTNuQl9mUWE3U0pQTkREaTNWdXVXLWs1Tl9VTnhoYVFWSFJnSE4yeDgwWVhCZFNBODVKQ0wyclBVeWo0YU96SHJrYWYxc2liLV9wRWNPRnlWSWFpYV90NGtVbDRDTE01TG9Cdl9FV2c5WWFyRHpGTENCNTBVQUVaMlIzNnFn0gHzAUFVX3lxTE0yN2VMWEZaUUVmU0hiMENMLXk4X1FmQVlHa2VxMUY0VXI5YWJqdFE5V3Rwakh2ZmttM2pZU1RBTXo1UnhsTDVYVG9INi1RRVVUUHl3aExHM1pxVV83S3ZCSmlRR3diWGhaakQxcTB4ZFVUdzNfODN4M2ZTbkFEU2pjckJidHRtZHZNUTRPdzA5dGQtT1ZnU1NSczdpLU1ZZmg5VGhfalZpLU5ObENPOWM1bHFDdmFEZ0tfOEEzUmtDTWxWeUctWU9SYWFCZDZqclZRV0MzLW5EOEREOU1ZOE9NNXQtUHRxUmFmU2h2NFlhX2E1dw?oc=5",
-      "published": "2026-12-04T03:55:47+00:00",
-      "summary": "Market Update: RBI Rate Hike Sparks D-Street Rally As Sensex Surges 1,100 Points From Day's Low, Nifty Near News18",
-      "tags": [
-        "RBI & rates",
-        "Index"
-      ]
-    },
-    {
-      "source": "Google News",
-      "title": "Stock Market: This Smallcap Stock Hits 52-Week High After Strong Results. Do You Own? - NDTV",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZloybGZ4NWJ0aTZrZFNzQWhSaUVOUnZNWGdia0R3c1NZOWptTHdNN3pHM3JSejhJZmVId1R4VjI2TF9aS1NHZDdSS2Zac3RHVlQ1ZDJSRTl6aTF5Z3VXTUx5SVQ1V191akxQS2pXMjRiOUNrVGdpeG1mVGZpNGJWZzV0bzRUTWgyNHJZZWg3TUtxa3RtbHBWUHU1SW5YUFhCRkw1VkFVNU1wTjl4NmJ6WjAySzdwTDYxSzJTb2xLVEVRX1Ey0gHMAUFVX3lxTFBuamZqTldvLTd1cWNROGMyeU1xbkprbG5HenA3RVhVY0FjYUFuZDV1TlJDendmRjUyT19yT28yaWstd0JRX1lJWlpWdDdwa1JhTlNWMDFlXzZJMHFjQWhHRnFDeENJZjVBbzN0QU05dlpYRDF4bERWOFZiSmVjd1E4am9MblRNVWhKSEdpV25xTDVWVEpET1cxLW95QmVtWFMwSEQ2RThzaWI3cUZvbm4zcFEzd1ZrUnhzWEdocmJreDF3WlRycWxfdGtXeQ?oc=5",
-      "published": "2026-12-04T03:55:38+00:00",
-      "summary": "Stock Market: This Smallcap Stock Hits 52-Week High After Strong Results. Do You Own? NDTV",
-      "tags": [
-        "Results"
-      ]
-    },
-    {
-      "source": "BusinessLine",
-      "title": "Stocks fall as Bitcoin rout spurs flight from risk: Markets wrap",
-      "link": "https://www.thehindubusinessline.com/markets/stocks-fall-as-bitcoin-rout-spurs-flight-from-risk-markets-wrap/article71775753.ece",
-      "published": "2026-12-04T03:45:42+00:00",
-      "summary": "S&P 500 futures fell 1.1%, while Nasdaq 100 contracts were down 1.2%; Bitcoin sank 13% as concerns grew over the impact of artificial intelligence on the future security of cryptoassets",
-      "tags": [
-        "Other"
-      ]
-    },
-    {
-      "source": "BusinessLine",
-      "title": "Sensex, Nifty slip for 3rd day as banks drag ahead of RBI verdict",
-      "link": "https://www.thehindubusinessline.com/markets/sensex-nifty-slip-for-third-day-as-banks-drag-ahead-of-rbi-verdict/article71772949.ece",
-      "published": "2026-12-04T03:41:11+00:00",
-      "summary": "Sensex closes at 83,367.37, down 263.32 points or 0.31%, while the Nifty50 ended at 25,648.50, down 21.50 points or 0.08%",
-      "tags": [
-        "RBI & rates",
-        "Banks",
-        "Index"
-      ]
-    },
-    {
-      "source": "Google News",
-      "title": "Gift Nifty Signals Positive Start for Indian Markets; RBI Policy Decision in Focus - HDFC Sky",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbWtNTkJ5RGd1SXRxemx1RkxhZTliUEhqZkJlLXA0WVBLck0weDlkV0VXN1Vfc0l4dkd4V0pKaHkzOHZsS2ZHTVpTWTN6Sk9PUjBZRzVxU2tIS2VYbFhsTGI4bXNibTQ3cEt2SkFaYzUxTHhsejdLNWotTnY0QVhXX2JvNXY4am1tcEhRZmhoS2RXY2pFbVVZYWVOTUc1dXVOVUNfQ05GanJMNzA0QWRReU9IZzhXU2N6MHBHOG5iUQ?oc=5",
-      "published": "2026-12-04T03:34:53+00:00",
-      "summary": "Gift Nifty Signals Positive Start for Indian Markets; RBI Policy Decision in Focus HDFC Sky",
-      "tags": [
-        "RBI & rates",
-        "Banks",
-        "Index"
-      ]
-    },
-    {
-      "source": "Google News",
-      "title": "Nifty Outlook: CLSA chartist maintains 31,700 long-term target despite near-term hurdles - CNBC TV18",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdVJ4OWVEYWppUUpjWTl4NElRay1QUnNzU1luU2dYQldaQ1owdGVmazBYT0x2UXpiQU8tUldjUFdKNlJuTGMyenV6MTJBSG1HUjQwaDNyempZRnAyT2d3RjU2OUdaMTQ4TDRTS0h0OHRPUUlTVnAzNmhXWUFXVkEtRXAxdXU4bjFpb0RxWXJwSjYtV0JyU0VWejN4RDh5ZHFXbkwtRXhLZ3FKX2I4eUdNWUc4MXh2TFp4Vk1KSzdvb0l0MXlqWTItczROVG11QlHSAdQBQVVfeXFMTktwZTYxSFppbng5azJzQW1ncFlPaTVLR1d5LUZxbXdZYVR3aEk0QXZkSWs1ejc0NFEtNlZ2LWFXd2Q1UVVGdzJNbFZMXzFHZktLc2RxOHVXNWFSQWxxSGlpTHlKOGxsT3NDUk1Udi1PbmZyY1ROdzN2Q05RaGdiVXV2ZGt1YTBHMGNHYkVDZjVmZVFCcVRyS2FpMEo0QVJJYTEtMjBSSEEtNHBUSUEzWkljVkZ3TmZnTDdMQjVoQ0xsSnEtbk9tRlpvdnV0RDNoZWJ0b2I?oc=5",
-      "published": "2026-12-04T03:34:19+00:00",
-      "summary": "Nifty Outlook: CLSA chartist maintains 31,700 long-term target despite near-term hurdles CNBC TV18",
-      "tags": [
-        "Index"
-      ]
-    },
-    {
-      "source": "Livemint",
-      "title": "RBI MPC meeting: 25 bps or 50 bps — Market mixed over rate hike bets; expects these segments and stocks to act positive",
-      "link": "https://www.livemint.com/market/stock-market-news/rbi-mpc-meeting-25-bps-or-50-bps-market-mixed-over-rate-hike-bets-expects-these-segments-and-stocks-to-act-positive-11796352393068.html",
-      "published": "2026-12-04T03:23:19+00:00",
-      "summary": "RBI MPC meeting: Market is expecting a rate hike announcement during Governor Sanjay Malhotra's speech on Friday",
-      "tags": [
-        "RBI & rates"
-      ]
-    },
-    {
-      "source": "Google News",
-      "title": "RBI policy today: Will another rate hike derail stock market recovery? - Fortune India",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQy1ycEY3WGpZQXEzOE9iYmV0NzBtdzJXQS01QkJadFdNWHhiNUtoTXlLb0dHbUk4ZU9tdm9Hblk3Q3hsakItY3BjZ3VOekY0a3VpaU9kRE9mSUwwaFd0VGN2Q2tkcmE3SUtic1J1UzVxaFUzN1ZNVnpSV2lxZVZMdDNJY0dXWlFsUXdjTHQwQ1JSbkd5MDFoTURZY3h2a3BaTEc3SFNBOUllVHVMODFCTVF30gG_AUFVX3lxTE1YT0F1eFY1S2tqWmpiV21KMnU5VHctaHY5RFo5S2pIWk5UWlJTWlk5QWxSV1JCTktqTVRhcU0tb0FoaWg0bzZLQUdXbXhGSnlBYW1sdUhreEhJTnFRS2xOb2tjMlZOMFZGR21mODY1MVB6eEVRQ2wwZTVGT3ljdFlmbUtPRktWRmtUVmR6T2gyWDdaVXV6YmZ6MUVxNTdZZ0RQZUdFTUNaeG1MWXlEWW53QldYXzFEcDhoR2hZN2w4?oc=5",
-      "published": "2026-12-04T03:21:33+00:00",
-      "summary": "RBI policy today: Will another rate hike derail stock market recovery? Fortune India",
-      "tags": [
-        "RBI & rates"
       ]
     }
   ]
