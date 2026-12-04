@@ -133,6 +133,11 @@ function renderActions(ca) {
 
 // ---------- sections ----------
 
+const nseBlocked = (e) => /\b403\b/.test(String(e || ""));
+const NSE_BLOCKED_MSG = "NSE no longer lets automated tools read this (since 3 Dec 2026).";
+const STEP_NAMES = { fii_dii: "FII/DII cash flows", upcoming_results: "results calendar", corp_actions: "corporate actions",
+  options_NIFTY: "Nifty options", options_BANKNIFTY: "Bank Nifty options", sectors: "sector rotation" };
+
 function renderStatus(status, isLatest) {
   const s = status || {};
   const when = s.updated_at ? new Date(s.updated_at).toLocaleString("en-IN", { dateStyle: "medium", timeStyle: "short", timeZone: "Asia/Kolkata" }) : "unknown";
@@ -143,11 +148,14 @@ function renderStatus(status, isLatest) {
     : ageH < 84 ? `<span class="badge good">latest session</span>`
     : `<span class="badge mid">${Math.round(ageH / 24)}d old</span>`;
   $("updated").innerHTML = `Updated ${esc(when)} IST ${badge}`;
-  const failed = Object.entries(s.steps || {}).filter(([, v]) => !v.ok).map(([k]) => k);
-  const sectionErr = Object.keys(s.steps?.pulse?.section_errors || {});
+  // A 403 means NSE refused the request: since 3 Dec 2026 its live-data API blocks automated access.
+  const problems = [...Object.entries(s.steps || {}).filter(([, v]) => !v.ok).map(([k, v]) => [k, v.error]),
+    ...Object.entries(s.steps?.pulse?.section_errors || {})];
+  const blocked = problems.filter(([, e]) => nseBlocked(e)).map(([k]) => STEP_NAMES[k] || k);
+  const failed = problems.filter(([, e]) => !nseBlocked(e)).map(([k]) => STEP_NAMES[k] || k);
   const msgs = [];
+  if (blocked.length) msgs.push(`NSE no longer lets automated tools read its live data (since 3 Dec 2026), so these are unavailable: <b>${blocked.map(esc).join(", ")}</b>. Everything else updated normally.`);
   if (failed.length) msgs.push(`Some sources failed on this run: <b>${failed.map(esc).join(", ")}</b>. Those sections may be empty.`);
-  if (sectionErr.length) msgs.push(`Partial data in pulse: ${sectionErr.map(esc).join(", ")}.`);
   $("alerts").innerHTML = msgs.map((m) => `<div class="alert">${m}</div>`).join("");
 }
 
@@ -177,7 +185,7 @@ function renderSnapshot(pulse, levels) {
 function renderFlows(pulse, history) {
   const f = pulse?.fii_dii;
   if (!f || f.error) {
-    $("fii-cards").innerHTML = `<h3>FII / DII</h3>${empty(f?.error ? "Unavailable: " + f.error : undefined)}`;
+    $("fii-cards").innerHTML = `<h3>FII / DII</h3>${empty(f?.error ? (nseBlocked(f.error) ? NSE_BLOCKED_MSG + " Daily F&O positioning below still updates." : "Unavailable: " + f.error) : undefined)}`;
   } else {
     const latest = Object.fromEntries(f.latest.map((x) => [x.category, x]));
     const block = (c) => `<div><span>${c} net · ${esc(latest[c]?.date || "")}</span><b>${signed(latest[c]?.net_cr, 0, "")}</b>
@@ -214,7 +222,7 @@ function renderFlows(pulse, history) {
     `<p class="small muted">${esc(ban.header)}</p><p>${ban.symbols.length ? ban.symbols.map(esc).join(", ") : "No stocks in ban today."}</p>
      <p class="small muted">Stocks in ban can't take new F&amp;O positions — open interest crossed 95% of the limit.</p>`;
   const ev = pulse?.upcoming_results;
-  $("events").innerHTML = !Array.isArray(ev) ? empty(ev?.error ? "Unavailable: " + ev.error : undefined) :
+  $("events").innerHTML = !Array.isArray(ev) ? empty(ev?.error ? (nseBlocked(ev.error) ? NSE_BLOCKED_MSG : "Unavailable: " + ev.error) : undefined) :
     table(ev.slice(0, 40), [{ h: "Date", k: "date" }, { h: "Symbol", k: "symbol" }, { h: "Purpose", f: (r) => `<span class="muted">${esc(r.purpose)}</span>` }]);
 }
 
@@ -477,7 +485,7 @@ function renderOptions(list) {
       <p class="small" style="margin:4px 0"><span class="up">Put walls (support):</span> ${walls(o.support_put_oi, "pe_oi")}</p>
       <p class="small muted" style="margin:8px 0 0">${esc(o.pcr_bias)} · data ${esc(o.data_timestamp)}</p></div>`;
   });
-  $("oc").innerHTML = cards.join("") || `<div class="card">${empty("Option chain unavailable for this day (NSE may block cloud servers).")}</div>`;
+  $("oc").innerHTML = cards.join("") || `<div class="card">${empty("Option chain unavailable for this day.")}</div>`;
 }
 
 function renderSwing(s) {

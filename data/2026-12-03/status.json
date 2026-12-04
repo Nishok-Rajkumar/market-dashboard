@@ -17,12 +17,12 @@
       "ok": true
     },
     "options_NIFTY": {
-      "ok": false,
-      "error": "error: NSE request failed for option-chain-contract-info?symbol=NIFTY: HTTP Error 403: Forbidden"
+      "ok": true,
+      "note": "backfilled from NSE F&O bhavcopy"
     },
     "options_BANKNIFTY": {
-      "ok": false,
-      "error": "error: NSE request failed for option-chain-contract-info?symbol=BANKNIFTY: HTTP Error 403: Forbidden"
+      "ok": true,
+      "note": "backfilled from NSE F&O bhavcopy"
     },
     "swing": {
       "ok": true

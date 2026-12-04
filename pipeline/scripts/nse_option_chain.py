@@ -4,81 +4,87 @@
 # ///
 """NSE Option Chain Analyzer.
 
-Fetches the live/last NSE option chain for an index (NIFTY, BANKNIFTY, FINNIFTY,
-MIDCPNIFTY, NIFTYNXT50) or an F&O stock and reports:
+Reads the end-of-day option chain for an index (NIFTY, BANKNIFTY, FINNIFTY, MIDCPNIFTY,
+NIFTYNXT50) or an F&O stock from NSE's F&O bhavcopy and reports:
 
   * PCR (OI) - whole chain and +/-10 strikes around ATM; PCR of change in OI
   * Max pain (strike where option writers' total payout is lowest)
   * Highest call OI strikes (resistance) and put OI strikes (support)
   * Largest fresh OI additions / unwinding today
-  * ATM IV, ATM straddle premium -> expected move to expiry, IV skew (OTM put vs OTM call)
+  * ATM straddle premium -> expected move to expiry (the bhavcopy has no IV, so IV fields are 0 / null)
 
 Usage:
   uv run scripts/nse_option_chain.py NIFTY
   uv run scripts/nse_option_chain.py BANKNIFTY --expiry 25-Nov-2026
-  uv run scripts/nse_option_chain.py RELIANCE
+  uv run scripts/nse_option_chain.py NIFTY --date 2026-12-03
 """
 
 from __future__ import annotations
 
 import argparse
+import csv
+import io
 import json
 import sys
-import time
 import urllib.error
-import urllib.parse
 import urllib.request
-from datetime import datetime
+import zipfile
+from datetime import date, datetime, timedelta
 from pathlib import Path
 
 import pandas as pd
 
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/130.0 Safari/537.36")
-API = "https://www.nseindia.com/api/"
-INDICES = {"NIFTY", "BANKNIFTY", "FINNIFTY", "MIDCPNIFTY", "NIFTYNXT50"}
+# NSE's live option-chain API blocks automated requests since 3 Dec 2026; the end-of-day F&O bhavcopy in the
+# public archive has the same open interest, change in OI and last prices for every strike.
+FO_URL = "https://nsearchives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_{d:%Y%m%d}_F_0000.csv.zip"
 
 
-def nse_json(path: str) -> dict:
-    req = urllib.request.Request(API + path, headers={
-        "User-Agent": UA, "Referer": "https://www.nseindia.com/option-chain", "Accept": "application/json"})
-    for attempt in range(3):
-        try:
-            with urllib.request.urlopen(req, timeout=30) as resp:
-                return json.loads(resp.read())
-        except (urllib.error.URLError, json.JSONDecodeError, TimeoutError) as exc:
-            if attempt == 2:
-                raise SystemExit(f"error: NSE request failed for {path}: {exc}")
-            time.sleep(1.5)
-    return {}
+def fo_bhavcopy(on: date | None) -> list[dict]:
+    """Rows of the latest F&O bhavcopy published on or before `on` (default today)."""
+    d = on or date.today()
+    for _ in range(10):
+        if d.weekday() < 5:
+            req = urllib.request.Request(FO_URL.format(d=d), headers={"User-Agent": UA, "Referer": "https://www.nseindia.com/"})
+            try:
+                with urllib.request.urlopen(req, timeout=60) as resp:
+                    z = zipfile.ZipFile(io.BytesIO(resp.read()))
+                return list(csv.DictReader(io.TextIOWrapper(z.open(z.namelist()[0]), encoding="utf-8")))
+            except urllib.error.HTTPError as exc:
+                if exc.code != 404:  # 404 = holiday or not published yet
+                    raise SystemExit(f"error: F&O bhavcopy for {d} failed: {exc}")
+        d -= timedelta(days=1)
+    raise SystemExit("error: no F&O bhavcopy in the last 10 days")
 
 
-def load_chain(symbol: str, expiry: str | None) -> tuple[pd.DataFrame, float, str, str, list[str]]:
-    q = urllib.parse.quote(symbol)
-    info = nse_json(f"option-chain-contract-info?symbol={q}")
-    expiries = info.get("expiryDates", [])
-    if not expiries:
-        raise SystemExit(f"error: no F&O expiries found for {symbol} (is it in the F&O segment?)")
-    expiry = expiry or expiries[0]
-    kind = "Indices" if symbol in INDICES else "Equity"
-    data = nse_json(f"option-chain-v3?type={kind}&symbol={q}&expiry={urllib.parse.quote(expiry)}")
-    rec = data.get("records", {})
-    rows = []
-    for d in rec.get("data", []):
-        ce, pe = d.get("CE") or {}, d.get("PE") or {}
-        rows.append({
-            "strike": float(d["strikePrice"]),
-            "ce_oi": ce.get("openInterest", 0) or 0, "ce_chg_oi": ce.get("changeinOpenInterest", 0) or 0,
-            "ce_ltp": ce.get("lastPrice", 0) or 0, "ce_iv": ce.get("impliedVolatility", 0) or 0,
-            "ce_vol": ce.get("totalTradedVolume", 0) or 0,
-            "pe_oi": pe.get("openInterest", 0) or 0, "pe_chg_oi": pe.get("changeinOpenInterest", 0) or 0,
-            "pe_ltp": pe.get("lastPrice", 0) or 0, "pe_iv": pe.get("impliedVolatility", 0) or 0,
-            "pe_vol": pe.get("totalTradedVolume", 0) or 0,
-        })
+def load_chain(symbol: str, expiry: str | None, on: date | None = None) -> tuple[pd.DataFrame, float, str, str, list[str]]:
+    rows = [r for r in fo_bhavcopy(on) if r["TckrSymb"] == symbol and r["FinInstrmTp"] in ("IDO", "STO")]
     if not rows:
+        raise SystemExit(f"error: no F&O options found for {symbol} (is it in the F&O segment?)")
+    trade = rows[0]["TradDt"]  # session date from inside the file, not its name
+    exps = sorted({r["XpryDt"] for r in rows})
+    exps = [e for e in exps if e > trade] or exps  # after expiry-day close, the next expiry is the live one
+    expiries = [datetime.strptime(e, "%Y-%m-%d").strftime("%d-%b-%Y") for e in exps]
+    expiry = expiry or expiries[0]
+    want = datetime.strptime(expiry, "%d-%b-%Y").strftime("%Y-%m-%d")
+    chain: dict[float, dict] = {}
+    for r in rows:
+        if r["XpryDt"] != want:
+            continue
+        lot = float(r["NewBrdLotQty"] or 1)  # the file counts shares; the old API counted contracts
+        k = "ce" if r["OptnTp"] == "CE" else "pe"
+        s = chain.setdefault(float(r["StrkPric"]), {"strike": float(r["StrkPric"]), "ce_oi": 0, "ce_chg_oi": 0, "ce_ltp": 0.0,
+                                                    "ce_iv": 0, "ce_vol": 0, "pe_oi": 0, "pe_chg_oi": 0, "pe_ltp": 0.0, "pe_iv": 0, "pe_vol": 0})
+        s[f"{k}_oi"] = round(float(r["OpnIntrst"] or 0) / lot)
+        s[f"{k}_chg_oi"] = round(float(r["ChngInOpnIntrst"] or 0) / lot)
+        s[f"{k}_ltp"] = float(r["LastPric"] or 0) or float(r["ClsPric"] or 0)
+        s[f"{k}_vol"] = round(float(r["TtlTradgVol"] or 0) / lot)
+    if not chain:
         raise SystemExit(f"error: empty option chain for {symbol} {expiry}")
-    df = pd.DataFrame(rows).groupby("strike", as_index=False).sum().sort_values("strike").reset_index(drop=True)
-    return df, float(rec.get("underlyingValue", 0)), rec.get("timestamp", ""), expiry, expiries
+    df = pd.DataFrame(chain.values()).sort_values("strike").reset_index(drop=True)
+    stamp = f"{datetime.strptime(trade, '%Y-%m-%d'):%d-%b-%Y} close (NSE F&O bhavcopy)"
+    return df, float(rows[0]["UndrlygPric"]), stamp, expiry, expiries
 
 
 def max_pain(df: pd.DataFrame) -> float:
@@ -88,8 +94,8 @@ def max_pain(df: pd.DataFrame) -> float:
     return float(strikes[int(pd.Series(pain).idxmin())])
 
 
-def analyze(symbol: str, expiry: str | None) -> dict:
-    df, spot, ts, expiry, expiries = load_chain(symbol, expiry)
+def analyze(symbol: str, expiry: str | None, on: date | None = None) -> dict:
+    df, spot, ts, expiry, expiries = load_chain(symbol, expiry, on)
     atm_idx = int((df["strike"] - spot).abs().idxmin())
     atm = df.loc[atm_idx]
     near = df.iloc[max(0, atm_idx - 10): atm_idx + 11]
@@ -173,10 +179,11 @@ def main() -> int:
     ap = argparse.ArgumentParser(description="NSE option chain analyzer.")
     ap.add_argument("symbol", help="NIFTY, BANKNIFTY, FINNIFTY, MIDCPNIFTY, NIFTYNXT50 or an F&O stock symbol")
     ap.add_argument("--expiry", help="DD-Mon-YYYY, default nearest")
+    ap.add_argument("--date", type=date.fromisoformat, help="YYYY-MM-DD session to read, default latest")
     ap.add_argument("--output-dir", default="reports/data")
     args = ap.parse_args()
 
-    r = analyze(args.symbol.upper().strip(), args.expiry)
+    r = analyze(args.symbol.upper().strip(), args.expiry, args.date)
     out = Path(args.output_dir)
     out.mkdir(parents=True, exist_ok=True)
     stem = f"nse_oc_{r['symbol']}_{r['expiry']}_{datetime.now():%Y-%m-%d}"
