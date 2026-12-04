@@ -98,6 +98,11 @@ def facts(day: Path) -> dict:
             f[f"options_{key}"] = {k: oc.get(k) for k in ("expiry", "pcr_oi_total", "max_pain", "expected_range")}
             f[f"options_{key}"]["call_wall"] = (oc.get("resistance_call_oi") or [{}])[0].get("strike")
             f[f"options_{key}"]["put_wall"] = (oc.get("support_put_oi") or [{}])[0].get("strike")
+    fpi = load(day / "fpi.json") or {}
+    if fpi.get("latest"):  # replaces NSE's FII figure, which is blocked since 3 Dec 2026
+        x = fpi["latest"]
+        f["fpi_nsdl_cr"] = {"equity_net": x["equity_net_cr"], "all_assets_net": x["all_net_cr"], "report_date": x["date"],
+                            "streak_days": fpi["streak_days"], "note": "NSDL custodian-confirmed trades up to the previous session"}
     po = load(day / "participant_oi.json") or {}
     if "clients" in po:
         fii = po["clients"]["FII"]

@@ -61,6 +61,7 @@ const GLOSSARY = {
   heatmap: ["Nifty 50 heatmap", "Each box is a Nifty 50 company, grouped by industry. Box size = company size (market value), colour = today's % change: green up, red down. Big green boxes lift the index the most."],
   fii: ["FII and DII", "FII = Foreign Institutional Investors (overseas funds). DII = Domestic Institutional Investors (Indian mutual funds, insurers like LIC). Net = buy minus sell in the cash market, in ₹ crore. When FIIs sell heavily and DIIs absorb it, the index can stay steady even as foreigners exit."],
   streak: ["Streak", "How many sessions in a row the group has been net buyers (+) or net sellers (−)."],
+  fpi: ["FPI flows (NSDL)", "Foreign portfolio investors' net buying (+) or selling (−) of Indian shares in ₹ crore, from NSDL, the depository where custodians confirm their trades. The report for a date covers trades confirmed up to the previous session, so it can differ from the same-day provisional figure NSE used to publish. 'All assets' adds debt and hybrid investments."],
   fiioi: ["FII index-futures positioning", "Of all the Nifty/Bank Nifty futures contracts FIIs hold, the share that are long (betting up). Near 50% is balanced. Below 20% means they are heavily short; such extremes are watched closely because short-covering can spark sharp rallies."],
   delivery: ["Delivery %", "The share of shares traded that were actually taken into demat accounts (held), not squared off the same day. A big jump in delivery with price up hints at genuine buying (accumulation); with price down, genuine selling."],
   ban: ["F&O ban", "When open interest in a stock's futures and options crosses 95% of the exchange limit, nobody can open new positions until it falls below 80%. Ban stocks can be volatile."],
@@ -135,7 +136,7 @@ function renderActions(ca) {
 
 const nseBlocked = (e) => /\b403\b/.test(String(e || ""));
 const NSE_BLOCKED_MSG = "NSE no longer lets automated tools read this (since 3 Dec 2026).";
-const STEP_NAMES = { fii_dii: "FII/DII cash flows", upcoming_results: "results calendar", corp_actions: "corporate actions",
+const STEP_NAMES = { fii_dii: "NSE FII/DII figures (foreign flows now from NSDL)", upcoming_results: "results calendar", corp_actions: "corporate actions",
   options_NIFTY: "Nifty options", options_BANKNIFTY: "Bank Nifty options", sectors: "sector rotation" };
 
 function renderStatus(status, isLatest) {
@@ -182,9 +183,21 @@ function renderSnapshot(pulse, levels) {
         ${signed(v.from_high, 1)} from 52-week high</p></div>`).join("");
 }
 
-function renderFlows(pulse, history) {
+function renderFlows(pulse, history, fpi) {
   const f = pulse?.fii_dii;
-  if (!f || f.error) {
+  if ((!f || f.error) && fpi?.latest) {
+    const x = fpi.latest;
+    $("fii-cards").innerHTML = `<h3>Foreign investors (FPI) <span class="muted small">from NSDL</span> ${info("fpi")}</h3>
+      <div class="kv">
+        <div><span>FPI equity net · report ${esc(shortDate(x.date))}</span><b>${signed(x.equity_net_cr, 0, "")}</b>
+          <span>bought ${fmt(x.equity_buy_cr)} · sold ${fmt(x.equity_sell_cr)}</span></div>
+        <div><span>All assets net (equity, debt, hybrid)</span><b>${signed(x.all_net_cr, 0, "")}</b>
+          <span>5d ${fmt(fpi.sum_5d_cr)} · 20d ${fmt(fpi.sum_20d_cr)} · streak ${fpi.streak_days > 0 ? "+" : ""}${fpi.streak_days}d</span></div>
+      </div>
+      <p class="small muted">NSE's FII/DII figures stopped on 3 Dec 2026 (NSE blocks automated access). NSDL reports trades
+      confirmed up to the previous session, so it can differ from NSE's same-day figure. No DII figure is available.
+      History: ${fpi.days_available} day${fpi.days_available === 1 ? "" : "s"}.</p>`;
+  } else if (!f || f.error) {
     $("fii-cards").innerHTML = `<h3>FII / DII</h3>${empty(f?.error ? (nseBlocked(f.error) ? NSE_BLOCKED_MSG + " Daily F&O positioning below still updates." : "Unavailable: " + f.error) : undefined)}`;
   } else {
     const latest = Object.fromEntries(f.latest.map((x) => [x.category, x]));
@@ -195,13 +208,15 @@ function renderFlows(pulse, history) {
   }
   renderCalendar(history);
   const h = (history || []).slice(-120);
-  const dates = [...new Set(h.map((r) => r.date))].slice(-60);
+  const fh = fpi?.history || [];
+  const dates = [...new Set([...h.map((r) => r.date), ...fh.map((r) => r.date)])].sort().slice(-60);
   const series = (cat) => dates.map((d) => h.find((r) => r.date === d && r.category === cat)?.net_cr ?? null);
+  const sets = [{ label: "FII (NSE)", data: series("FII"), backgroundColor: css("--down") },
+    { label: "DII (NSE)", data: series("DII"), backgroundColor: css("--accent") }];
+  if (fh.length) sets.push({ label: "FPI equity (NSDL)", data: dates.map((d) => fh.find((r) => r.date === d)?.equity_net_cr ?? null), backgroundColor: css("--warn") });
   chart("fii-chart", {
     type: "bar",
-    data: { labels: dates.map((d) => d.slice(5)), datasets: [
-      { label: "FII", data: series("FII"), backgroundColor: css("--down") },
-      { label: "DII", data: series("DII"), backgroundColor: css("--accent") }] },
+    data: { labels: dates.map((d) => d.slice(5)), datasets: sets },
     options: { maintainAspectRatio: false, plugins: { legend: { position: "bottom" } }, scales: { y: { ticks: { callback: (v) => fmt(v) } } } },
   });
 
@@ -413,6 +428,7 @@ function renderChanges(cur, prev, prevDay) {
   if (vC && vP) add(arrow(vC.last - vP.last), `India VIX ${fmt(vP.last, 2)} → <b>${fmt(vC.last, 2)}</b>`);
   const fC = cur.pulse?.fii_dii?.FII;
   if (fC) add(fC.streak_days > 0 ? "▲" : "▼", `FIIs: ${Math.abs(fC.streak_days)}-session ${fC.streak_days > 0 ? "buying" : "selling"} streak`);
+  else if (cur.fpi?.latest) add(cur.fpi.latest.equity_net_cr >= 0 ? "▲" : "▼", `Foreign investors (NSDL): ${signed(cur.fpi.latest.equity_net_cr, 0, "")} Cr in equity`);
   const oC = cur.ocN, oP = prev.ocN;
   if (oC && oP) add(arrow(oC.pcr_oi_total - oP.pcr_oi_total), `Nifty PCR ${fmt(oP.pcr_oi_total, 2)} → <b>${fmt(oC.pcr_oi_total, 2)}</b>, max pain ${fmt(oP.max_pain)} → <b>${fmt(oC.max_pain)}</b>`);
   const sP = Object.fromEntries((prev.sectors?.sectors || []).map((x) => [x.sector, x.quadrant]));
@@ -608,19 +624,19 @@ let days = [], current = {};
 async function loadDay(day) {
   const p = (f) => get(`${day}/${f}`);
   const prevDay = days[days.indexOf(day) + 1];  // days are newest first
-  const [status, summary, pulse, levels, breadth, sectors, ocN, ocB, swing, news, fii, poi, heat, ca, prev] = await Promise.all([
+  const [status, summary, pulse, levels, breadth, sectors, ocN, ocB, swing, news, fii, poi, heat, ca, fpi, prev] = await Promise.all([
     p("status.json"), p("summary.json"), p("pulse.json"), p("levels.json"), p("breadth.json"), p("sectors.json"),
     p("oc_NIFTY.json"), p("oc_BANKNIFTY.json"), p("swing.json"), p("news.json"), get("fii_dii_history.json"),
-    p("participant_oi.json"), p("heatmap.json"), p("corp_actions.json"), prevDay ? loadCompare(prevDay) : Promise.resolve({})]);
+    p("participant_oi.json"), p("heatmap.json"), p("corp_actions.json"), p("fpi.json"), prevDay ? loadCompare(prevDay) : Promise.resolve({})]);
   current = { sectors, ca };
   setFlags(ca);  // before the tables, so symbols get their ⚑
   renderStatus(status, day === days[0]);  // days are newest first
   renderSummary(summary);
-  renderChanges({ levels, breadth, pulse, ocN, sectors, swing, ca, day }, prev, prevDay);
+  renderChanges({ levels, breadth, pulse, ocN, sectors, swing, ca, fpi, day }, prev, prevDay);
   renderActions(ca);
   renderSnapshot(pulse, levels);
   renderHeatmap(heat);
-  renderFlows(pulse, fii);
+  renderFlows(pulse, fii, fpi);
   renderPOI(poi);
   renderBreadth(breadth);
   renderSectors(sectors);

@@ -27,6 +27,7 @@ SOURCES = {
     "NSE archives: F&O ban list": "https://archives.nseindia.com/content/fo/fo_secban.csv",
     "NSE archives: bhavcopy (delivery, movers)": f"https://archives.nseindia.com/products/content/sec_bhavdata_full_{d:%d%m%Y}.csv",
     "NSE archives: F&O bhavcopy (options)": f"https://nsearchives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_{d:%Y%m%d}_F_0000.csv.zip",
+    "NSDL: daily FPI flows": "https://www.fpi.nsdl.co.in/web/Reports/Latest.aspx",
     "NSE archives: participant OI (F&O positioning)": f"https://archives.nseindia.com/content/nsccl/fao_participant_oi_{d:%d%m%Y}.csv",
     # NSE's live API has blocked automated requests since 3 Dec 2026; kept here to notice if that changes.
     "NSE API: FII/DII (blocked since 3 Dec)": "https://www.nseindia.com/api/fiidiiTradeReact",

@@ -166,7 +166,7 @@ def main() -> int:
     ap.add_argument("--mode", choices=["full", "news", "morning", "weekend"], default="full")
     ap.add_argument("--force", action="store_true", help="allow a full run during market hours")
     ap.add_argument("--skip", nargs="*", default=[],
-                    help="steps to skip: pulse breadth sectors options swing levels participant_oi heatmap")
+                    help="steps to skip: pulse breadth sectors options swing levels participant_oi heatmap fpi")
     args = ap.parse_args()
 
     now = datetime.now(IST)
@@ -217,6 +217,7 @@ def main() -> int:
             "participant_oi": [ROOT / "pipeline" / "participant_oi.py", "--state", STATE, "--out", day / "participant_oi.json"],
             "heatmap": [ROOT / "pipeline" / "heatmap.py", "--out", day / "heatmap.json"],
             "corp_actions": [ROOT / "pipeline" / "corp_actions.py", "--out", day / "corp_actions.json"],
+            "fpi": [ROOT / "pipeline" / "fpi_nsdl.py", "--state", STATE, "--out", day / "fpi.json"],
         }
         for name, cmd in own.items():
             if name in args.skip:
