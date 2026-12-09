@@ -1,0 +1,44 @@
+{
+  "source": "NSDL (custodian-confirmed FPI trades)",
+  "latest": {
+    "date": "2026-12-09",
+    "equity_buy_cr": 19103.91,
+    "equity_sell_cr": 30501.58,
+    "equity_net_cr": -11397.67,
+    "all_net_cr": -11686.62
+  },
+  "history": [
+    {
+      "date": "2026-12-04",
+      "equity_buy_cr": 15691.23,
+      "equity_sell_cr": 15243.74,
+      "equity_net_cr": 447.49,
+      "all_net_cr": -969.95
+    },
+    {
+      "date": "2026-12-07",
+      "equity_buy_cr": 13136.94,
+      "equity_sell_cr": 13231.14,
+      "equity_net_cr": -94.2,
+      "all_net_cr": 167.7
+    },
+    {
+      "date": "2026-12-08",
+      "equity_buy_cr": 15089.15,
+      "equity_sell_cr": 11947.53,
+      "equity_net_cr": 3141.62,
+      "all_net_cr": 2879.11
+    },
+    {
+      "date": "2026-12-09",
+      "equity_buy_cr": 19103.91,
+      "equity_sell_cr": 30501.58,
+      "equity_net_cr": -11397.67,
+      "all_net_cr": -11686.62
+    }
+  ],
+  "sum_5d_cr": -7902.76,
+  "sum_20d_cr": -7902.76,
+  "streak_days": -1,
+  "days_available": 4
+}

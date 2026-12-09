@@ -1,0 +1,466 @@
+{
+  "generated_at": "2026-12-09T20:15:14",
+  "days_ahead": 7,
+  "snapshot": [
+    {
+      "name": "Nifty 50",
+      "last": 25963.35,
+      "date": "2026-12-09",
+      "chg_1d_pct": 0.11,
+      "chg_5d_pct": 1.14
+    },
+    {
+      "name": "Bank Nifty",
+      "last": 64295.95,
+      "date": "2026-12-09",
+      "chg_1d_pct": 0.22,
+      "chg_5d_pct": 0.8
+    },
+    {
+      "name": "India VIX",
+      "last": 14.43,
+      "date": "2026-12-09",
+      "chg_1d_pct": 0.02,
+      "chg_5d_pct": -10.36
+    },
+    {
+      "name": "Nifty 500",
+      "last": 24307.75,
+      "date": "2026-12-09",
+      "chg_1d_pct": 0.08,
+      "chg_5d_pct": 1.05
+    },
+    {
+      "name": "USD-INR",
+      "last": 92.43,
+      "date": "2026-12-09",
+      "chg_1d_pct": -0.32,
+      "chg_5d_pct": -0.11
+    },
+    {
+      "name": "Gold ($)",
+      "last": 3813.8,
+      "date": "2026-12-09",
+      "chg_1d_pct": 0.44,
+      "chg_5d_pct": 3.65
+    },
+    {
+      "name": "S&P 500 fut",
+      "last": 7258.5,
+      "date": "2026-12-09",
+      "chg_1d_pct": -0.04,
+      "chg_5d_pct": -2.11
+    },
+    {
+      "name": "Nasdaq 100 fut",
+      "last": 26760.0,
+      "date": "2026-12-09",
+      "chg_1d_pct": 0.18,
+      "chg_5d_pct": -2.39
+    },
+    {
+      "name": "Nikkei 225",
+      "last": 59354.99,
+      "date": "2026-12-09",
+      "chg_1d_pct": -1.1,
+      "chg_5d_pct": -2.11
+    },
+    {
+      "name": "Hang Seng",
+      "last": 22443.29,
+      "date": "2026-12-09",
+      "chg_1d_pct": -0.49,
+      "chg_5d_pct": -0.97
+    }
+  ],
+  "fii_dii": {
+    "latest": [
+      {
+        "date": "2026-12-09",
+        "category": "DII",
+        "buy_cr": 14969.54,
+        "sell_cr": 15623.98,
+        "net_cr": -654.44
+      },
+      {
+        "date": "2026-12-09",
+        "category": "FII",
+        "buy_cr": 21051.96,
+        "sell_cr": 17639.73,
+        "net_cr": 3412.23
+      }
+    ],
+    "history_days": 28,
+    "FII": {
+      "sum_5d_cr": -5302.43,
+      "sum_20d_cr": 85226.1,
+      "days_available": 28,
+      "streak_days": 1
+    },
+    "DII": {
+      "sum_5d_cr": 20580.78,
+      "sum_20d_cr": -12401.43,
+      "days_available": 28,
+      "streak_days": -1
+    }
+  },
+  "fo_ban": {
+    "header": "Securities in Ban For Trade Date 10-DEC-2026:",
+    "symbols": [
+      "AMBUJACEM",
+      "APLAPOLLO",
+      "KAYNES",
+      "MANAPPURAM"
+    ]
+  },
+  "delivery": {
+    "bhavcopy_date": "2026-12-09",
+    "sessions_used": 11,
+    "accumulation": [
+      {
+        "symbol": "NCC",
+        "industry": "Construction",
+        "close": 124.21,
+        "chg_pct": 0.25,
+        "deliv_pct": 75.1,
+        "deliv_x_avg10": 5.83,
+        "turnover_cr": 77.7
+      },
+      {
+        "symbol": "AJANTPHARM",
+        "industry": "Healthcare",
+        "close": 3265.4,
+        "chg_pct": 0.1,
+        "deliv_pct": 66.9,
+        "deliv_x_avg10": 2.97,
+        "turnover_cr": 62.7
+      },
+      {
+        "symbol": "ANURAS",
+        "industry": "Chemicals",
+        "close": 1417.5,
+        "chg_pct": 0.28,
+        "deliv_pct": 63.8,
+        "deliv_x_avg10": 2.17,
+        "turnover_cr": 109.1
+      },
+      {
+        "symbol": "RAINBOW",
+        "industry": "Healthcare",
+        "close": 1342.3,
+        "chg_pct": 0.38,
+        "deliv_pct": 86.2,
+        "deliv_x_avg10": 2.13,
+        "turnover_cr": 25.0
+      },
+      {
+        "symbol": "TRITURBINE",
+        "industry": "Capital Goods",
+        "close": 454.55,
+        "chg_pct": 0.13,
+        "deliv_pct": 70.8,
+        "deliv_x_avg10": 2.12,
+        "turnover_cr": 46.7
+      },
+      {
+        "symbol": "HCLTECH",
+        "industry": "Information Technology",
+        "close": 1604.6,
+        "chg_pct": 3.19,
+        "deliv_pct": 54.4,
+        "deliv_x_avg10": 2.08,
+        "turnover_cr": 1220.7
+      }
+    ],
+    "distribution": [
+      {
+        "symbol": "BERGEPAINT",
+        "industry": "Consumer Durables",
+        "close": 445.5,
+        "chg_pct": -2.42,
+        "deliv_pct": 87.5,
+        "deliv_x_avg10": 9.45,
+        "turnover_cr": 151.7
+      },
+      {
+        "symbol": "ATUL",
+        "industry": "Chemicals",
+        "close": 5020.5,
+        "chg_pct": -1.66,
+        "deliv_pct": 87.5,
+        "deliv_x_avg10": 6.74,
+        "turnover_cr": 64.6
+      },
+      {
+        "symbol": "RHIM",
+        "industry": "Capital Goods",
+        "close": 344.9,
+        "chg_pct": -1.85,
+        "deliv_pct": 74.4,
+        "deliv_x_avg10": 3.09,
+        "turnover_cr": 22.6
+      },
+      {
+        "symbol": "UBL",
+        "industry": "Fast Moving Consumer Goods",
+        "close": 1273.5,
+        "chg_pct": -0.36,
+        "deliv_pct": 67.4,
+        "deliv_x_avg10": 2.82,
+        "turnover_cr": 30.4
+      },
+      {
+        "symbol": "ADANIENSOL",
+        "industry": "Power",
+        "close": 1290.0,
+        "chg_pct": -4.03,
+        "deliv_pct": 67.3,
+        "deliv_x_avg10": 2.71,
+        "turnover_cr": 777.8
+      },
+      {
+        "symbol": "POONAWALLA",
+        "industry": "Financial Services",
+        "close": 497.45,
+        "chg_pct": -1.49,
+        "deliv_pct": 70.7,
+        "deliv_x_avg10": 2.64,
+        "turnover_cr": 136.5
+      },
+      {
+        "symbol": "PATANJALI",
+        "industry": "Fast Moving Consumer Goods",
+        "close": 397.1,
+        "chg_pct": -0.51,
+        "deliv_pct": 62.5,
+        "deliv_x_avg10": 2.3,
+        "turnover_cr": 142.3
+      },
+      {
+        "symbol": "SBICARD",
+        "industry": "Financial Services",
+        "close": 570.0,
+        "chg_pct": -0.51,
+        "deliv_pct": 71.2,
+        "deliv_x_avg10": 2.24,
+        "turnover_cr": 102.9
+      },
+      {
+        "symbol": "IRB",
+        "industry": "Construction",
+        "close": 16.48,
+        "chg_pct": -1.55,
+        "deliv_pct": 61.9,
+        "deliv_x_avg10": 2.07,
+        "turnover_cr": 15.9
+      },
+      {
+        "symbol": "NSLNISP",
+        "industry": "Metals & Mining",
+        "close": 36.94,
+        "chg_pct": -0.83,
+        "deliv_pct": 63.7,
+        "deliv_x_avg10": 2.03,
+        "turnover_cr": 10.5
+      }
+    ],
+    "top_gainers": [
+      {
+        "symbol": "SAMMAANCAP",
+        "industry": "Financial Services",
+        "close": 129.42,
+        "chg_pct": 8.66,
+        "deliv_pct": 12.0,
+        "deliv_x_avg10": 4.75,
+        "turnover_cr": 1133.5
+      },
+      {
+        "symbol": "OLAELEC",
+        "industry": "Automobile and Auto Components",
+        "close": 33.97,
+        "chg_pct": 8.18,
+        "deliv_pct": 17.2,
+        "deliv_x_avg10": 2.48,
+        "turnover_cr": 1190.5
+      },
+      {
+        "symbol": "NAUKRI",
+        "industry": "Consumer Services",
+        "close": 1300.0,
+        "chg_pct": 6.78,
+        "deliv_pct": 36.5,
+        "deliv_x_avg10": 2.43,
+        "turnover_cr": 508.9
+      },
+      {
+        "symbol": "PWL",
+        "industry": "Consumer Services",
+        "close": 147.16,
+        "chg_pct": 6.7,
+        "deliv_pct": 15.6,
+        "deliv_x_avg10": 4.25,
+        "turnover_cr": 877.3
+      },
+      {
+        "symbol": "TATAELXSI",
+        "industry": "Information Technology",
+        "close": 4180.0,
+        "chg_pct": 6.44,
+        "deliv_pct": 17.1,
+        "deliv_x_avg10": 2.86,
+        "turnover_cr": 831.6
+      },
+      {
+        "symbol": "ZENTEC",
+        "industry": "Capital Goods",
+        "close": 2016.6,
+        "chg_pct": 6.35,
+        "deliv_pct": 12.4,
+        "deliv_x_avg10": 4.02,
+        "turnover_cr": 1494.4
+      },
+      {
+        "symbol": "ETERNAL",
+        "industry": "Consumer Services",
+        "close": 402.35,
+        "chg_pct": 6.05,
+        "deliv_pct": 40.5,
+        "deliv_x_avg10": 2.84,
+        "turnover_cr": 3036.2
+      },
+      {
+        "symbol": "CUPID",
+        "industry": "Fast Moving Consumer Goods",
+        "close": 469.5,
+        "chg_pct": 5.86,
+        "deliv_pct": 29.4,
+        "deliv_x_avg10": 1.57,
+        "turnover_cr": 1298.9
+      },
+      {
+        "symbol": "KPITTECH",
+        "industry": "Information Technology",
+        "close": 588.0,
+        "chg_pct": 5.8,
+        "deliv_pct": 20.9,
+        "deliv_x_avg10": 4.79,
+        "turnover_cr": 585.1
+      },
+      {
+        "symbol": "MAHABANK",
+        "industry": "Financial Services",
+        "close": 105.7,
+        "chg_pct": 5.57,
+        "deliv_pct": 25.5,
+        "deliv_x_avg10": 1.64,
+        "turnover_cr": 648.7
+      }
+    ],
+    "top_losers": [
+      {
+        "symbol": "DIXON",
+        "industry": "Consumer Durables",
+        "close": 12895.0,
+        "chg_pct": -5.64,
+        "deliv_pct": 38.7,
+        "deliv_x_avg10": 2.52,
+        "turnover_cr": 1056.0
+      },
+      {
+        "symbol": "PTCIL",
+        "industry": "Capital Goods",
+        "close": 23725.0,
+        "chg_pct": -4.39,
+        "deliv_pct": 45.1,
+        "deliv_x_avg10": 1.58,
+        "turnover_cr": 129.8
+      },
+      {
+        "symbol": "PFOCUS",
+        "industry": "Media Entertainment & Publication",
+        "close": 235.07,
+        "chg_pct": -4.37,
+        "deliv_pct": 10.3,
+        "deliv_x_avg10": 1.08,
+        "turnover_cr": 84.4
+      },
+      {
+        "symbol": "DATAPATTNS",
+        "industry": "Capital Goods",
+        "close": 4609.9,
+        "chg_pct": -4.2,
+        "deliv_pct": 17.0,
+        "deliv_x_avg10": 1.55,
+        "turnover_cr": 1043.8
+      },
+      {
+        "symbol": "ADANIENSOL",
+        "industry": "Power",
+        "close": 1290.0,
+        "chg_pct": -4.03,
+        "deliv_pct": 67.3,
+        "deliv_x_avg10": 2.71,
+        "turnover_cr": 777.8
+      },
+      {
+        "symbol": "BHARATFORG",
+        "industry": "Automobile and Auto Components",
+        "close": 1888.5,
+        "chg_pct": -4.0,
+        "deliv_pct": 45.9,
+        "deliv_x_avg10": 1.21,
+        "turnover_cr": 506.1
+      },
+      {
+        "symbol": "PGEL",
+        "industry": "Consumer Durables",
+        "close": 557.2,
+        "chg_pct": -3.68,
+        "deliv_pct": 36.1,
+        "deliv_x_avg10": 1.12,
+        "turnover_cr": 67.5
+      },
+      {
+        "symbol": "VAML",
+        "industry": "Metals & Mining",
+        "close": 388.0,
+        "chg_pct": -3.57,
+        "deliv_pct": 60.7,
+        "deliv_x_avg10": 1.0,
+        "turnover_cr": 300.6
+      },
+      {
+        "symbol": "RRKABEL",
+        "industry": "Capital Goods",
+        "close": 1731.8,
+        "chg_pct": -3.44,
+        "deliv_pct": 38.2,
+        "deliv_x_avg10": 0.91,
+        "turnover_cr": 85.7
+      },
+      {
+        "symbol": "VBL",
+        "industry": "Fast Moving Consumer Goods",
+        "close": 433.0,
+        "chg_pct": -3.11,
+        "deliv_pct": 42.5,
+        "deliv_x_avg10": 0.91,
+        "turnover_cr": 235.2
+      }
+    ],
+    "advances": 229,
+    "declines": 264
+  },
+  "upcoming_results": [
+    {
+      "date": "2026-12-11",
+      "symbol": "BANKINDIA",
+      "purpose": "Fund Raising"
+    },
+    {
+      "date": "2026-12-11",
+      "symbol": "NAVINFLUOR",
+      "purpose": "Stock Split"
+    }
+  ]
+}
