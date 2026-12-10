@@ -18,10 +18,10 @@
     },
     {
       "name": "India VIX",
-      "last": 14.43,
+      "last": 14.45,
       "date": "2026-12-09",
-      "chg_1d_pct": 0.02,
-      "chg_5d_pct": -10.36
+      "chg_1d_pct": 0.14,
+      "chg_5d_pct": -10.25
     },
     {
       "name": "Nifty 500",
@@ -33,44 +33,51 @@
     {
       "name": "USD-INR",
       "last": 92.43,
+      "date": "2026-12-10",
+      "chg_1d_pct": -0.12,
+      "chg_5d_pct": -0.6
+    },
+    {
+      "name": "Brent crude ($)",
+      "last": 87.49,
       "date": "2026-12-09",
-      "chg_1d_pct": -0.32,
-      "chg_5d_pct": -0.11
+      "chg_1d_pct": -3.59,
+      "chg_5d_pct": -8.22
     },
     {
       "name": "Gold ($)",
-      "last": 3813.8,
+      "last": 3795.5,
       "date": "2026-12-09",
-      "chg_1d_pct": 0.44,
-      "chg_5d_pct": 3.65
+      "chg_1d_pct": -0.04,
+      "chg_5d_pct": 3.15
     },
     {
       "name": "S&P 500 fut",
-      "last": 7258.5,
+      "last": 7213.75,
       "date": "2026-12-09",
-      "chg_1d_pct": -0.04,
-      "chg_5d_pct": -2.11
+      "chg_1d_pct": -0.66,
+      "chg_5d_pct": -2.71
     },
     {
       "name": "Nasdaq 100 fut",
-      "last": 26760.0,
+      "last": 26531.25,
       "date": "2026-12-09",
-      "chg_1d_pct": 0.18,
-      "chg_5d_pct": -2.39
+      "chg_1d_pct": -0.68,
+      "chg_5d_pct": -3.22
     },
     {
       "name": "Nikkei 225",
-      "last": 59354.99,
-      "date": "2026-12-09",
-      "chg_1d_pct": -1.1,
-      "chg_5d_pct": -2.11
+      "last": 59636.77,
+      "date": "2026-12-10",
+      "chg_1d_pct": 0.47,
+      "chg_5d_pct": -3.2
     },
     {
       "name": "Hang Seng",
-      "last": 22443.29,
-      "date": "2026-12-09",
-      "chg_1d_pct": -0.49,
-      "chg_5d_pct": -0.97
+      "last": 22455.51,
+      "date": "2026-12-10",
+      "chg_1d_pct": 0.05,
+      "chg_5d_pct": -0.36
     }
   ],
   "fii_dii": {
@@ -462,5 +469,6 @@
       "symbol": "NAVINFLUOR",
       "purpose": "Stock Split"
     }
-  ]
+  ],
+  "snapshot_updated_at": "2026-12-10T08:30:16+05:30"
 }
