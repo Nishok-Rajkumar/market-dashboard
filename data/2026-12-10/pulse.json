@@ -31,53 +31,46 @@
       "chg_5d_pct": 0.26
     },
     {
-      "name": "USD-INR",
-      "last": 92.66,
-      "date": "2026-12-10",
-      "chg_1d_pct": 0.12,
-      "chg_5d_pct": -0.35
-    },
-    {
       "name": "Brent crude ($)",
-      "last": 90.63,
+      "last": 88.52,
       "date": "2026-12-10",
-      "chg_1d_pct": 1.04,
-      "chg_5d_pct": -2.49
+      "chg_1d_pct": -1.32,
+      "chg_5d_pct": -4.76
     },
     {
       "name": "Gold ($)",
-      "last": 3797.1,
+      "last": 3670.8,
       "date": "2026-12-10",
-      "chg_1d_pct": -0.12,
-      "chg_5d_pct": 0.69
+      "chg_1d_pct": -3.45,
+      "chg_5d_pct": -2.65
     },
     {
       "name": "S&P 500 fut",
-      "last": 7225.0,
+      "last": 7019.5,
       "date": "2026-12-10",
-      "chg_1d_pct": -0.54,
-      "chg_5d_pct": -2.57
+      "chg_1d_pct": -3.37,
+      "chg_5d_pct": -5.34
     },
     {
       "name": "Nasdaq 100 fut",
-      "last": 26759.25,
+      "last": 25775.0,
       "date": "2026-12-10",
-      "chg_1d_pct": -0.46,
-      "chg_5d_pct": -3.24
+      "chg_1d_pct": -4.13,
+      "chg_5d_pct": -6.8
     },
     {
       "name": "Nikkei 225",
-      "last": 59814.04,
-      "date": "2026-12-10",
-      "chg_1d_pct": 0.77,
-      "chg_5d_pct": -2.91
+      "last": 57888.12,
+      "date": "2026-12-11",
+      "chg_1d_pct": -3.22,
+      "chg_5d_pct": -3.43
     },
     {
       "name": "Hang Seng",
-      "last": 22424.43,
-      "date": "2026-12-10",
-      "chg_1d_pct": -0.08,
-      "chg_5d_pct": -0.5
+      "last": 22060.24,
+      "date": "2026-12-11",
+      "chg_1d_pct": -1.62,
+      "chg_5d_pct": -0.95
     }
   ],
   "fii_dii": {
@@ -475,5 +468,6 @@
       "symbol": "PFOCUS",
       "purpose": "Bonus/Other business matters"
     }
-  ]
+  ],
+  "snapshot_updated_at": "2026-12-11T08:30:13+05:30"
 }
