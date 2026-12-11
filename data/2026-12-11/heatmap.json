@@ -1,0 +1,506 @@
+{
+  "as_of": "2026-12-11",
+  "size_by": "market_cap",
+  "stocks": [
+    {
+      "symbol": "ADANIENT",
+      "name": "Adani Enterprises Ltd.",
+      "industry": "Metals & Mining",
+      "close": 2475.4,
+      "chg_pct": -1.48,
+      "turnover_cr": 706.6,
+      "mcap_cr": 335100,
+      "size": 335100.47918405273
+    },
+    {
+      "symbol": "ADANIPORTS",
+      "name": "Adani Ports and Special Economic Zone Ltd.",
+      "industry": "Services",
+      "close": 1872.6,
+      "chg_pct": -0.54,
+      "turnover_cr": 340.1,
+      "mcap_cr": 431439,
+      "size": 431439.3750665799
+    },
+    {
+      "symbol": "APOLLOHOSP",
+      "name": "Apollo Hospitals Enterprise Ltd.",
+      "industry": "Healthcare",
+      "close": 9360.0,
+      "chg_pct": 0.92,
+      "turnover_cr": 228.5,
+      "mcap_cr": 134582,
+      "size": 134582.438952
+    },
+    {
+      "symbol": "ASIANPAINT",
+      "name": "Asian Paints Ltd.",
+      "industry": "Consumer Durables",
+      "close": 2616.6,
+      "chg_pct": 1.71,
+      "turnover_cr": 187.8,
+      "mcap_cr": 250792,
+      "size": 250791.84926952558
+    },
+    {
+      "symbol": "AXISBANK",
+      "name": "Axis Bank Ltd.",
+      "industry": "Financial Services",
+      "close": 1467.5,
+      "chg_pct": 3.05,
+      "turnover_cr": 1300.4,
+      "mcap_cr": 457269,
+      "size": 457268.5866405
+    },
+    {
+      "symbol": "BSE",
+      "name": "BSE Ltd.",
+      "industry": "Financial Services",
+      "close": 4085.0,
+      "chg_pct": 1.14,
+      "turnover_cr": 1368.5,
+      "mcap_cr": 165904,
+      "size": 165903.7279545
+    },
+    {
+      "symbol": "BAJAJ-AUTO",
+      "name": "Bajaj Auto Ltd.",
+      "industry": "Automobile and Auto Components",
+      "close": 10450.0,
+      "chg_pct": 2.2,
+      "turnover_cr": 498.4,
+      "mcap_cr": 287170,
+      "size": 287170.01071
+    },
+    {
+      "symbol": "BAJFINANCE",
+      "name": "Bajaj Finance Ltd.",
+      "industry": "Financial Services",
+      "close": 1096.0,
+      "chg_pct": 2.11,
+      "turnover_cr": 648.9,
+      "mcap_cr": 694650,
+      "size": 694650.309592
+    },
+    {
+      "symbol": "BAJAJFINSV",
+      "name": "Bajaj Finserv Ltd.",
+      "industry": "Financial Services",
+      "close": 1865.0,
+      "chg_pct": 1.61,
+      "turnover_cr": 173.7,
+      "mcap_cr": 298446,
+      "size": 298445.641399
+    },
+    {
+      "symbol": "BEL",
+      "name": "Bharat Electronics Ltd.",
+      "industry": "Capital Goods",
+      "close": 421.0,
+      "chg_pct": 0.41,
+      "turnover_cr": 353.8,
+      "mcap_cr": 307742,
+      "size": 307741.6887009
+    },
+    {
+      "symbol": "BHARTIARTL",
+      "name": "Bharti Airtel Ltd.",
+      "industry": "Telecommunication",
+      "close": 2024.0,
+      "chg_pct": 1.2,
+      "turnover_cr": 820.0,
+      "mcap_cr": 1262864,
+      "size": 1262864.3322768
+    },
+    {
+      "symbol": "CIPLA",
+      "name": "Cipla Ltd.",
+      "industry": "Healthcare",
+      "close": 1496.0,
+      "chg_pct": 0.27,
+      "turnover_cr": 171.5,
+      "mcap_cr": 120861,
+      "size": 120860.6381136
+    },
+    {
+      "symbol": "COALINDIA",
+      "name": "Coal India Ltd.",
+      "industry": "Oil Gas & Consumable Fuels",
+      "close": 389.55,
+      "chg_pct": 0.95,
+      "turnover_cr": 358.6,
+      "mcap_cr": 240069,
+      "size": 240069.07445542328
+    },
+    {
+      "symbol": "DRREDDY",
+      "name": "Dr. Reddy's Laboratories Ltd.",
+      "industry": "Healthcare",
+      "close": 1367.8,
+      "chg_pct": -3.47,
+      "turnover_cr": 395.8,
+      "mcap_cr": 114032,
+      "size": 114032.43412916308
+    },
+    {
+      "symbol": "EICHERMOT",
+      "name": "Eicher Motors Ltd.",
+      "industry": "Automobile and Auto Components",
+      "close": 8301.0,
+      "chg_pct": 0.59,
+      "turnover_cr": 285.9,
+      "mcap_cr": 227902,
+      "size": 227901.9760416
+    },
+    {
+      "symbol": "ETERNAL",
+      "name": "Eternal Ltd.",
+      "industry": "Consumer Services",
+      "close": 408.0,
+      "chg_pct": 0.33,
+      "turnover_cr": 801.6,
+      "mcap_cr": 375881,
+      "size": 375881.1931944
+    },
+    {
+      "symbol": "GRASIM",
+      "name": "Grasim Industries Ltd.",
+      "industry": "Construction Materials",
+      "close": 3156.3,
+      "chg_pct": -0.47,
+      "turnover_cr": 100.0,
+      "mcap_cr": 214088,
+      "size": 214088.47464001976
+    },
+    {
+      "symbol": "HCLTECH",
+      "name": "HCL Technologies Ltd.",
+      "industry": "Information Technology",
+      "close": 1536.1,
+      "chg_pct": -1.31,
+      "turnover_cr": 370.5,
+      "mcap_cr": 415765,
+      "size": 415764.7341428776
+    },
+    {
+      "symbol": "HDFCBANK",
+      "name": "HDFC Bank Ltd.",
+      "industry": "Financial Services",
+      "close": 867.65,
+      "chg_pct": 1.6,
+      "turnover_cr": 2262.3,
+      "mcap_cr": 1339209,
+      "size": 1339209.161171182
+    },
+    {
+      "symbol": "HDFCLIFE",
+      "name": "HDFC Life Insurance Company Ltd.",
+      "industry": "Financial Services",
+      "close": 591.85,
+      "chg_pct": 1.91,
+      "turnover_cr": 117.4,
+      "mcap_cr": 128570,
+      "size": 128570.26891405188
+    },
+    {
+      "symbol": "HINDALCO",
+      "name": "Hindalco Industries Ltd.",
+      "industry": "Metals & Mining",
+      "close": 905.45,
+      "chg_pct": -0.54,
+      "turnover_cr": 337.3,
+      "mcap_cr": 200995,
+      "size": 200995.15093727206
+    },
+    {
+      "symbol": "HINDUNILVR",
+      "name": "Hindustan Unilever Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "close": 2198.8,
+      "chg_pct": -0.95,
+      "turnover_cr": 231.8,
+      "mcap_cr": 516628,
+      "size": 516628.1381611736
+    },
+    {
+      "symbol": "ICICIBANK",
+      "name": "ICICI Bank Ltd.",
+      "industry": "Financial Services",
+      "close": 1674.0,
+      "chg_pct": 0.84,
+      "turnover_cr": 1308.9,
+      "mcap_cr": 1203064,
+      "size": 1203064.389018
+    },
+    {
+      "symbol": "ITC",
+      "name": "ITC Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "close": 305.5,
+      "chg_pct": 1.46,
+      "turnover_cr": 460.1,
+      "mcap_cr": 382874,
+      "size": 382873.92026455
+    },
+    {
+      "symbol": "INFY",
+      "name": "Infosys Ltd.",
+      "industry": "Information Technology",
+      "close": 1204.0,
+      "chg_pct": -1.95,
+      "turnover_cr": 2124.4,
+      "mcap_cr": 487699,
+      "size": 487699.468214
+    },
+    {
+      "symbol": "INDIGO",
+      "name": "InterGlobe Aviation Ltd.",
+      "industry": "Services",
+      "close": 5820.0,
+      "chg_pct": 2.75,
+      "turnover_cr": 714.4,
+      "mcap_cr": 225041,
+      "size": 225040.541454
+    },
+    {
+      "symbol": "JSWSTEEL",
+      "name": "JSW Steel Ltd.",
+      "industry": "Metals & Mining",
+      "close": 1307.2,
+      "chg_pct": -0.59,
+      "turnover_cr": 163.1,
+      "mcap_cr": 319203,
+      "size": 319202.73357371066
+    },
+    {
+      "symbol": "JIOFIN",
+      "name": "Jio Financial Services Ltd.",
+      "industry": "Financial Services",
+      "close": 213.1,
+      "chg_pct": 0.21,
+      "turnover_cr": 164.2,
+      "mcap_cr": 146040,
+      "size": 146040.4521689557
+    },
+    {
+      "symbol": "KOTAKBANK",
+      "name": "Kotak Mahindra Bank Ltd.",
+      "industry": "Financial Services",
+      "close": 520.5,
+      "chg_pct": 2.06,
+      "turnover_cr": 687.2,
+      "mcap_cr": 517841,
+      "size": 517840.535439
+    },
+    {
+      "symbol": "LT",
+      "name": "Larsen & Toubro Ltd.",
+      "industry": "Construction",
+      "close": 4163.5,
+      "chg_pct": 1.23,
+      "turnover_cr": 647.2,
+      "mcap_cr": 572851,
+      "size": 572850.6290584
+    },
+    {
+      "symbol": "M&M",
+      "name": "Mahindra & Mahindra Ltd.",
+      "industry": "Automobile and Auto Components",
+      "close": 3480.0,
+      "chg_pct": 2.17,
+      "turnover_cr": 744.8,
+      "mcap_cr": 417865,
+      "size": 417865.267872
+    },
+    {
+      "symbol": "MARUTI",
+      "name": "Maruti Suzuki India Ltd.",
+      "industry": "Automobile and Auto Components",
+      "close": 13750.0,
+      "chg_pct": 0.67,
+      "turnover_cr": 467.0,
+      "mcap_cr": 432304,
+      "size": 432303.53925
+    },
+    {
+      "symbol": "MAXHEALTH",
+      "name": "Max Healthcare Institute Ltd.",
+      "industry": "Healthcare",
+      "close": 1081.9,
+      "chg_pct": 1.68,
+      "turnover_cr": 234.5,
+      "mcap_cr": 105346,
+      "size": 105346.100022081
+    },
+    {
+      "symbol": "NTPC",
+      "name": "NTPC Ltd.",
+      "industry": "Power",
+      "close": 318.2,
+      "chg_pct": 1.48,
+      "turnover_cr": 408.5,
+      "mcap_cr": 308548,
+      "size": 308547.9282206307
+    },
+    {
+      "symbol": "NESTLEIND",
+      "name": "Nestle India Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "close": 1287.7,
+      "chg_pct": 0.38,
+      "turnover_cr": 78.4,
+      "mcap_cr": 248309,
+      "size": 248309.02557080274
+    },
+    {
+      "symbol": "ONGC",
+      "name": "Oil & Natural Gas Corporation Ltd.",
+      "industry": "Oil Gas & Consumable Fuels",
+      "close": 219.29,
+      "chg_pct": -0.95,
+      "turnover_cr": 269.5,
+      "mcap_cr": 275873,
+      "size": 275872.9342621416
+    },
+    {
+      "symbol": "POWERGRID",
+      "name": "Power Grid Corporation of India Ltd.",
+      "industry": "Power",
+      "close": 265.45,
+      "chg_pct": 0.59,
+      "turnover_cr": 180.1,
+      "mcap_cr": 246885,
+      "size": 246884.53972863115
+    },
+    {
+      "symbol": "RELIANCE",
+      "name": "Reliance Industries Ltd.",
+      "industry": "Oil Gas & Consumable Fuels",
+      "close": 1284.7,
+      "chg_pct": 0.46,
+      "turnover_cr": 1741.1,
+      "mcap_cr": 1738517,
+      "size": 1738516.6933419234
+    },
+    {
+      "symbol": "SBILIFE",
+      "name": "SBI Life Insurance Company Ltd.",
+      "industry": "Financial Services",
+      "close": 1787.0,
+      "chg_pct": -0.14,
+      "turnover_cr": 74.6,
+      "mcap_cr": 179317,
+      "size": 179316.9908781
+    },
+    {
+      "symbol": "SHRIRAMFIN",
+      "name": "Shriram Finance Ltd.",
+      "industry": "Financial Services",
+      "close": 905.85,
+      "chg_pct": 0.65,
+      "turnover_cr": 585.6,
+      "mcap_cr": 213162,
+      "size": 213161.50475080166
+    },
+    {
+      "symbol": "SBIN",
+      "name": "State Bank of India",
+      "industry": "Financial Services",
+      "close": 1141.0,
+      "chg_pct": 0.93,
+      "turnover_cr": 748.2,
+      "mcap_cr": 1053213,
+      "size": 1053213.4665626
+    },
+    {
+      "symbol": "SUNPHARMA",
+      "name": "Sun Pharmaceutical Industries Ltd.",
+      "industry": "Healthcare",
+      "close": 1927.0,
+      "chg_pct": 0.47,
+      "turnover_cr": 348.8,
+      "mcap_cr": 462352,
+      "size": 462351.848719
+    },
+    {
+      "symbol": "TCS",
+      "name": "Tata Consultancy Services Ltd.",
+      "industry": "Information Technology",
+      "close": 2646.6,
+      "chg_pct": -0.88,
+      "turnover_cr": 713.5,
+      "mcap_cr": 957563,
+      "size": 957563.077846766
+    },
+    {
+      "symbol": "TATACONSUM",
+      "name": "Tata Consumer Products Ltd.",
+      "industry": "Fast Moving Consumer Goods",
+      "close": 1146.1,
+      "chg_pct": 1.25,
+      "turnover_cr": 110.0,
+      "mcap_cr": 113431,
+      "size": 113430.97242290918
+    },
+    {
+      "symbol": "TMPV",
+      "name": "Tata Motors Passenger Vehicles Ltd.",
+      "industry": "Automobile and Auto Components",
+      "close": 266.65,
+      "chg_pct": 3.35,
+      "turnover_cr": 675.5,
+      "mcap_cr": 98208,
+      "size": 98208.39030386278
+    },
+    {
+      "symbol": "TATASTEEL",
+      "name": "Tata Steel Ltd.",
+      "industry": "Metals & Mining",
+      "close": 161.3,
+      "chg_pct": -0.53,
+      "turnover_cr": 334.6,
+      "mcap_cr": 201171,
+      "size": 201170.83528343448
+    },
+    {
+      "symbol": "TECHM",
+      "name": "Tech Mahindra Ltd.",
+      "industry": "Information Technology",
+      "close": 955.5,
+      "chg_pct": 0.81,
+      "turnover_cr": 474.9,
+      "mcap_cr": 178399,
+      "size": 178399.02418065
+    },
+    {
+      "symbol": "TITAN",
+      "name": "Titan Company Ltd.",
+      "industry": "Consumer Durables",
+      "close": 4811.8,
+      "chg_pct": -0.04,
+      "turnover_cr": 589.3,
+      "mcap_cr": 426957,
+      "size": 426956.93202498095
+    },
+    {
+      "symbol": "TRENT",
+      "name": "Trent Ltd.",
+      "industry": "Consumer Services",
+      "close": 3225.0,
+      "chg_pct": -0.64,
+      "turnover_cr": 110.9,
+      "mcap_cr": 171967,
+      "size": 171967.4170725
+    },
+    {
+      "symbol": "ULTRACEMCO",
+      "name": "UltraTech Cement Ltd.",
+      "industry": "Construction Materials",
+      "close": 12200.0,
+      "chg_pct": -0.12,
+      "turnover_cr": 413.1,
+      "mcap_cr": 358759,
+      "size": 358758.83884
+    }
+  ]
+}

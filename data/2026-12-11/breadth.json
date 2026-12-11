@@ -1,0 +1,369 @@
+{
+  "generated_at": "2026-12-11T20:15:58",
+  "as_of": "2026-12-11",
+  "universe": "nifty500",
+  "stocks_analyzed": 491,
+  "stocks_excluded": 9,
+  "composite_score": 63.1,
+  "zone": "HEALTHY",
+  "suggested_equity_exposure": "60-80%",
+  "guidance": "Most stocks trending. Normal position sizes; new breakouts OK.",
+  "components": {
+    "pct_above_200dma": {
+      "value": 49.5,
+      "score": 49.5
+    },
+    "pct_above_50dma": {
+      "value": 59.9,
+      "score": 59.9
+    },
+    "breadth_momentum": {
+      "value": 1.0,
+      "score": 52.5,
+      "note": "10-session change in % above 50-DMA (pts)"
+    },
+    "new_highs_lows": {
+      "value": "19 NH / 15 NL",
+      "score": 55.9
+    },
+    "index_trend": {
+      "value": {
+        "close": 25921.8,
+        "dma50": 24188.07,
+        "dma200": 24008.15,
+        "above_50dma": true,
+        "above_200dma": true,
+        "pct_from_200dma": 7.97
+      },
+      "score": 100
+    },
+    "india_vix": {
+      "value": 14.85,
+      "score": 75
+    }
+  },
+  "breadth": {
+    "pct_above_20dma": 47.0,
+    "pct_above_50dma": 59.9,
+    "pct_above_200dma": 49.5,
+    "advances": 233,
+    "declines": 256,
+    "new_52w_highs": 19,
+    "new_52w_lows": 15,
+    "within_5pct_of_52w_high": 107
+  },
+  "sectors": [
+    {
+      "industry": "Realty",
+      "stocks": 11,
+      "pct_above_50dma": 90.9,
+      "median_1m_return": 7.56
+    },
+    {
+      "industry": "Healthcare",
+      "stocks": 44,
+      "pct_above_50dma": 84.1,
+      "median_1m_return": 4.67
+    },
+    {
+      "industry": "Automobile and Auto Components",
+      "stocks": 40,
+      "pct_above_50dma": 80.0,
+      "median_1m_return": 4.01
+    },
+    {
+      "industry": "Textiles",
+      "stocks": 5,
+      "pct_above_50dma": 80.0,
+      "median_1m_return": 8.02
+    },
+    {
+      "industry": "Fast Moving Consumer Goods",
+      "stocks": 28,
+      "pct_above_50dma": 75.0,
+      "median_1m_return": 2.09
+    },
+    {
+      "industry": "Information Technology",
+      "stocks": 25,
+      "pct_above_50dma": 72.0,
+      "median_1m_return": 4.98
+    },
+    {
+      "industry": "Consumer Services",
+      "stocks": 23,
+      "pct_above_50dma": 69.6,
+      "median_1m_return": 3.46
+    },
+    {
+      "industry": "Chemicals",
+      "stocks": 26,
+      "pct_above_50dma": 65.4,
+      "median_1m_return": 1.26
+    },
+    {
+      "industry": "Financial Services",
+      "stocks": 98,
+      "pct_above_50dma": 62.2,
+      "median_1m_return": -0.35
+    },
+    {
+      "industry": "Oil Gas & Consumable Fuels",
+      "stocks": 18,
+      "pct_above_50dma": 61.1,
+      "median_1m_return": -2.96
+    },
+    {
+      "industry": "Consumer Durables",
+      "stocks": 16,
+      "pct_above_50dma": 56.2,
+      "median_1m_return": -2.86
+    },
+    {
+      "industry": "Services",
+      "stocks": 13,
+      "pct_above_50dma": 53.8,
+      "median_1m_return": -1.8
+    },
+    {
+      "industry": "Construction Materials",
+      "stocks": 11,
+      "pct_above_50dma": 45.5,
+      "median_1m_return": -4.51
+    },
+    {
+      "industry": "Capital Goods",
+      "stocks": 69,
+      "pct_above_50dma": 40.6,
+      "median_1m_return": -0.44
+    },
+    {
+      "industry": "Construction",
+      "stocks": 13,
+      "pct_above_50dma": 30.8,
+      "median_1m_return": -5.38
+    },
+    {
+      "industry": "Power",
+      "stocks": 17,
+      "pct_above_50dma": 29.4,
+      "median_1m_return": -4.96
+    },
+    {
+      "industry": "Telecommunication",
+      "stocks": 11,
+      "pct_above_50dma": 27.3,
+      "median_1m_return": -5.92
+    },
+    {
+      "industry": "Media Entertainment & Publication",
+      "stocks": 4,
+      "pct_above_50dma": 25.0,
+      "median_1m_return": -6.4
+    },
+    {
+      "industry": "Metals & Mining",
+      "stocks": 18,
+      "pct_above_50dma": 22.2,
+      "median_1m_return": -7.84
+    }
+  ],
+  "history_30d": [
+    {
+      "date": "2026-10-29",
+      "pct_above_20dma": 35.8,
+      "pct_above_50dma": 21.0,
+      "pct_above_200dma": 35.4
+    },
+    {
+      "date": "2026-10-30",
+      "pct_above_20dma": 28.1,
+      "pct_above_50dma": 19.1,
+      "pct_above_200dma": 32.4
+    },
+    {
+      "date": "2026-11-02",
+      "pct_above_20dma": 41.1,
+      "pct_above_50dma": 24.0,
+      "pct_above_200dma": 35.6
+    },
+    {
+      "date": "2026-11-03",
+      "pct_above_20dma": 48.3,
+      "pct_above_50dma": 28.9,
+      "pct_above_200dma": 38.3
+    },
+    {
+      "date": "2026-11-04",
+      "pct_above_20dma": 65.6,
+      "pct_above_50dma": 37.9,
+      "pct_above_200dma": 43.4
+    },
+    {
+      "date": "2026-11-05",
+      "pct_above_20dma": 73.3,
+      "pct_above_50dma": 47.9,
+      "pct_above_200dma": 48.1
+    },
+    {
+      "date": "2026-11-06",
+      "pct_above_20dma": 71.3,
+      "pct_above_50dma": 46.2,
+      "pct_above_200dma": 47.7
+    },
+    {
+      "date": "2026-11-09",
+      "pct_above_20dma": 75.4,
+      "pct_above_50dma": 52.1,
+      "pct_above_200dma": 49.1
+    },
+    {
+      "date": "2026-11-11",
+      "pct_above_20dma": 80.7,
+      "pct_above_50dma": 58.5,
+      "pct_above_200dma": 51.1
+    },
+    {
+      "date": "2026-11-12",
+      "pct_above_20dma": 83.5,
+      "pct_above_50dma": 62.7,
+      "pct_above_200dma": 53.8
+    },
+    {
+      "date": "2026-11-13",
+      "pct_above_20dma": 81.9,
+      "pct_above_50dma": 59.3,
+      "pct_above_200dma": 50.5
+    },
+    {
+      "date": "2026-11-16",
+      "pct_above_20dma": 74.5,
+      "pct_above_50dma": 57.4,
+      "pct_above_200dma": 49.9
+    },
+    {
+      "date": "2026-11-17",
+      "pct_above_20dma": 74.5,
+      "pct_above_50dma": 58.2,
+      "pct_above_200dma": 50.7
+    },
+    {
+      "date": "2026-11-18",
+      "pct_above_20dma": 67.8,
+      "pct_above_50dma": 52.3,
+      "pct_above_200dma": 49.1
+    },
+    {
+      "date": "2026-11-19",
+      "pct_above_20dma": 72.3,
+      "pct_above_50dma": 58.9,
+      "pct_above_200dma": 51.3
+    },
+    {
+      "date": "2026-11-20",
+      "pct_above_20dma": 72.1,
+      "pct_above_50dma": 59.7,
+      "pct_above_200dma": 51.7
+    },
+    {
+      "date": "2026-11-23",
+      "pct_above_20dma": 63.3,
+      "pct_above_50dma": 56.2,
+      "pct_above_200dma": 49.7
+    },
+    {
+      "date": "2026-11-25",
+      "pct_above_20dma": 61.9,
+      "pct_above_50dma": 59.5,
+      "pct_above_200dma": 50.7
+    },
+    {
+      "date": "2026-11-26",
+      "pct_above_20dma": 63.7,
+      "pct_above_50dma": 59.1,
+      "pct_above_200dma": 50.7
+    },
+    {
+      "date": "2026-11-27",
+      "pct_above_20dma": 64.8,
+      "pct_above_50dma": 58.9,
+      "pct_above_200dma": 50.5
+    },
+    {
+      "date": "2026-11-30",
+      "pct_above_20dma": 65.8,
+      "pct_above_50dma": 62.3,
+      "pct_above_200dma": 53.4
+    },
+    {
+      "date": "2026-12-01",
+      "pct_above_20dma": 66.0,
+      "pct_above_50dma": 63.7,
+      "pct_above_200dma": 53.2
+    },
+    {
+      "date": "2026-12-02",
+      "pct_above_20dma": 53.6,
+      "pct_above_50dma": 58.7,
+      "pct_above_200dma": 49.7
+    },
+    {
+      "date": "2026-12-03",
+      "pct_above_20dma": 51.1,
+      "pct_above_50dma": 59.1,
+      "pct_above_200dma": 49.5
+    },
+    {
+      "date": "2026-12-04",
+      "pct_above_20dma": 48.5,
+      "pct_above_50dma": 57.2,
+      "pct_above_200dma": 48.9
+    },
+    {
+      "date": "2026-12-07",
+      "pct_above_20dma": 51.3,
+      "pct_above_50dma": 60.1,
+      "pct_above_200dma": 49.3
+    },
+    {
+      "date": "2026-12-08",
+      "pct_above_20dma": 54.2,
+      "pct_above_50dma": 62.1,
+      "pct_above_200dma": 50.3
+    },
+    {
+      "date": "2026-12-09",
+      "pct_above_20dma": 51.7,
+      "pct_above_50dma": 62.7,
+      "pct_above_200dma": 51.7
+    },
+    {
+      "date": "2026-12-10",
+      "pct_above_20dma": 47.5,
+      "pct_above_50dma": 58.2,
+      "pct_above_200dma": 50.5
+    },
+    {
+      "date": "2026-12-11",
+      "pct_above_20dma": 47.0,
+      "pct_above_50dma": 59.9,
+      "pct_above_200dma": 49.5
+    }
+  ],
+  "excluded_tickers": [
+    "BAGMANE.NS",
+    "BIRET.NS",
+    "CLEANMAX.NS",
+    "CMPDI.NS",
+    "EMBASSY.NS",
+    "VAML.NS",
+    "VEDPOWER.NS",
+    "VISL.NS",
+    "VOGL.NS"
+  ],
+  "caveats": [
+    "Uses CURRENT index constituents (survivorship bias in history).",
+    "Yahoo Finance EOD data; may lag NSE by a session or contain gaps.",
+    "Stocks with < 200 sessions of history are excluded."
+  ]
+}
