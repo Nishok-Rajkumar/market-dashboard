@@ -20,8 +20,8 @@
       "name": "India VIX",
       "last": 14.97,
       "date": "2026-12-14",
-      "chg_1d_pct": 0.79,
-      "chg_5d_pct": 0.05
+      "chg_1d_pct": 0.81,
+      "chg_5d_pct": 0.07
     },
     {
       "name": "Nifty 500",
@@ -33,51 +33,51 @@
     {
       "name": "USD-INR",
       "last": 92.17,
-      "date": "2026-12-14",
-      "chg_1d_pct": -0.62,
-      "chg_5d_pct": -0.86
+      "date": "2026-12-15",
+      "chg_1d_pct": -0.23,
+      "chg_5d_pct": -0.6
     },
     {
       "name": "Brent crude ($)",
-      "last": 85.47,
+      "last": 84.74,
       "date": "2026-12-14",
-      "chg_1d_pct": 0.83,
-      "chg_5d_pct": -4.92
+      "chg_1d_pct": -0.04,
+      "chg_5d_pct": -5.73
     },
     {
       "name": "Gold ($)",
-      "last": 3715.8,
+      "last": 3713.8,
       "date": "2026-12-14",
-      "chg_1d_pct": -0.75,
-      "chg_5d_pct": -1.82
+      "chg_1d_pct": -0.8,
+      "chg_5d_pct": -1.88
     },
     {
       "name": "S&P 500 fut",
-      "last": 7167.75,
+      "last": 7086.75,
       "date": "2026-12-14",
-      "chg_1d_pct": 1.4,
-      "chg_5d_pct": -0.88
+      "chg_1d_pct": 0.25,
+      "chg_5d_pct": -2.0
     },
     {
       "name": "Nasdaq 100 fut",
-      "last": 26526.75,
+      "last": 26351.75,
       "date": "2026-12-14",
-      "chg_1d_pct": 0.78,
-      "chg_5d_pct": 0.14
+      "chg_1d_pct": 0.11,
+      "chg_5d_pct": -0.52
     },
     {
       "name": "Nikkei 225",
-      "last": 58683.56,
-      "date": "2026-12-14",
-      "chg_1d_pct": 1.94,
-      "chg_5d_pct": -1.58
+      "last": 58300.68,
+      "date": "2026-12-15",
+      "chg_1d_pct": -0.65,
+      "chg_5d_pct": -2.85
     },
     {
       "name": "Hang Seng",
-      "last": 22332.37,
-      "date": "2026-12-14",
-      "chg_1d_pct": 0.47,
-      "chg_5d_pct": -0.09
+      "last": 22030.04,
+      "date": "2026-12-15",
+      "chg_1d_pct": -1.35,
+      "chg_5d_pct": -2.32
     }
   ],
   "fii_dii": {
@@ -421,5 +421,6 @@
       "symbol": "KOTAKBANK",
       "purpose": "Fund Raising"
     }
-  ]
+  ],
+  "snapshot_updated_at": "2026-12-15T08:30:16+05:30"
 }
