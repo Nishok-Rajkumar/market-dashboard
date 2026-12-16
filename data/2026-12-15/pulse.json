@@ -4,80 +4,80 @@
   "snapshot": [
     {
       "name": "Nifty 50",
-      "last": 25900.6,
-      "date": "2026-12-15",
-      "chg_1d_pct": -0.12,
-      "chg_5d_pct": -0.13
+      "last": 25931.5,
+      "date": "2026-12-14",
+      "chg_1d_pct": 0.04,
+      "chg_5d_pct": 0.04
     },
     {
       "name": "Bank Nifty",
-      "last": 64081.75,
-      "date": "2026-12-15",
-      "chg_1d_pct": -0.48,
-      "chg_5d_pct": -0.12
+      "last": 64391.65,
+      "date": "2026-12-14",
+      "chg_1d_pct": -0.25,
+      "chg_5d_pct": 0.2
     },
     {
       "name": "India VIX",
-      "last": 14.24,
-      "date": "2026-12-15",
-      "chg_1d_pct": -4.84,
-      "chg_5d_pct": -1.28
+      "last": 14.97,
+      "date": "2026-12-14",
+      "chg_1d_pct": 0.81,
+      "chg_5d_pct": 0.07
     },
     {
       "name": "Nifty 500",
-      "last": 24200.5,
-      "date": "2026-12-15",
-      "chg_1d_pct": -0.09,
-      "chg_5d_pct": -0.36
+      "last": 24223.1,
+      "date": "2026-12-14",
+      "chg_1d_pct": -0.02,
+      "chg_5d_pct": -0.06
     },
     {
       "name": "USD-INR",
       "last": 91.98,
-      "date": "2026-12-15",
-      "chg_1d_pct": -0.43,
-      "chg_5d_pct": -0.81
+      "date": "2026-12-16",
+      "chg_1d_pct": -0.22,
+      "chg_5d_pct": -0.61
     },
     {
       "name": "Brent crude ($)",
-      "last": 82.45,
+      "last": 82.33,
       "date": "2026-12-15",
-      "chg_1d_pct": -2.75,
-      "chg_5d_pct": -9.15
+      "chg_1d_pct": -2.89,
+      "chg_5d_pct": -9.28
     },
     {
       "name": "Gold ($)",
-      "last": 3705.6,
+      "last": 3701.9,
       "date": "2026-12-15",
-      "chg_1d_pct": 0.43,
-      "chg_5d_pct": -2.41
-    },
-    {
-      "name": "S&P 500 fut",
-      "last": 7079.25,
-      "date": "2026-12-15",
-      "chg_1d_pct": 1.25,
+      "chg_1d_pct": 0.33,
       "chg_5d_pct": -2.51
     },
     {
-      "name": "Nasdaq 100 fut",
-      "last": 26443.5,
+      "name": "S&P 500 fut",
+      "last": 6971.25,
       "date": "2026-12-15",
-      "chg_1d_pct": 1.76,
-      "chg_5d_pct": -1.01
+      "chg_1d_pct": -0.29,
+      "chg_5d_pct": -4.0
+    },
+    {
+      "name": "Nasdaq 100 fut",
+      "last": 26105.75,
+      "date": "2026-12-15",
+      "chg_1d_pct": 0.46,
+      "chg_5d_pct": -2.27
     },
     {
       "name": "Nikkei 225",
-      "last": 58198.21,
-      "date": "2026-12-15",
-      "chg_1d_pct": -0.83,
-      "chg_5d_pct": -3.02
+      "last": 57484.78,
+      "date": "2026-12-16",
+      "chg_1d_pct": -2.04,
+      "chg_5d_pct": -4.21
     },
     {
       "name": "Hang Seng",
-      "last": 22126.36,
-      "date": "2026-12-15",
-      "chg_1d_pct": -0.92,
-      "chg_5d_pct": -1.89
+      "last": 21859.63,
+      "date": "2026-12-16",
+      "chg_1d_pct": -2.12,
+      "chg_5d_pct": -3.07
     }
   ],
   "fii_dii": {
@@ -533,5 +533,6 @@
       "symbol": "CANFINHOME",
       "purpose": "Dividend"
     }
-  ]
+  ],
+  "snapshot_updated_at": "2026-12-16T08:30:21+05:30"
 }
