@@ -18,10 +18,10 @@
     },
     {
       "name": "India VIX",
-      "last": 14.16,
-      "date": "2026-12-17",
-      "chg_1d_pct": -2.86,
-      "chg_5d_pct": -2.46
+      "last": 14.58,
+      "date": "2026-12-16",
+      "chg_1d_pct": 2.32,
+      "chg_5d_pct": 0.9
     },
     {
       "name": "Nifty 500",
@@ -32,52 +32,52 @@
     },
     {
       "name": "USD-INR",
-      "last": 92.28,
-      "date": "2026-12-17",
-      "chg_1d_pct": 0.3,
-      "chg_5d_pct": -0.23
+      "last": 92.19,
+      "date": "2026-12-18",
+      "chg_1d_pct": 0.1,
+      "chg_5d_pct": -0.6
     },
     {
       "name": "Brent crude ($)",
-      "last": 86.92,
+      "last": 87.45,
       "date": "2026-12-17",
-      "chg_1d_pct": 0.86,
-      "chg_5d_pct": -3.61
+      "chg_1d_pct": 1.47,
+      "chg_5d_pct": -3.03
     },
     {
       "name": "Gold ($)",
-      "last": 3686.3,
+      "last": 3701.0,
       "date": "2026-12-17",
-      "chg_1d_pct": 1.31,
-      "chg_5d_pct": -1.59
+      "chg_1d_pct": 1.71,
+      "chg_5d_pct": -1.2
     },
     {
       "name": "S&P 500 fut",
-      "last": 7135.75,
+      "last": 7221.0,
       "date": "2026-12-17",
-      "chg_1d_pct": 2.35,
-      "chg_5d_pct": 1.17
+      "chg_1d_pct": 3.57,
+      "chg_5d_pct": 2.38
     },
     {
       "name": "Nasdaq 100 fut",
-      "last": 27094.5,
+      "last": 27399.0,
       "date": "2026-12-17",
-      "chg_1d_pct": 3.22,
-      "chg_5d_pct": 4.15
+      "chg_1d_pct": 4.38,
+      "chg_5d_pct": 5.32
     },
     {
       "name": "Nikkei 225",
-      "last": 59765.96,
-      "date": "2026-12-17",
-      "chg_1d_pct": 2.99,
-      "chg_5d_pct": -0.08
+      "last": 60352.19,
+      "date": "2026-12-18",
+      "chg_1d_pct": 0.98,
+      "chg_5d_pct": 4.84
     },
     {
       "name": "Hang Seng",
-      "last": 21872.67,
-      "date": "2026-12-17",
-      "chg_1d_pct": -0.38,
-      "chg_5d_pct": -2.46
+      "last": 22057.23,
+      "date": "2026-12-18",
+      "chg_1d_pct": 0.84,
+      "chg_5d_pct": -0.77
     }
   ],
   "fii_dii": {
@@ -453,5 +453,6 @@
       "symbol": "IOC",
       "purpose": "Dividend"
     }
-  ]
+  ],
+  "snapshot_updated_at": "2026-12-18T08:30:18+05:30"
 }
