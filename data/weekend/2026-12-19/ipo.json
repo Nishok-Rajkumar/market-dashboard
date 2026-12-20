@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T10:00:52",
+  "generated_at": "2026-12-20T18:02:15",
   "recent_days": 30,
   "errors": {},
   "ipos": [
@@ -342,36 +342,6 @@
       "since_issue_pct": 20.7
     },
     {
-      "symbol": "VERITASFIN",
-      "company": "Veritas Finance Limited",
-      "sme": false,
-      "status": "listed",
-      "open": "2026-12-09",
-      "close": "2026-12-11",
-      "listing": "2026-12-16",
-      "price_band": "₹333–351",
-      "issue_price": 351.0,
-      "issue_size": "",
-      "times_subscribed": null,
-      "structure": "fresh + OFS",
-      "lot": 42,
-      "industry": "Non Banking Financial Company (NBFC)",
-      "rhp": "https://nsearchives.nseindia.com/content/ipo/RHP_VERITASFIN.zip",
-      "subscription": {
-        "qib": 3.07,
-        "nii": 0.53,
-        "retail": 0.16,
-        "total": 1.06
-      },
-      "subscription_as_of": "11-Dec-2026 19:00:00",
-      "listing_open": 325.0,
-      "listing_close": 312.8,
-      "listing_gain_pct": -7.4,
-      "last_close": 305.15,
-      "last_close_date": "2026-12-18",
-      "since_issue_pct": -13.1
-    },
-    {
       "symbol": "INCRDFIN",
       "company": "InCred Holdings Limited",
       "sme": false,
@@ -400,6 +370,36 @@
       "last_close": 147.19,
       "last_close_date": "2026-12-18",
       "since_issue_pct": 13.2
+    },
+    {
+      "symbol": "VERITASFIN",
+      "company": "Veritas Finance Limited",
+      "sme": false,
+      "status": "listed",
+      "open": "2026-12-09",
+      "close": "2026-12-11",
+      "listing": "2026-12-16",
+      "price_band": "₹333–351",
+      "issue_price": 351.0,
+      "issue_size": "",
+      "times_subscribed": null,
+      "structure": "fresh + OFS",
+      "lot": 42,
+      "industry": "Non Banking Financial Company (NBFC)",
+      "rhp": "https://nsearchives.nseindia.com/content/ipo/RHP_VERITASFIN.zip",
+      "subscription": {
+        "qib": 3.07,
+        "nii": 0.53,
+        "retail": 0.16,
+        "total": 1.06
+      },
+      "subscription_as_of": "11-Dec-2026 19:00:00",
+      "listing_open": 325.0,
+      "listing_close": 312.8,
+      "listing_gain_pct": -7.4,
+      "last_close": 305.15,
+      "last_close_date": "2026-12-18",
+      "since_issue_pct": -13.1
     },
     {
       "symbol": "9AEL29",
@@ -681,36 +681,6 @@
       "since_issue_pct": 51.3
     },
     {
-      "symbol": "MONOMARK",
-      "company": "Monomark Engineering (India) Limited",
-      "sme": false,
-      "status": "listed",
-      "open": "2026-12-02",
-      "close": "2026-12-04",
-      "listing": "2026-12-09",
-      "price_band": "₹60–65",
-      "issue_price": 65.0,
-      "issue_size": "",
-      "times_subscribed": null,
-      "structure": "fresh issue only",
-      "lot": 225,
-      "industry": "Diversified Commercial Services",
-      "rhp": "https://nsearchives.nseindia.com/content/ipo/RHP_MONOMARK.zip",
-      "subscription": {
-        "qib": 133.27,
-        "nii": 270.71,
-        "retail": 87.35,
-        "total": 139.82
-      },
-      "subscription_as_of": "04-Dec-2026 19:00:00",
-      "listing_open": 77.0,
-      "listing_close": 80.85,
-      "listing_gain_pct": 18.5,
-      "last_close": 82.88,
-      "last_close_date": "2026-12-18",
-      "since_issue_pct": 27.5
-    },
-    {
       "symbol": "SWARA",
       "company": "Swara Baby Products Limited",
       "sme": false,
@@ -739,6 +709,36 @@
       "last_close": 87.9,
       "last_close_date": "2026-12-18",
       "since_issue_pct": -20.8
+    },
+    {
+      "symbol": "MONOMARK",
+      "company": "Monomark Engineering (India) Limited",
+      "sme": false,
+      "status": "listed",
+      "open": "2026-12-02",
+      "close": "2026-12-04",
+      "listing": "2026-12-09",
+      "price_band": "₹60–65",
+      "issue_price": 65.0,
+      "issue_size": "",
+      "times_subscribed": null,
+      "structure": "fresh issue only",
+      "lot": 225,
+      "industry": "Diversified Commercial Services",
+      "rhp": "https://nsearchives.nseindia.com/content/ipo/RHP_MONOMARK.zip",
+      "subscription": {
+        "qib": 133.27,
+        "nii": 270.71,
+        "retail": 87.35,
+        "total": 139.82
+      },
+      "subscription_as_of": "04-Dec-2026 19:00:00",
+      "listing_open": 77.0,
+      "listing_close": 80.85,
+      "listing_gain_pct": 18.5,
+      "last_close": 82.88,
+      "last_close_date": "2026-12-18",
+      "since_issue_pct": 27.5
     },
     {
       "symbol": "MATANGI",
