@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-22",
+  "updated_at": "2026-12-22T20:15:15+05:30",
+  "mode": "full",
+  "steps": {
+    "pulse": {
+      "ok": true
+    },
+    "breadth": {
+      "ok": true
+    },
+    "sectors": {
+      "ok": false,
+      "error": "http.client.IncompleteRead: IncompleteRead(7751 bytes read, 1 more expected)"
+    },
+    "options_NIFTY": {
+      "ok": true
+    },
+    "options_BANKNIFTY": {
+      "ok": true
+    },
+    "swing": {
+      "ok": true
+    },
+    "levels": {
+      "ok": true
+    },
+    "participant_oi": {
+      "ok": true
+    },
+    "heatmap": {
+      "ok": true
+    },
+    "corp_actions": {
+      "ok": true
+    },
+    "fpi": {
+      "ok": true
+    },
+    "news": {
+      "ok": true
+    },
+    "summary": {
+      "ok": true
+    }
+  }
+}
