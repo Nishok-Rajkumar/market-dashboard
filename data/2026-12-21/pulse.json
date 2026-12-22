@@ -18,10 +18,10 @@
     },
     {
       "name": "India VIX",
-      "last": 13.61,
+      "last": 13.62,
       "date": "2026-12-21",
-      "chg_1d_pct": 1.68,
-      "chg_5d_pct": -9.05
+      "chg_1d_pct": 1.72,
+      "chg_5d_pct": -9.02
     },
     {
       "name": "Nifty 500",
@@ -32,52 +32,52 @@
     },
     {
       "name": "USD-INR",
-      "last": 92.36,
+      "last": 92.3,
       "date": "2026-12-21",
-      "chg_1d_pct": 0.07,
-      "chg_5d_pct": -0.02
+      "chg_1d_pct": 0.01,
+      "chg_5d_pct": -0.08
     },
     {
       "name": "Brent crude ($)",
-      "last": 88.53,
+      "last": 88.57,
       "date": "2026-12-21",
-      "chg_1d_pct": -1.66,
-      "chg_5d_pct": 4.42
+      "chg_1d_pct": -1.61,
+      "chg_5d_pct": 4.47
     },
     {
       "name": "Gold ($)",
-      "last": 3642.0,
+      "last": 3629.6,
       "date": "2026-12-21",
-      "chg_1d_pct": -0.98,
-      "chg_5d_pct": -1.29
+      "chg_1d_pct": -1.31,
+      "chg_5d_pct": -1.63
     },
     {
       "name": "S&P 500 fut",
-      "last": 7428.0,
+      "last": 7422.5,
       "date": "2026-12-21",
-      "chg_1d_pct": 2.95,
-      "chg_5d_pct": 6.24
+      "chg_1d_pct": 2.88,
+      "chg_5d_pct": 6.16
     },
     {
       "name": "Nasdaq 100 fut",
-      "last": 28277.75,
+      "last": 28173.0,
       "date": "2026-12-21",
-      "chg_1d_pct": 3.31,
-      "chg_5d_pct": 8.81
+      "chg_1d_pct": 2.93,
+      "chg_5d_pct": 8.41
     },
     {
       "name": "Nikkei 225",
-      "last": 61438.76,
-      "date": "2026-12-21",
-      "chg_1d_pct": 1.58,
-      "chg_5d_pct": 4.7
+      "last": 61489.32,
+      "date": "2026-12-22",
+      "chg_1d_pct": 0.08,
+      "chg_5d_pct": 5.66
     },
     {
       "name": "Hang Seng",
-      "last": 22214.8,
-      "date": "2026-12-21",
-      "chg_1d_pct": 0.95,
-      "chg_5d_pct": -0.53
+      "last": 22322.62,
+      "date": "2026-12-22",
+      "chg_1d_pct": 0.49,
+      "chg_5d_pct": 0.89
     }
   ],
   "fii_dii": {
@@ -495,5 +495,6 @@
       "symbol": "IRCTC",
       "purpose": "Dividend"
     }
-  ]
+  ],
+  "snapshot_updated_at": "2026-12-22T08:30:22+05:30"
 }
