@@ -1,0 +1,445 @@
+{
+  "generated_at": "2026-12-23T20:15:20",
+  "days_ahead": 7,
+  "snapshot": [
+    {
+      "name": "Nifty 50",
+      "last": 25526.0,
+      "date": "2026-12-23",
+      "chg_1d_pct": -0.14,
+      "chg_5d_pct": -1.45
+    },
+    {
+      "name": "Bank Nifty",
+      "last": 62990.5,
+      "date": "2026-12-23",
+      "chg_1d_pct": 0.13,
+      "chg_5d_pct": -1.7
+    },
+    {
+      "name": "India VIX",
+      "last": 13.07,
+      "date": "2026-12-23",
+      "chg_1d_pct": -4.02,
+      "chg_5d_pct": -8.26
+    },
+    {
+      "name": "Nifty 500",
+      "last": 23878.25,
+      "date": "2026-12-23",
+      "chg_1d_pct": -0.16,
+      "chg_5d_pct": -1.33
+    },
+    {
+      "name": "USD-INR",
+      "last": 92.83,
+      "date": "2026-12-23",
+      "chg_1d_pct": 0.5,
+      "chg_5d_pct": 0.9
+    },
+    {
+      "name": "Brent crude ($)",
+      "last": 88.18,
+      "date": "2026-12-23",
+      "chg_1d_pct": -6.09,
+      "chg_5d_pct": 2.32
+    },
+    {
+      "name": "S&P 500 fut",
+      "last": 7382.5,
+      "date": "2026-12-23",
+      "chg_1d_pct": -0.01,
+      "chg_5d_pct": 5.88
+    },
+    {
+      "name": "Nasdaq 100 fut",
+      "last": 27779.75,
+      "date": "2026-12-23",
+      "chg_1d_pct": -0.12,
+      "chg_5d_pct": 5.83
+    },
+    {
+      "name": "Nikkei 225",
+      "last": 60196.63,
+      "date": "2026-12-23",
+      "chg_1d_pct": -2.02,
+      "chg_5d_pct": 3.43
+    },
+    {
+      "name": "Hang Seng",
+      "last": 22593.49,
+      "date": "2026-12-23",
+      "chg_1d_pct": 1.7,
+      "chg_5d_pct": 2.11
+    }
+  ],
+  "fii_dii": {
+    "latest": [
+      {
+        "date": "2026-12-23",
+        "category": "DII",
+        "buy_cr": 12905.22,
+        "sell_cr": 12744.72,
+        "net_cr": 160.5
+      },
+      {
+        "date": "2026-12-23",
+        "category": "FII",
+        "buy_cr": 10367.89,
+        "sell_cr": 10353.56,
+        "net_cr": 14.33
+      }
+    ],
+    "history_days": 38,
+    "FII": {
+      "sum_5d_cr": -6350.82,
+      "sum_20d_cr": 16548.63,
+      "days_available": 38,
+      "streak_days": 1
+    },
+    "DII": {
+      "sum_5d_cr": 12346.28,
+      "sum_20d_cr": 42721.9,
+      "days_available": 38,
+      "streak_days": 3
+    }
+  },
+  "fo_ban": {
+    "header": "Securities in Ban For Trade Date 24-DEC-2026:",
+    "symbols": [
+      "AMBUJACEM",
+      "BANDHANBNK",
+      "KAYNES",
+      "MANAPPURAM",
+      "SAIL"
+    ]
+  },
+  "delivery": {
+    "bhavcopy_date": "2026-12-23",
+    "sessions_used": 11,
+    "accumulation": [
+      {
+        "symbol": "M&MFIN",
+        "industry": "Financial Services",
+        "close": 257.4,
+        "chg_pct": 0.45,
+        "deliv_pct": 62.7,
+        "deliv_x_avg10": 6.94,
+        "turnover_cr": 171.8
+      },
+      {
+        "symbol": "OIL",
+        "industry": "Oil Gas & Consumable Fuels",
+        "close": 418.5,
+        "chg_pct": 0.72,
+        "deliv_pct": 61.7,
+        "deliv_x_avg10": 3.25,
+        "turnover_cr": 168.5
+      },
+      {
+        "symbol": "AIAENG",
+        "industry": "Capital Goods",
+        "close": 3130.8,
+        "chg_pct": 0.76,
+        "deliv_pct": 84.7,
+        "deliv_x_avg10": 3.22,
+        "turnover_cr": 90.9
+      },
+      {
+        "symbol": "ACC",
+        "industry": "Construction Materials",
+        "close": 1059.0,
+        "chg_pct": 2.87,
+        "deliv_pct": 57.2,
+        "deliv_x_avg10": 3.02,
+        "turnover_cr": 87.6
+      },
+      {
+        "symbol": "PHOENIXLTD",
+        "industry": "Realty",
+        "close": 2300.0,
+        "chg_pct": 3.28,
+        "deliv_pct": 54.1,
+        "deliv_x_avg10": 2.52,
+        "turnover_cr": 357.1
+      }
+    ],
+    "distribution": [
+      {
+        "symbol": "ICICILIFE",
+        "industry": "Financial Services",
+        "close": 446.3,
+        "chg_pct": -0.16,
+        "deliv_pct": 55.1,
+        "deliv_x_avg10": 3.56,
+        "turnover_cr": 158.7
+      },
+      {
+        "symbol": "INDIGO",
+        "industry": "Services",
+        "close": 5412.5,
+        "chg_pct": -1.11,
+        "deliv_pct": 62.2,
+        "deliv_x_avg10": 3.34,
+        "turnover_cr": 1231.4
+      },
+      {
+        "symbol": "CONCORDBIO",
+        "industry": "Healthcare",
+        "close": 557.45,
+        "chg_pct": -3.98,
+        "deliv_pct": 57.8,
+        "deliv_x_avg10": 3.21,
+        "turnover_cr": 36.1
+      },
+      {
+        "symbol": "MAXHEALTH",
+        "industry": "Healthcare",
+        "close": 1109.0,
+        "chg_pct": -1.86,
+        "deliv_pct": 62.0,
+        "deliv_x_avg10": 2.47,
+        "turnover_cr": 337.4
+      },
+      {
+        "symbol": "RAMCOCEM",
+        "industry": "Construction Materials",
+        "close": 715.3,
+        "chg_pct": -0.66,
+        "deliv_pct": 70.5,
+        "deliv_x_avg10": 2.25,
+        "turnover_cr": 24.1
+      },
+      {
+        "symbol": "CLEAN",
+        "industry": "Chemicals",
+        "close": 607.8,
+        "chg_pct": -0.73,
+        "deliv_pct": 67.4,
+        "deliv_x_avg10": 2.15,
+        "turnover_cr": 18.2
+      },
+      {
+        "symbol": "VTL",
+        "industry": "Textiles",
+        "close": 496.0,
+        "chg_pct": -1.76,
+        "deliv_pct": 66.3,
+        "deliv_x_avg10": 2.14,
+        "turnover_cr": 21.9
+      },
+      {
+        "symbol": "CESC",
+        "industry": "Power",
+        "close": 129.01,
+        "chg_pct": -0.52,
+        "deliv_pct": 76.6,
+        "deliv_x_avg10": 2.05,
+        "turnover_cr": 45.7
+      }
+    ],
+    "top_gainers": [
+      {
+        "symbol": "JBMA",
+        "industry": "Automobile and Auto Components",
+        "close": 492.45,
+        "chg_pct": 19.99,
+        "deliv_pct": 9.2,
+        "deliv_x_avg10": 13.14,
+        "turnover_cr": 855.8
+      },
+      {
+        "symbol": "OLECTRA",
+        "industry": "Automobile and Auto Components",
+        "close": 1029.4,
+        "chg_pct": 14.8,
+        "deliv_pct": 5.8,
+        "deliv_x_avg10": 8.55,
+        "turnover_cr": 1692.4
+      },
+      {
+        "symbol": "CGCL",
+        "industry": "Financial Services",
+        "close": 225.76,
+        "chg_pct": 13.42,
+        "deliv_pct": 10.9,
+        "deliv_x_avg10": 4.69,
+        "turnover_cr": 2173.7
+      },
+      {
+        "symbol": "MANAPPURAM",
+        "industry": "Financial Services",
+        "close": 257.65,
+        "chg_pct": 7.8,
+        "deliv_pct": 29.4,
+        "deliv_x_avg10": 1.81,
+        "turnover_cr": 268.0
+      },
+      {
+        "symbol": "MAHABANK",
+        "industry": "Financial Services",
+        "close": 89.9,
+        "chg_pct": 6.55,
+        "deliv_pct": 21.2,
+        "deliv_x_avg10": 1.05,
+        "turnover_cr": 572.3
+      },
+      {
+        "symbol": "IREDA",
+        "industry": "Financial Services",
+        "close": 116.74,
+        "chg_pct": 6.34,
+        "deliv_pct": 5.8,
+        "deliv_x_avg10": 3.45,
+        "turnover_cr": 782.1
+      },
+      {
+        "symbol": "AEGISLOG",
+        "industry": "Oil Gas & Consumable Fuels",
+        "close": 1574.1,
+        "chg_pct": 6.22,
+        "deliv_pct": 22.4,
+        "deliv_x_avg10": 1.91,
+        "turnover_cr": 342.1
+      },
+      {
+        "symbol": "SJVN",
+        "industry": "Power",
+        "close": 67.63,
+        "chg_pct": 5.97,
+        "deliv_pct": 8.0,
+        "deliv_x_avg10": 3.06,
+        "turnover_cr": 1068.7
+      },
+      {
+        "symbol": "CPPLUS",
+        "industry": "Capital Goods",
+        "close": 4434.0,
+        "chg_pct": 5.7,
+        "deliv_pct": 50.7,
+        "deliv_x_avg10": 1.57,
+        "turnover_cr": 111.1
+      },
+      {
+        "symbol": "IIFL",
+        "industry": "Financial Services",
+        "close": 469.25,
+        "chg_pct": 5.66,
+        "deliv_pct": 30.7,
+        "deliv_x_avg10": 1.85,
+        "turnover_cr": 621.3
+      }
+    ],
+    "top_losers": [
+      {
+        "symbol": "BOSCHLTD",
+        "industry": "Automobile and Auto Components",
+        "close": 3270.0,
+        "chg_pct": -94.03,
+        "deliv_pct": 15.6,
+        "deliv_x_avg10": 34.17,
+        "turnover_cr": 1921.1
+      },
+      {
+        "symbol": "SCI",
+        "industry": "Services",
+        "close": 218.51,
+        "chg_pct": -6.16,
+        "deliv_pct": 16.6,
+        "deliv_x_avg10": 1.62,
+        "turnover_cr": 335.8
+      },
+      {
+        "symbol": "CONCORDBIO",
+        "industry": "Healthcare",
+        "close": 557.45,
+        "chg_pct": -3.98,
+        "deliv_pct": 57.8,
+        "deliv_x_avg10": 3.21,
+        "turnover_cr": 36.1
+      },
+      {
+        "symbol": "CLEANMAX",
+        "industry": "Power",
+        "close": 1289.8,
+        "chg_pct": -3.73,
+        "deliv_pct": 63.9,
+        "deliv_x_avg10": 1.13,
+        "turnover_cr": 22.6
+      },
+      {
+        "symbol": "BLUESTARCO",
+        "industry": "Consumer Durables",
+        "close": 1637.2,
+        "chg_pct": -3.58,
+        "deliv_pct": 28.5,
+        "deliv_x_avg10": 1.77,
+        "turnover_cr": 85.1
+      },
+      {
+        "symbol": "DOMS",
+        "industry": "Fast Moving Consumer Goods",
+        "close": 2330.9,
+        "chg_pct": -3.43,
+        "deliv_pct": 43.8,
+        "deliv_x_avg10": 0.83,
+        "turnover_cr": 14.4
+      },
+      {
+        "symbol": "BBOX",
+        "industry": "Information Technology",
+        "close": 1083.6,
+        "chg_pct": -3.26,
+        "deliv_pct": 18.6,
+        "deliv_x_avg10": 0.4,
+        "turnover_cr": 105.7
+      },
+      {
+        "symbol": "CHOICEIN",
+        "industry": "Financial Services",
+        "close": 367.6,
+        "chg_pct": -3.14,
+        "deliv_pct": 28.4,
+        "deliv_x_avg10": 1.3,
+        "turnover_cr": 42.3
+      },
+      {
+        "symbol": "PTCIL",
+        "industry": "Capital Goods",
+        "close": 26420.0,
+        "chg_pct": -3.01,
+        "deliv_pct": 41.7,
+        "deliv_x_avg10": 0.26,
+        "turnover_cr": 36.1
+      },
+      {
+        "symbol": "TECHM",
+        "industry": "Information Technology",
+        "close": 924.1,
+        "chg_pct": -2.8,
+        "deliv_pct": 35.0,
+        "deliv_x_avg10": 0.52,
+        "turnover_cr": 347.7
+      }
+    ],
+    "advances": 288,
+    "declines": 204
+  },
+  "upcoming_results": [
+    {
+      "date": "2026-12-24",
+      "symbol": "IRCON",
+      "purpose": "Dividend"
+    },
+    {
+      "date": "2026-12-24",
+      "symbol": "RVNL",
+      "purpose": "Dividend"
+    },
+    {
+      "date": "2026-12-28",
+      "symbol": "IRCTC",
+      "purpose": "Dividend"
+    }
+  ]
+}

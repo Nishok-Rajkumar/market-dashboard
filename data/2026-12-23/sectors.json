@@ -1,0 +1,1223 @@
+{
+  "generated_at": "2026-12-23T20:17:15",
+  "as_of": "2026-12-23",
+  "benchmark": "Nifty 500",
+  "benchmark_ret_1m": -0.87,
+  "sectors": [
+    {
+      "sector": "Pharma",
+      "ticker": "^CNXPHARMA",
+      "close": 31650.4,
+      "rs_ratio": 108.84,
+      "rs_momentum": 104.78,
+      "quadrant": "LEADING",
+      "trail_5w": [
+        "WEAKENING",
+        "LEADING",
+        "LEADING",
+        "LEADING",
+        "LEADING"
+      ],
+      "trail_xy": [
+        [
+          100.14,
+          99.21
+        ],
+        [
+          102.19,
+          102.45
+        ],
+        [
+          103.88,
+          103.73
+        ],
+        [
+          106.13,
+          103.86
+        ],
+        [
+          108.84,
+          104.78
+        ]
+      ],
+      "ret_1w": 2.11,
+      "ret_1m": 11.5,
+      "ret_3m": 18.5,
+      "ret_6m": 29.39,
+      "ret_1y": 40.29,
+      "rel_3m_vs_nifty500": 13.96,
+      "above_50dma": true,
+      "above_200dma": true
+    },
+    {
+      "sector": "Healthcare",
+      "ticker": "NIFTY HEALTHCARE INDEX",
+      "close": 19208.6,
+      "rs_ratio": 108.49,
+      "rs_momentum": 104.47,
+      "quadrant": "LEADING",
+      "trail_5w": [
+        "LEADING",
+        "LEADING",
+        "LEADING",
+        "LEADING",
+        "LEADING"
+      ],
+      "trail_xy": [
+        [
+          100.88,
+          101.28
+        ],
+        [
+          101.76,
+          102.25
+        ],
+        [
+          103.84,
+          102.94
+        ],
+        [
+          106.03,
+          104.2
+        ],
+        [
+          108.49,
+          104.47
+        ]
+      ],
+      "ret_1w": 1.87,
+      "ret_1m": 9.92,
+      "ret_3m": 15.62,
+      "ret_6m": 22.59,
+      "ret_1y": 31.77,
+      "rel_3m_vs_nifty500": 11.08,
+      "above_50dma": true,
+      "above_200dma": true
+    },
+    {
+      "sector": "Capital Markets",
+      "ticker": "NIFTY CAPITAL MARKETS",
+      "close": 6153.9,
+      "rs_ratio": 105.5,
+      "rs_momentum": 101.61,
+      "quadrant": "LEADING",
+      "trail_5w": [
+        "WEAKENING",
+        "WEAKENING",
+        "LEADING",
+        "WEAKENING",
+        "LEADING"
+      ],
+      "trail_xy": [
+        [
+          101.98,
+          98.88
+        ],
+        [
+          104.55,
+          99.82
+        ],
+        [
+          103.83,
+          101.81
+        ],
+        [
+          103.89,
+          99.37
+        ],
+        [
+          105.5,
+          101.61
+        ]
+      ],
+      "ret_1w": 1.02,
+      "ret_1m": 6.44,
+      "ret_3m": 15.54,
+      "ret_6m": 10.63,
+      "ret_1y": 37.3,
+      "rel_3m_vs_nifty500": 11.0,
+      "above_50dma": true,
+      "above_200dma": true
+    },
+    {
+      "sector": "Defence",
+      "ticker": "NIFTY INDIA DEFENCE",
+      "close": 9915.85,
+      "rs_ratio": 104.45,
+      "rs_momentum": 103.61,
+      "quadrant": "LEADING",
+      "trail_5w": [
+        "LAGGING",
+        "IMPROVING",
+        "LEADING",
+        "LEADING",
+        "LEADING"
+      ],
+      "trail_xy": [
+        [
+          92.11,
+          99.69
+        ],
+        [
+          99.52,
+          107.45
+        ],
+        [
+          100.81,
+          109.45
+        ],
+        [
+          101.64,
+          102.13
+        ],
+        [
+          104.45,
+          103.61
+        ]
+      ],
+      "ret_1w": 1.2,
+      "ret_1m": 10.68,
+      "ret_3m": 6.03,
+      "ret_6m": 3.42,
+      "ret_1y": 31.84,
+      "rel_3m_vs_nifty500": 1.49,
+      "above_50dma": true,
+      "above_200dma": true
+    },
+    {
+      "sector": "Consumption",
+      "ticker": "^CNXCONSUM",
+      "close": 12319.7,
+      "rs_ratio": 101.73,
+      "rs_momentum": 100.95,
+      "quadrant": "LEADING",
+      "trail_5w": [
+        "LEADING",
+        "WEAKENING",
+        "WEAKENING",
+        "LEADING",
+        "LEADING"
+      ],
+      "trail_xy": [
+        [
+          102.65,
+          101.06
+        ],
+        [
+          100.83,
+          99.37
+        ],
+        [
+          100.78,
+          98.18
+        ],
+        [
+          101.67,
+          100.84
+        ],
+        [
+          101.73,
+          100.95
+        ]
+      ],
+      "ret_1w": -0.92,
+      "ret_1m": -0.14,
+      "ret_3m": 7.5,
+      "ret_6m": 6.01,
+      "ret_1y": 2.03,
+      "rel_3m_vs_nifty500": 2.96,
+      "above_50dma": true,
+      "above_200dma": true
+    },
+    {
+      "sector": "Auto",
+      "ticker": "^CNXAUTO",
+      "close": 28382.9,
+      "rs_ratio": 101.44,
+      "rs_momentum": 101.42,
+      "quadrant": "LEADING",
+      "trail_5w": [
+        "LEADING",
+        "IMPROVING",
+        "WEAKENING",
+        "LEADING",
+        "LEADING"
+      ],
+      "trail_xy": [
+        [
+          102.28,
+          101.72
+        ],
+        [
+          99.2,
+          100.37
+        ],
+        [
+          100.03,
+          97.8
+        ],
+        [
+          102.25,
+          103.08
+        ],
+        [
+          101.44,
+          101.42
+        ]
+      ],
+      "ret_1w": -1.81,
+      "ret_1m": -1.41,
+      "ret_3m": 4.62,
+      "ret_6m": 6.77,
+      "ret_1y": 3.75,
+      "rel_3m_vs_nifty500": 0.08,
+      "above_50dma": true,
+      "above_200dma": true
+    },
+    {
+      "sector": "EV & New Age Auto",
+      "ticker": "NIFTY EV & NEW AGE AUTOMOTIVE",
+      "close": 3244.45,
+      "rs_ratio": 101.21,
+      "rs_momentum": 101.16,
+      "quadrant": "LEADING",
+      "trail_5w": [
+        "IMPROVING",
+        "IMPROVING",
+        "LEADING",
+        "LEADING",
+        "LEADING"
+      ],
+      "trail_xy": [
+        [
+          99.73,
+          102.31
+        ],
+        [
+          98.53,
+          101.35
+        ],
+        [
+          100.05,
+          100.32
+        ],
+        [
+          101.41,
+          102.92
+        ],
+        [
+          101.21,
+          101.16
+        ]
+      ],
+      "ret_1w": -1.52,
+      "ret_1m": 0.05,
+      "ret_3m": 2.55,
+      "ret_6m": 3.83,
+      "ret_1y": 5.86,
+      "rel_3m_vs_nifty500": -1.99,
+      "above_50dma": true,
+      "above_200dma": true
+    },
+    {
+      "sector": "Manufacturing",
+      "ticker": "NIFTY INDIA MANUFACTURING",
+      "close": 16163.9,
+      "rs_ratio": 100.19,
+      "rs_momentum": 101.66,
+      "quadrant": "LEADING",
+      "trail_5w": [
+        "LAGGING",
+        "IMPROVING",
+        "IMPROVING",
+        "IMPROVING",
+        "LEADING"
+      ],
+      "trail_xy": [
+        [
+          97.32,
+          99.69
+        ],
+        [
+          97.71,
+          100.85
+        ],
+        [
+          98.55,
+          101.27
+        ],
+        [
+          99.43,
+          101.77
+        ],
+        [
+          100.19,
+          101.66
+        ]
+      ],
+      "ret_1w": -0.83,
+      "ret_1m": 0.39,
+      "ret_3m": 1.47,
+      "ret_6m": 0.89,
+      "ret_1y": 8.17,
+      "rel_3m_vs_nifty500": -3.07,
+      "above_50dma": true,
+      "above_200dma": true
+    },
+    {
+      "sector": "Smallcap 100",
+      "ticker": "NIFTY SMALLCAP 100",
+      "close": 19832.5,
+      "rs_ratio": 99.92,
+      "rs_momentum": 102.32,
+      "quadrant": "IMPROVING",
+      "trail_5w": [
+        "IMPROVING",
+        "IMPROVING",
+        "IMPROVING",
+        "IMPROVING",
+        "IMPROVING"
+      ],
+      "trail_xy": [
+        [
+          95.47,
+          101.5
+        ],
+        [
+          96.61,
+          101.14
+        ],
+        [
+          97.66,
+          102.29
+        ],
+        [
+          97.97,
+          101.41
+        ],
+        [
+          99.92,
+          102.32
+        ]
+      ],
+      "ret_1w": 0.04,
+      "ret_1m": 2.0,
+      "ret_3m": -0.22,
+      "ret_6m": 5.58,
+      "ret_1y": 16.05,
+      "rel_3m_vs_nifty500": -4.76,
+      "above_50dma": true,
+      "above_200dma": true
+    },
+    {
+      "sector": "MNC",
+      "ticker": "^CNXMNC",
+      "close": 30722.95,
+      "rs_ratio": 99.02,
+      "rs_momentum": 100.77,
+      "quadrant": "IMPROVING",
+      "trail_5w": [
+        "IMPROVING",
+        "IMPROVING",
+        "IMPROVING",
+        "IMPROVING",
+        "IMPROVING"
+      ],
+      "trail_xy": [
+        [
+          96.36,
+          101.4
+        ],
+        [
+          97.66,
+          102.5
+        ],
+        [
+          98.26,
+          101.97
+        ],
+        [
+          98.3,
+          100.66
+        ],
+        [
+          99.02,
+          100.77
+        ]
+      ],
+      "ret_1w": -1.24,
+      "ret_1m": -0.29,
+      "ret_3m": -3.04,
+      "ret_6m": -6.0,
+      "ret_1y": 3.27,
+      "rel_3m_vs_nifty500": -7.58,
+      "above_50dma": true,
+      "above_200dma": false
+    },
+    {
+      "sector": "PSE (PSU stocks)",
+      "ticker": "^CNXPSE",
+      "close": 9546.8,
+      "rs_ratio": 98.86,
+      "rs_momentum": 102.37,
+      "quadrant": "IMPROVING",
+      "trail_5w": [
+        "LAGGING",
+        "IMPROVING",
+        "IMPROVING",
+        "LAGGING",
+        "IMPROVING"
+      ],
+      "trail_xy": [
+        [
+          94.85,
+          97.56
+        ],
+        [
+          96.87,
+          101.13
+        ],
+        [
+          96.57,
+          101.81
+        ],
+        [
+          96.77,
+          99.9
+        ],
+        [
+          98.86,
+          102.37
+        ]
+      ],
+      "ret_1w": 0.23,
+      "ret_1m": 0.19,
+      "ret_3m": -0.52,
+      "ret_6m": -6.21,
+      "ret_1y": 0.61,
+      "rel_3m_vs_nifty500": -5.06,
+      "above_50dma": true,
+      "above_200dma": false
+    },
+    {
+      "sector": "Midcap 100",
+      "ticker": "NIFTY MIDCAP 100",
+      "close": 61446.25,
+      "rs_ratio": 98.8,
+      "rs_momentum": 100.19,
+      "quadrant": "IMPROVING",
+      "trail_5w": [
+        "IMPROVING",
+        "IMPROVING",
+        "IMPROVING",
+        "IMPROVING",
+        "IMPROVING"
+      ],
+      "trail_xy": [
+        [
+          97.41,
+          101.06
+        ],
+        [
+          97.97,
+          100.81
+        ],
+        [
+          98.61,
+          101.23
+        ],
+        [
+          98.52,
+          100.56
+        ],
+        [
+          98.8,
+          100.19
+        ]
+      ],
+      "ret_1w": -1.45,
+      "ret_1m": -0.94,
+      "ret_3m": -1.2,
+      "ret_6m": -1.71,
+      "ret_1y": 4.13,
+      "rel_3m_vs_nifty500": -5.74,
+      "above_50dma": true,
+      "above_200dma": true
+    },
+    {
+      "sector": "Energy",
+      "ticker": "^CNXENERGY",
+      "close": 36208.8,
+      "rs_ratio": 96.5,
+      "rs_momentum": 100.9,
+      "quadrant": "IMPROVING",
+      "trail_5w": [
+        "LAGGING",
+        "LAGGING",
+        "IMPROVING",
+        "LAGGING",
+        "IMPROVING"
+      ],
+      "trail_xy": [
+        [
+          95.06,
+          98.99
+        ],
+        [
+          95.86,
+          99.69
+        ],
+        [
+          95.64,
+          100.61
+        ],
+        [
+          94.7,
+          98.79
+        ],
+        [
+          96.5,
+          100.9
+        ]
+      ],
+      "ret_1w": -0.38,
+      "ret_1m": -2.98,
+      "ret_3m": -4.14,
+      "ret_6m": -10.7,
+      "ret_1y": 4.54,
+      "rel_3m_vs_nifty500": -8.68,
+      "above_50dma": false,
+      "above_200dma": false
+    },
+    {
+      "sector": "Metal",
+      "ticker": "^CNXMETAL",
+      "close": 11433.3,
+      "rs_ratio": 92.64,
+      "rs_momentum": 100.23,
+      "quadrant": "IMPROVING",
+      "trail_5w": [
+        "LAGGING",
+        "LAGGING",
+        "IMPROVING",
+        "IMPROVING",
+        "IMPROVING"
+      ],
+      "trail_xy": [
+        [
+          90.39,
+          93.62
+        ],
+        [
+          90.6,
+          96.07
+        ],
+        [
+          92.43,
+          102.26
+        ],
+        [
+          91.62,
+          101.13
+        ],
+        [
+          92.64,
+          100.23
+        ]
+      ],
+      "ret_1w": -1.78,
+      "ret_1m": -6.83,
+      "ret_3m": -12.41,
+      "ret_6m": -12.19,
+      "ret_1y": 12.54,
+      "rel_3m_vs_nifty500": -16.95,
+      "above_50dma": false,
+      "above_200dma": false
+    },
+    {
+      "sector": "Private Bank",
+      "ticker": "NIFTY PRIVATE BANK",
+      "close": 31289.4,
+      "rs_ratio": 102.9,
+      "rs_momentum": 98.67,
+      "quadrant": "WEAKENING",
+      "trail_5w": [
+        "LEADING",
+        "LEADING",
+        "WEAKENING",
+        "WEAKENING",
+        "WEAKENING"
+      ],
+      "trail_xy": [
+        [
+          104.88,
+          101.17
+        ],
+        [
+          105.16,
+          100.87
+        ],
+        [
+          104.29,
+          99.44
+        ],
+        [
+          104.11,
+          98.99
+        ],
+        [
+          102.9,
+          98.67
+        ]
+      ],
+      "ret_1w": -1.8,
+      "ret_1m": -1.21,
+      "ret_3m": 14.66,
+      "ret_6m": 12.18,
+      "ret_1y": 9.88,
+      "rel_3m_vs_nifty500": 10.12,
+      "above_50dma": true,
+      "above_200dma": true
+    },
+    {
+      "sector": "Bank",
+      "ticker": "^NSEBANK",
+      "close": 62990.5,
+      "rs_ratio": 102.21,
+      "rs_momentum": 98.56,
+      "quadrant": "WEAKENING",
+      "trail_5w": [
+        "LEADING",
+        "LEADING",
+        "WEAKENING",
+        "WEAKENING",
+        "WEAKENING"
+      ],
+      "trail_xy": [
+        [
+          104.9,
+          103.43
+        ],
+        [
+          104.62,
+          100.68
+        ],
+        [
+          103.7,
+          98.85
+        ],
+        [
+          103.17,
+          98.61
+        ],
+        [
+          102.21,
+          98.56
+        ]
+      ],
+      "ret_1w": -1.7,
+      "ret_1m": -2.54,
+      "ret_3m": 11.77,
+      "ret_6m": 9.2,
+      "ret_1y": 6.84,
+      "rel_3m_vs_nifty500": 7.23,
+      "above_50dma": true,
+      "above_200dma": true
+    },
+    {
+      "sector": "Financial Services",
+      "ticker": "NIFTY_FIN_SERVICE.NS",
+      "close": 28378.75,
+      "rs_ratio": 101.98,
+      "rs_momentum": 99.11,
+      "quadrant": "WEAKENING",
+      "trail_5w": [
+        "LEADING",
+        "WEAKENING",
+        "WEAKENING",
+        "WEAKENING",
+        "WEAKENING"
+      ],
+      "trail_xy": [
+        [
+          104.31,
+          100.81
+        ],
+        [
+          103.9,
+          99.48
+        ],
+        [
+          102.9,
+          98.64
+        ],
+        [
+          102.87,
+          99.01
+        ],
+        [
+          101.98,
+          99.11
+        ]
+      ],
+      "ret_1w": -1.67,
+      "ret_1m": -1.71,
+      "ret_3m": 11.25,
+      "ret_6m": 7.37,
+      "ret_1y": 3.56,
+      "rel_3m_vs_nifty500": 6.71,
+      "above_50dma": true,
+      "above_200dma": true
+    },
+    {
+      "sector": "Realty",
+      "ticker": "^CNXREALTY",
+      "close": 933.9,
+      "rs_ratio": 101.85,
+      "rs_momentum": 98.96,
+      "quadrant": "WEAKENING",
+      "trail_5w": [
+        "LEADING",
+        "LEADING",
+        "WEAKENING",
+        "WEAKENING",
+        "WEAKENING"
+      ],
+      "trail_xy": [
+        [
+          105.27,
+          103.74
+        ],
+        [
+          105.23,
+          103.55
+        ],
+        [
+          102.92,
+          97.77
+        ],
+        [
+          103.08,
+          97.96
+        ],
+        [
+          101.85,
+          98.96
+        ]
+      ],
+      "ret_1w": -2.14,
+      "ret_1m": -0.53,
+      "ret_3m": 10.63,
+      "ret_6m": 15.03,
+      "ret_1y": 7.75,
+      "rel_3m_vs_nifty500": 6.09,
+      "above_50dma": true,
+      "above_200dma": true
+    },
+    {
+      "sector": "FMCG",
+      "ticker": "^CNXFMCG",
+      "close": 48589.85,
+      "rs_ratio": 100.87,
+      "rs_momentum": 99.49,
+      "quadrant": "WEAKENING",
+      "trail_5w": [
+        "LEADING",
+        "LEADING",
+        "LEADING",
+        "LAGGING",
+        "WEAKENING"
+      ],
+      "trail_xy": [
+        [
+          101.37,
+          101.83
+        ],
+        [
+          101.62,
+          101.33
+        ],
+        [
+          101.39,
+          100.01
+        ],
+        [
+          99.53,
+          97.94
+        ],
+        [
+          100.87,
+          99.49
+        ]
+      ],
+      "ret_1w": 0.03,
+      "ret_1m": 0.11,
+      "ret_3m": 6.87,
+      "ret_6m": -1.95,
+      "ret_1y": -10.85,
+      "rel_3m_vs_nifty500": 2.33,
+      "above_50dma": true,
+      "above_200dma": true
+    },
+    {
+      "sector": "PSU Bank",
+      "ticker": "^CNXPSUBANK",
+      "close": 9247.9,
+      "rs_ratio": 100.25,
+      "rs_momentum": 95.78,
+      "quadrant": "WEAKENING",
+      "trail_5w": [
+        "LEADING",
+        "WEAKENING",
+        "WEAKENING",
+        "WEAKENING",
+        "WEAKENING"
+      ],
+      "trail_xy": [
+        [
+          107.72,
+          107.88
+        ],
+        [
+          105.3,
+          99.4
+        ],
+        [
+          104.68,
+          97.17
+        ],
+        [
+          103.2,
+          98.0
+        ],
+        [
+          100.25,
+          95.78
+        ]
+      ],
+      "ret_1w": -3.58,
+      "ret_1m": -6.41,
+      "ret_3m": 11.19,
+      "ret_6m": 6.1,
+      "ret_1y": 12.87,
+      "rel_3m_vs_nifty500": 6.65,
+      "above_50dma": true,
+      "above_200dma": true
+    },
+    {
+      "sector": "Chemicals",
+      "ticker": "NIFTY CHEMICALS",
+      "close": 28826.05,
+      "rs_ratio": 98.78,
+      "rs_momentum": 98.83,
+      "quadrant": "LAGGING",
+      "trail_5w": [
+        "IMPROVING",
+        "IMPROVING",
+        "IMPROVING",
+        "IMPROVING",
+        "LAGGING"
+      ],
+      "trail_xy": [
+        [
+          95.66,
+          102.77
+        ],
+        [
+          97.16,
+          102.46
+        ],
+        [
+          99.95,
+          104.49
+        ],
+        [
+          99.75,
+          102.66
+        ],
+        [
+          98.78,
+          98.83
+        ]
+      ],
+      "ret_1w": -2.78,
+      "ret_1m": 0.6,
+      "ret_3m": -1.64,
+      "ret_6m": -3.42,
+      "ret_1y": 2.05,
+      "rel_3m_vs_nifty500": -6.18,
+      "above_50dma": true,
+      "above_200dma": true
+    },
+    {
+      "sector": "Consumer Durables",
+      "ticker": "NIFTY CONSUMER DURABLES",
+      "close": 37725.1,
+      "rs_ratio": 98.64,
+      "rs_momentum": 99.04,
+      "quadrant": "LAGGING",
+      "trail_5w": [
+        "IMPROVING",
+        "LAGGING",
+        "IMPROVING",
+        "IMPROVING",
+        "LAGGING"
+      ],
+      "trail_xy": [
+        [
+          99.55,
+          101.82
+        ],
+        [
+          97.84,
+          99.2
+        ],
+        [
+          99.59,
+          100.05
+        ],
+        [
+          98.46,
+          100.63
+        ],
+        [
+          98.64,
+          99.04
+        ]
+      ],
+      "ret_1w": -1.58,
+      "ret_1m": -1.98,
+      "ret_3m": -0.33,
+      "ret_6m": 1.31,
+      "ret_1y": 4.92,
+      "rel_3m_vs_nifty500": -4.87,
+      "above_50dma": true,
+      "above_200dma": true
+    },
+    {
+      "sector": "Infrastructure",
+      "ticker": "^CNXINFRA",
+      "close": 9228.95,
+      "rs_ratio": 97.6,
+      "rs_momentum": 99.66,
+      "quadrant": "LAGGING",
+      "trail_5w": [
+        "WEAKENING",
+        "LAGGING",
+        "LAGGING",
+        "LAGGING",
+        "LAGGING"
+      ],
+      "trail_xy": [
+        [
+          100.83,
+          99.31
+        ],
+        [
+          99.07,
+          98.02
+        ],
+        [
+          97.93,
+          97.12
+        ],
+        [
+          97.62,
+          98.53
+        ],
+        [
+          97.6,
+          99.66
+        ]
+      ],
+      "ret_1w": -1.53,
+      "ret_1m": -4.75,
+      "ret_3m": 1.74,
+      "ret_6m": -2.97,
+      "ret_1y": -1.88,
+      "rel_3m_vs_nifty500": -2.8,
+      "above_50dma": true,
+      "above_200dma": true
+    },
+    {
+      "sector": "IT",
+      "ticker": "^CNXIT",
+      "close": 32353.1,
+      "rs_ratio": 97.44,
+      "rs_momentum": 93.28,
+      "quadrant": "LAGGING",
+      "trail_5w": [
+        "LAGGING",
+        "LEADING",
+        "LEADING",
+        "WEAKENING",
+        "LAGGING"
+      ],
+      "trail_xy": [
+        [
+          99.73,
+          95.11
+        ],
+        [
+          101.42,
+          101.4
+        ],
+        [
+          104.46,
+          104.74
+        ],
+        [
+          101.23,
+          99.81
+        ],
+        [
+          97.44,
+          93.28
+        ]
+      ],
+      "ret_1w": -4.47,
+      "ret_1m": 3.29,
+      "ret_3m": 12.12,
+      "ret_6m": 17.96,
+      "ret_1y": -14.39,
+      "rel_3m_vs_nifty500": 7.58,
+      "above_50dma": true,
+      "above_200dma": true
+    },
+    {
+      "sector": "Oil & Gas",
+      "ticker": "NIFTY OIL & GAS",
+      "close": 10993.65,
+      "rs_ratio": 97.14,
+      "rs_momentum": 98.89,
+      "quadrant": "LAGGING",
+      "trail_5w": [
+        "LAGGING",
+        "LAGGING",
+        "LAGGING",
+        "LAGGING",
+        "LAGGING"
+      ],
+      "trail_xy": [
+        [
+          99.26,
+          98.83
+        ],
+        [
+          98.24,
+          98.55
+        ],
+        [
+          98.22,
+          98.96
+        ],
+        [
+          96.11,
+          97.83
+        ],
+        [
+          97.14,
+          98.89
+        ]
+      ],
+      "ret_1w": -0.76,
+      "ret_1m": -4.73,
+      "ret_3m": 0.41,
+      "ret_6m": -1.58,
+      "ret_1y": -6.83,
+      "rel_3m_vs_nifty500": -4.13,
+      "above_50dma": false,
+      "above_200dma": false
+    },
+    {
+      "sector": "Commodities",
+      "ticker": "NIFTY COMMODITIES",
+      "close": 9039.25,
+      "rs_ratio": 94.79,
+      "rs_momentum": 99.75,
+      "quadrant": "LAGGING",
+      "trail_5w": [
+        "LAGGING",
+        "LAGGING",
+        "LAGGING",
+        "LAGGING",
+        "LAGGING"
+      ],
+      "trail_xy": [
+        [
+          95.77,
+          96.31
+        ],
+        [
+          95.12,
+          97.74
+        ],
+        [
+          95.03,
+          99.22
+        ],
+        [
+          94.5,
+          99.34
+        ],
+        [
+          94.79,
+          99.75
+        ]
+      ],
+      "ret_1w": -1.88,
+      "ret_1m": -6.38,
+      "ret_3m": -5.51,
+      "ret_6m": -10.11,
+      "ret_1y": -0.16,
+      "rel_3m_vs_nifty500": -10.05,
+      "above_50dma": false,
+      "above_200dma": false
+    },
+    {
+      "sector": "Media",
+      "ticker": "NIFTY MEDIA",
+      "close": 1595.9,
+      "rs_ratio": 93.23,
+      "rs_momentum": 97.33,
+      "quadrant": "LAGGING",
+      "trail_5w": [
+        "LEADING",
+        "LAGGING",
+        "LAGGING",
+        "LAGGING",
+        "LAGGING"
+      ],
+      "trail_xy": [
+        [
+          102.62,
+          101.49
+        ],
+        [
+          96.13,
+          91.95
+        ],
+        [
+          95.79,
+          93.34
+        ],
+        [
+          93.71,
+          97.48
+        ],
+        [
+          93.23,
+          97.33
+        ]
+      ],
+      "ret_1w": -2.29,
+      "ret_1m": -9.1,
+      "ret_3m": 2.71,
+      "ret_6m": 5.31,
+      "ret_1y": 13.04,
+      "rel_3m_vs_nifty500": -1.83,
+      "above_50dma": false,
+      "above_200dma": true
+    }
+  ]
+}
