@@ -6,71 +6,78 @@
       "name": "Nifty 50",
       "last": 25526.0,
       "date": "2026-12-23",
-      "chg_1d_pct": -0.14,
-      "chg_5d_pct": -1.45
+      "chg_1d_pct": 0.24,
+      "chg_5d_pct": -0.55
     },
     {
       "name": "Bank Nifty",
       "last": 62990.5,
       "date": "2026-12-23",
-      "chg_1d_pct": 0.13,
-      "chg_5d_pct": -1.7
+      "chg_1d_pct": 0.4,
+      "chg_5d_pct": -0.41
     },
     {
       "name": "India VIX",
-      "last": 13.07,
-      "date": "2026-12-23",
-      "chg_1d_pct": -4.02,
-      "chg_5d_pct": -8.26
+      "last": 13.38,
+      "date": "2026-12-22",
+      "chg_1d_pct": -1.76,
+      "chg_5d_pct": -6.11
     },
     {
       "name": "Nifty 500",
       "last": 23878.25,
       "date": "2026-12-23",
-      "chg_1d_pct": -0.16,
-      "chg_5d_pct": -1.33
+      "chg_1d_pct": 0.37,
+      "chg_5d_pct": -0.51
     },
     {
       "name": "USD-INR",
-      "last": 92.83,
-      "date": "2026-12-23",
-      "chg_1d_pct": 0.5,
-      "chg_5d_pct": 0.9
+      "last": 92.74,
+      "date": "2026-12-24",
+      "chg_1d_pct": -0.01,
+      "chg_5d_pct": 0.7
     },
     {
       "name": "Brent crude ($)",
-      "last": 88.18,
+      "last": 88.15,
       "date": "2026-12-23",
-      "chg_1d_pct": -6.09,
-      "chg_5d_pct": 2.32
+      "chg_1d_pct": -6.12,
+      "chg_5d_pct": 2.29
+    },
+    {
+      "name": "Gold ($)",
+      "last": 3647.6,
+      "date": "2026-12-23",
+      "chg_1d_pct": 1.12,
+      "chg_5d_pct": 0.24
     },
     {
       "name": "S&P 500 fut",
-      "last": 7382.5,
+      "last": 7451.25,
       "date": "2026-12-23",
-      "chg_1d_pct": -0.01,
-      "chg_5d_pct": 5.88
+      "chg_1d_pct": 0.92,
+      "chg_5d_pct": 6.87
     },
     {
       "name": "Nasdaq 100 fut",
-      "last": 27779.75,
+      "last": 28166.75,
       "date": "2026-12-23",
-      "chg_1d_pct": -0.12,
-      "chg_5d_pct": 5.83
+      "chg_1d_pct": 1.27,
+      "chg_5d_pct": 7.31
     },
     {
       "name": "Nikkei 225",
-      "last": 60196.63,
-      "date": "2026-12-23",
-      "chg_1d_pct": -2.02,
-      "chg_5d_pct": 3.43
+      "last": 60517.11,
+      "date": "2026-12-24",
+      "chg_1d_pct": 0.53,
+      "chg_5d_pct": 1.26
     },
     {
       "name": "Hang Seng",
-      "last": 22593.49,
-      "date": "2026-12-23",
-      "chg_1d_pct": 1.7,
-      "chg_5d_pct": 2.11
+      "last": 22623.97,
+      "date": "2026-12-24",
+      "chg_1d_pct": 0.13,
+      "chg_5d_pct": 3.43
     }
   ],
   "fii_dii": {
@@ -441,5 +448,6 @@
       "symbol": "IRCTC",
       "purpose": "Dividend"
     }
-  ]
+  ],
+  "snapshot_updated_at": "2026-12-24T08:30:37+05:30"
 }
