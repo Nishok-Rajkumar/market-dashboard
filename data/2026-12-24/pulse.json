@@ -18,10 +18,10 @@
     },
     {
       "name": "India VIX",
-      "last": 12.65,
+      "last": 12.66,
       "date": "2026-12-24",
-      "chg_1d_pct": -3.18,
-      "chg_5d_pct": -10.63
+      "chg_1d_pct": -3.14,
+      "chg_5d_pct": -10.59
     },
     {
       "name": "Nifty 500",
@@ -33,16 +33,16 @@
     {
       "name": "USD-INR",
       "last": 92.83,
-      "date": "2026-12-24",
-      "chg_1d_pct": 0.08,
-      "chg_5d_pct": 0.79
+      "date": "2026-12-25",
+      "chg_1d_pct": -0.02,
+      "chg_5d_pct": 0.58
     },
     {
       "name": "Brent crude ($)",
-      "last": 87.8,
+      "last": 88.22,
       "date": "2026-12-24",
-      "chg_1d_pct": -3.14,
-      "chg_5d_pct": -2.07
+      "chg_1d_pct": -2.68,
+      "chg_5d_pct": -1.61
     },
     {
       "name": "Gold ($)",
@@ -53,24 +53,24 @@
     },
     {
       "name": "S&P 500 fut",
-      "last": 7467.0,
+      "last": 7494.25,
       "date": "2026-12-24",
-      "chg_1d_pct": 0.34,
-      "chg_5d_pct": 3.76
+      "chg_1d_pct": 0.71,
+      "chg_5d_pct": 4.14
     },
     {
       "name": "Nasdaq 100 fut",
-      "last": 28269.5,
+      "last": 28272.5,
       "date": "2026-12-24",
-      "chg_1d_pct": 0.45,
-      "chg_5d_pct": 3.23
+      "chg_1d_pct": 0.46,
+      "chg_5d_pct": 3.24
     },
     {
       "name": "Nikkei 225",
-      "last": 60615.39,
-      "date": "2026-12-24",
-      "chg_1d_pct": 0.7,
-      "chg_5d_pct": 1.42
+      "last": 60316.32,
+      "date": "2026-12-25",
+      "chg_1d_pct": -0.49,
+      "chg_5d_pct": -0.27
     },
     {
       "name": "Hang Seng",
@@ -392,5 +392,6 @@
       "symbol": "IRCTC",
       "purpose": "Dividend"
     }
-  ]
+  ],
+  "snapshot_updated_at": "2026-12-25T08:30:20+05:30"
 }
