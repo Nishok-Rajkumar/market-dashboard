@@ -13,7 +13,7 @@
   "spot": 25280.4,
   "atm_strike": 25300.0,
   "strike_step": 50.0,
-  "days_to_expiry": 5,
+  "days_to_expiry": 4,
   "pcr_oi_total": 0.64,
   "pcr_oi_near_atm": 0.78,
   "pcr_change_oi": 0.31,

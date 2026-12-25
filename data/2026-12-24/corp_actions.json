@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T20:17:51",
-  "from": "2026-09-25",
-  "to": "2027-02-07",
+  "generated_at": "2026-12-25T20:17:30",
+  "from": "2026-09-26",
+  "to": "2027-02-08",
   "effects": {
     "demerger": "Price drops by roughly the value of the business moved to the new company; holders get shares of that company.",
     "split": "Price is divided by the split ratio; you hold proportionally more shares. No change in value.",
@@ -273,16 +273,6 @@
       "effect": "1 share becomes 2.5; price ÷ 2.5"
     },
     {
-      "symbol": "TECHM",
-      "company": "Tech Mahindra Limited",
-      "kind": "bonus",
-      "subject": "Bonus 1:1",
-      "ex_date": "2026-11-30",
-      "upcoming": false,
-      "nifty500": true,
-      "effect": "1 free for every 1 held; price × 1/2 ≈ −50%"
-    },
-    {
       "symbol": "INTERARCH",
       "company": "Interarch Building Solutions Limited",
       "kind": "split",
@@ -291,6 +281,16 @@
       "upcoming": false,
       "nifty500": false,
       "effect": "1 share becomes 5; price ÷ 5"
+    },
+    {
+      "symbol": "TECHM",
+      "company": "Tech Mahindra Limited",
+      "kind": "bonus",
+      "subject": "Bonus 1:1",
+      "ex_date": "2026-11-30",
+      "upcoming": false,
+      "nifty500": true,
+      "effect": "1 free for every 1 held; price × 1/2 ≈ −50%"
     },
     {
       "symbol": "KAPSTON",
@@ -313,16 +313,6 @@
       "effect": "1 share becomes 5; price ÷ 5"
     },
     {
-      "symbol": "CHOICEIN",
-      "company": "Choice International Limited",
-      "kind": "bonus",
-      "subject": "Bonus 1:1",
-      "ex_date": "2026-12-18",
-      "upcoming": false,
-      "nifty500": true,
-      "effect": "1 free for every 1 held; price × 1/2 ≈ −50%"
-    },
-    {
       "symbol": "CAMLINFINE",
       "company": "Camlin Fine Sciences Limited",
       "kind": "rights",
@@ -331,6 +321,16 @@
       "upcoming": false,
       "nifty500": false,
       "effect": "New shares offered at a set price; the market price adjusts slightly if that price is below market."
+    },
+    {
+      "symbol": "CHOICEIN",
+      "company": "Choice International Limited",
+      "kind": "bonus",
+      "subject": "Bonus 1:1",
+      "ex_date": "2026-12-18",
+      "upcoming": false,
+      "nifty500": true,
+      "effect": "1 free for every 1 held; price × 1/2 ≈ −50%"
     },
     {
       "symbol": "BOSCHLTD",
@@ -358,7 +358,7 @@
       "kind": "bonus",
       "subject": "Bonus 2:1",
       "ex_date": "2026-12-24",
-      "upcoming": true,
+      "upcoming": false,
       "nifty500": false,
       "effect": "2 free for every 1 held; price × 1/3 ≈ −67%"
     },
