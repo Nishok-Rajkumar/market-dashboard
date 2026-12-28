@@ -1,0 +1,393 @@
+{
+  "generated_at": "2026-12-28T20:15:22",
+  "days_ahead": 7,
+  "snapshot": [
+    {
+      "name": "Nifty 50",
+      "last": 25390.65,
+      "date": "2026-12-28",
+      "chg_1d_pct": 0.44,
+      "chg_5d_pct": -1.31
+    },
+    {
+      "name": "Bank Nifty",
+      "last": 63391.75,
+      "date": "2026-12-28",
+      "chg_1d_pct": 0.66,
+      "chg_5d_pct": -0.81
+    },
+    {
+      "name": "India VIX",
+      "last": 12.94,
+      "date": "2026-12-28",
+      "chg_1d_pct": 2.25,
+      "chg_5d_pct": -3.32
+    },
+    {
+      "name": "Nifty 500",
+      "last": 23737.3,
+      "date": "2026-12-28",
+      "chg_1d_pct": 0.31,
+      "chg_5d_pct": -1.6
+    },
+    {
+      "name": "USD-INR",
+      "last": 93.48,
+      "date": "2026-12-28",
+      "chg_1d_pct": 0.68,
+      "chg_5d_pct": 1.28
+    },
+    {
+      "name": "Brent crude ($)",
+      "last": 88.44,
+      "date": "2026-12-28",
+      "chg_1d_pct": -2.6,
+      "chg_5d_pct": -1.76
+    },
+    {
+      "name": "Gold ($)",
+      "last": 3600.8,
+      "date": "2026-12-28",
+      "chg_1d_pct": -1.26,
+      "chg_5d_pct": -2.1
+    },
+    {
+      "name": "S&P 500 fut",
+      "last": 7457.0,
+      "date": "2026-12-28",
+      "chg_1d_pct": -0.5,
+      "chg_5d_pct": 3.35
+    },
+    {
+      "name": "Nasdaq 100 fut",
+      "last": 28033.75,
+      "date": "2026-12-28",
+      "chg_1d_pct": -0.84,
+      "chg_5d_pct": 2.42
+    },
+    {
+      "name": "Nikkei 225",
+      "last": 59947.27,
+      "date": "2026-12-28",
+      "chg_1d_pct": -0.49,
+      "chg_5d_pct": -2.43
+    },
+    {
+      "name": "Hang Seng",
+      "last": 22383.55,
+      "date": "2026-12-28",
+      "chg_1d_pct": -1.38,
+      "chg_5d_pct": 1.71
+    }
+  ],
+  "fii_dii": {
+    "latest": [
+      {
+        "date": "2026-12-28",
+        "category": "DII",
+        "buy_cr": 10670.94,
+        "sell_cr": 11112.79,
+        "net_cr": -441.85
+      },
+      {
+        "date": "2026-12-28",
+        "category": "FII",
+        "buy_cr": 7639.89,
+        "sell_cr": 6341.95,
+        "net_cr": 1297.94
+      }
+    ],
+    "history_days": 40,
+    "FII": {
+      "sum_5d_cr": -12506.86,
+      "sum_20d_cr": 5669.01,
+      "days_available": 40,
+      "streak_days": 1
+    },
+    "DII": {
+      "sum_5d_cr": 12915.93,
+      "sum_20d_cr": 34841.81,
+      "days_available": 40,
+      "streak_days": -1
+    }
+  },
+  "fo_ban": {
+    "header": "Securities in Ban For Trade Date 29-DEC-2026:",
+    "symbols": [
+      "AMBUJACEM",
+      "BANDHANBNK",
+      "KAYNES",
+      "MANAPPURAM",
+      "SAIL"
+    ]
+  },
+  "delivery": {
+    "bhavcopy_date": "2026-12-28",
+    "sessions_used": 11,
+    "accumulation": [
+      {
+        "symbol": "ITC",
+        "industry": "Fast Moving Consumer Goods",
+        "close": 297.2,
+        "chg_pct": 0.24,
+        "deliv_pct": 76.2,
+        "deliv_x_avg10": 3.14,
+        "turnover_cr": 900.2
+      },
+      {
+        "symbol": "LINDEINDIA",
+        "industry": "Chemicals",
+        "close": 6200.0,
+        "chg_pct": 1.2,
+        "deliv_pct": 52.6,
+        "deliv_x_avg10": 2.4,
+        "turnover_cr": 16.1
+      },
+      {
+        "symbol": "PFC",
+        "industry": "Financial Services",
+        "close": 308.8,
+        "chg_pct": 1.31,
+        "deliv_pct": 59.6,
+        "deliv_x_avg10": 2.36,
+        "turnover_cr": 363.8
+      },
+      {
+        "symbol": "DEEPAKFERT",
+        "industry": "Chemicals",
+        "close": 1341.6,
+        "chg_pct": 0.28,
+        "deliv_pct": 53.1,
+        "deliv_x_avg10": 2.06,
+        "turnover_cr": 30.1
+      }
+    ],
+    "distribution": [
+      {
+        "symbol": "SBICARD",
+        "industry": "Financial Services",
+        "close": 529.65,
+        "chg_pct": -1.53,
+        "deliv_pct": 66.1,
+        "deliv_x_avg10": 3.19,
+        "turnover_cr": 130.6
+      },
+      {
+        "symbol": "JUBLFOOD",
+        "industry": "Consumer Services",
+        "close": 411.0,
+        "chg_pct": -0.35,
+        "deliv_pct": 58.9,
+        "deliv_x_avg10": 2.92,
+        "turnover_cr": 192.4
+      },
+      {
+        "symbol": "ADANIENSOL",
+        "industry": "Power",
+        "close": 1249.7,
+        "chg_pct": -0.66,
+        "deliv_pct": 52.6,
+        "deliv_x_avg10": 2.36,
+        "turnover_cr": 357.1
+      }
+    ],
+    "top_gainers": [
+      {
+        "symbol": "TENNIND",
+        "industry": "Automobile and Auto Components",
+        "close": 523.2,
+        "chg_pct": 14.62,
+        "deliv_pct": 6.4,
+        "deliv_x_avg10": 5.85,
+        "turnover_cr": 2022.1
+      },
+      {
+        "symbol": "YESBANK",
+        "industry": "Financial Services",
+        "close": 21.2,
+        "chg_pct": 7.67,
+        "deliv_pct": 20.8,
+        "deliv_x_avg10": 3.91,
+        "turnover_cr": 1853.4
+      },
+      {
+        "symbol": "TEJASNET",
+        "industry": "Telecommunication",
+        "close": 414.0,
+        "chg_pct": 5.75,
+        "deliv_pct": 13.6,
+        "deliv_x_avg10": 2.04,
+        "turnover_cr": 156.1
+      },
+      {
+        "symbol": "HEGAM",
+        "industry": "Capital Goods",
+        "close": 340.4,
+        "chg_pct": 5.31,
+        "deliv_pct": 16.6,
+        "deliv_x_avg10": 0.95,
+        "turnover_cr": 170.6
+      },
+      {
+        "symbol": "ENDURANCE",
+        "industry": "Automobile and Auto Components",
+        "close": 3000.5,
+        "chg_pct": 5.03,
+        "deliv_pct": 33.4,
+        "deliv_x_avg10": 0.68,
+        "turnover_cr": 82.5
+      },
+      {
+        "symbol": "OLECTRA",
+        "industry": "Automobile and Auto Components",
+        "close": 1015.3,
+        "chg_pct": 4.74,
+        "deliv_pct": 5.0,
+        "deliv_x_avg10": 2.98,
+        "turnover_cr": 1410.5
+      },
+      {
+        "symbol": "JAINREC",
+        "industry": "Metals & Mining",
+        "close": 303.0,
+        "chg_pct": 4.12,
+        "deliv_pct": 35.0,
+        "deliv_x_avg10": 3.27,
+        "turnover_cr": 66.6
+      },
+      {
+        "symbol": "UNOMINDA",
+        "industry": "Automobile and Auto Components",
+        "close": 1390.0,
+        "chg_pct": 4.12,
+        "deliv_pct": 44.9,
+        "deliv_x_avg10": 1.61,
+        "turnover_cr": 187.8
+      },
+      {
+        "symbol": "RKFORGE",
+        "industry": "Automobile and Auto Components",
+        "close": 912.5,
+        "chg_pct": 3.88,
+        "deliv_pct": 30.5,
+        "deliv_x_avg10": 0.85,
+        "turnover_cr": 99.1
+      },
+      {
+        "symbol": "SUZLON",
+        "industry": "Capital Goods",
+        "close": 32.2,
+        "chg_pct": 3.87,
+        "deliv_pct": 17.1,
+        "deliv_x_avg10": 1.19,
+        "turnover_cr": 493.9
+      }
+    ],
+    "top_losers": [
+      {
+        "symbol": "CUPID",
+        "industry": "Fast Moving Consumer Goods",
+        "close": 373.65,
+        "chg_pct": -7.82,
+        "deliv_pct": 35.1,
+        "deliv_x_avg10": 1.56,
+        "turnover_cr": 812.6
+      },
+      {
+        "symbol": "JBMA",
+        "industry": "Automobile and Auto Components",
+        "close": 455.55,
+        "chg_pct": -5.18,
+        "deliv_pct": 16.6,
+        "deliv_x_avg10": 0.94,
+        "turnover_cr": 93.6
+      },
+      {
+        "symbol": "CYIENT",
+        "industry": "Information Technology",
+        "close": 1400.1,
+        "chg_pct": -5.03,
+        "deliv_pct": 28.0,
+        "deliv_x_avg10": 3.83,
+        "turnover_cr": 383.7
+      },
+      {
+        "symbol": "BOSCHLTD",
+        "industry": "Automobile and Auto Components",
+        "close": 2765.0,
+        "chg_pct": -4.66,
+        "deliv_pct": 28.2,
+        "deliv_x_avg10": 3.31,
+        "turnover_cr": 832.2
+      },
+      {
+        "symbol": "TTML",
+        "industry": "Telecommunication",
+        "close": 28.22,
+        "chg_pct": -4.27,
+        "deliv_pct": 42.3,
+        "deliv_x_avg10": 2.34,
+        "turnover_cr": 14.8
+      },
+      {
+        "symbol": "AZAD",
+        "industry": "Capital Goods",
+        "close": 2671.4,
+        "chg_pct": -4.07,
+        "deliv_pct": 47.9,
+        "deliv_x_avg10": 0.73,
+        "turnover_cr": 81.5
+      },
+      {
+        "symbol": "PFOCUS",
+        "industry": "Media Entertainment & Publication",
+        "close": 244.68,
+        "chg_pct": -4.05,
+        "deliv_pct": 8.5,
+        "deliv_x_avg10": 0.39,
+        "turnover_cr": 83.4
+      },
+      {
+        "symbol": "DOMS",
+        "industry": "Fast Moving Consumer Goods",
+        "close": 2153.5,
+        "chg_pct": -3.75,
+        "deliv_pct": 48.7,
+        "deliv_x_avg10": 1.13,
+        "turnover_cr": 17.6
+      },
+      {
+        "symbol": "GMDCLTD",
+        "industry": "Metals & Mining",
+        "close": 444.8,
+        "chg_pct": -3.69,
+        "deliv_pct": 18.0,
+        "deliv_x_avg10": 0.88,
+        "turnover_cr": 86.7
+      },
+      {
+        "symbol": "SYRMA",
+        "industry": "Capital Goods",
+        "close": 1623.9,
+        "chg_pct": -3.51,
+        "deliv_pct": 24.2,
+        "deliv_x_avg10": 2.38,
+        "turnover_cr": 546.2
+      }
+    ],
+    "advances": 246,
+    "declines": 248
+  },
+  "upcoming_results": [
+    {
+      "date": "2026-12-30",
+      "symbol": "YESBANK",
+      "purpose": "Fund Raising"
+    },
+    {
+      "date": "2027-01-04",
+      "symbol": "PATANJALI",
+      "purpose": "Buyback"
+    }
+  ]
+}

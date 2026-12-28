@@ -264,5 +264,12 @@
   "zone": "NEUTRAL",
   "pct_above_50dma": 42.7,
   "pct_above_200dma": 42.5
+ },
+ {
+  "date": "2026-12-28",
+  "score": 47.6,
+  "zone": "NEUTRAL",
+  "pct_above_50dma": 44.3,
+  "pct_above_200dma": 42.9
  }
 ]
