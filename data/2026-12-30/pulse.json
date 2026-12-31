@@ -20,8 +20,8 @@
       "name": "India VIX",
       "last": 13.39,
       "date": "2026-12-30",
-      "chg_1d_pct": 2.19,
-      "chg_5d_pct": 0.06
+      "chg_1d_pct": 2.21,
+      "chg_5d_pct": 0.07
     },
     {
       "name": "Nifty 500",
@@ -33,37 +33,37 @@
     {
       "name": "USD-INR",
       "last": 93.68,
-      "date": "2026-12-30",
-      "chg_1d_pct": 0.19,
-      "chg_5d_pct": 1.41
+      "date": "2026-12-31",
+      "chg_1d_pct": 0.11,
+      "chg_5d_pct": 1.0
     },
     {
       "name": "Brent crude ($)",
-      "last": 85.12,
+      "last": 86.5,
       "date": "2026-12-30",
-      "chg_1d_pct": -4.76,
-      "chg_5d_pct": -9.35
+      "chg_1d_pct": -3.21,
+      "chg_5d_pct": -7.88
     },
     {
       "name": "Gold ($)",
-      "last": 3554.6,
+      "last": 3541.7,
       "date": "2026-12-30",
-      "chg_1d_pct": -0.27,
-      "chg_5d_pct": -1.46
+      "chg_1d_pct": -0.63,
+      "chg_5d_pct": -1.82
     },
     {
       "name": "S&P 500 fut",
-      "last": 7450.75,
+      "last": 7381.25,
       "date": "2026-12-30",
-      "chg_1d_pct": -0.06,
-      "chg_5d_pct": 0.91
+      "chg_1d_pct": -0.99,
+      "chg_5d_pct": -0.03
     },
     {
       "name": "Nasdaq 100 fut",
-      "last": 28042.25,
+      "last": 27790.25,
       "date": "2026-12-30",
-      "chg_1d_pct": 0.08,
-      "chg_5d_pct": 0.82
+      "chg_1d_pct": -0.82,
+      "chg_5d_pct": -0.09
     },
     {
       "name": "Nikkei 225",
@@ -74,10 +74,10 @@
     },
     {
       "name": "Hang Seng",
-      "last": 22723.81,
-      "date": "2026-12-30",
-      "chg_1d_pct": 1.01,
-      "chg_5d_pct": 2.22
+      "last": 22657.88,
+      "date": "2026-12-31",
+      "chg_1d_pct": -0.29,
+      "chg_5d_pct": 0.28
     }
   ],
   "fii_dii": {
@@ -592,5 +592,6 @@
       "symbol": "PATANJALI",
       "purpose": "Buyback"
     }
-  ]
+  ],
+  "snapshot_updated_at": "2026-12-31T08:30:22+05:30"
 }
