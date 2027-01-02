@@ -1,0 +1,17 @@
+{
+  "date": "2027-01-02",
+  "updated_at": "2027-01-02T10:00:12+05:30",
+  "last_session": "2027-01-01",
+  "mode": "weekend",
+  "steps": {
+    "news": {
+      "ok": true
+    },
+    "ipo": {
+      "ok": true
+    },
+    "summary": {
+      "ok": true
+    }
+  }
+}
